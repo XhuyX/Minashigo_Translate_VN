@@ -1,0 +1,532 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+stopbgm,,,,,,,,,,,
+fadeinblack,0,,,,,,,,,,
+bg,adv/image/bg/bg5002803.jpg,0,,,,,,,,
+endwait,,,,,,,,,,,
+fadeoutblack,1.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_065.mp3,0,
+endwait,,,,,,,,,,,
+name, 
+playvoice,1,adv/sound/voice/adu316403_02_01.mp3
+msg,1,<size=32>Niềm vui cuộc đời――Cấu trúc tinh thần của Tenkai-chan được tạo nên từ 100% niềm vui。Dù là bây giờ hay sau này、 tôi cũng sẽ chỉ cảm thấy như vậy thôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu316403_02_02.mp3
+msg,1,<size=32>Chỉ trong chốc lát……――Ngoại trừ lễ hội kỷ niệm kết thúc chiến tranh này。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+slideinblack,0.5,right
+endwait,,,,,,,,,,,
+spineoff,all,0
+endwait,,,,,,,,,,,
+bg,adv/image/bg/bg0000703.jpg,0,255
+endwait,,,,,,,,,,,
+slideoutblack,0.5,right
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,ten1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/316403/atlas/stand_b,body:007,ten2,0,0,0,0,,,,
+imgconf,ten2,ten1,-40,-730,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name,<size=32>Tenkai</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu316403_02_03.mp3
+msg,1,<size=32>Papa-kun……em “xấu hổ” lắm……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,ten1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/316403/atlas/stand_b,body:000,ten2,0,0,0,0,,,,
+imgconf,ten2,ten1,70,160,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu316403_02_04.mp3
+msg,1,<size=32>Hya……♡ Vâng、♡ Ạ♡ “Otousan”♡ Không♡ Em đang phát ra âm thanh không hay……♡ Dừng lại đi♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,dan1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:007,dan2,0,0,0,0,,,,
+imgconf,dan2,dan1,0,-1360,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>——————？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,ten1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/316403/atlas/stand_b,body:005,ten2,0,0,0,0,,,,
+imgconf,ten2,ten1,-40,-730,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name,<size=32>Tenkai</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu316403_02_05.mp3
+msg,1,<size=32>So với vui vẻ、 cảm giác xấu hổ còn lớn hơn……là lần đầu tiên。Hôm nay em thật sự khác mọi ngày……nhẹ nhàng thôi nhé？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu316403_02_06.mp3
+msg,1,<size=32>Có thể yêu một cách đặc biệt、 khác với mọi ngày。Giá như tôi đã không dạy cho Papa-kun điều đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+stopbgm,0.5,,,,,,,,,,
+endwait
+name, 
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/metal_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+name,
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/cotton_1.mp3
+endwait
+wait,1
+endwait,,,,,,,,,,,
+name,
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+endwait
+sprite,adv/image/character/316403/image/202.jpg,still2,0,0,1,0.5
+endwait,
+playbgm,/adv/sound/bgm/bgm_020.mp3,0,
+endwait,,,,,,,,,,,
+name,<size=32>Tenkai</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu316403_02_07.mp3
+msg,1,<size=32>Sao em lại là người “ở trên”……♡ Yan……んんぅ♡ Không♡ Em không thể……mở rộng nó ra……――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_08.mp3
+msg,1,<size=32>Em nói thật……em thật sự、 đỏ mặt……anh thấy mà phải không！ Cảm giác xấu hổ thế này là lần đầu tiên……đồ ngốc……kẻ biến thái。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_09.mp3
+msg,1,<size=32>Anh còn không……tắt đèn…… Khi em nói không nhìn được mặt anh、 anh lại bắt em mặc thế này……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_10.mp3
+msg,1,<size=32>Trước khi em nói không……anh lại hôn em……đã……――んっ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu316403_02_11.mp3
+msg,1,<size=32>Papa-kun trông có vẻ rất thích thú với em đặc biệt đang xấu hổ。Anh ấy vén chiếc quần lót dễ thương lên、 mở rộng nơi quan trọng……và trêu chọc。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Tenkai</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu316403_02_12.mp3
+msg,1,<size=32>Có lẽ……là do em tự chuốc lấy khi nói đây là món quà sinh nhật……và diễn lại chính mình như mọi khi ư？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_13.mp3
+msg,1,<size=32>Hay là……nhân tiện đây、 Papa-kun đang định trêu chọc em thật nhiều để em xấu hổ、 rồi yêu thương em đây？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/316403/image/201.jpg,still1,0,0,1,0.5
+endwait,
+spriteoff,still2,0
+endwait,
+playvoice,1,adv/sound/voice/adu316403_02_14.mp3
+msg,1,<size=32>À……anh nghĩ nói thích em sẽ khiến em vui……em cũng thích anh♡ Em yêu Papa-kun rất nhiều、 rất nhiều……――dù anh có trêu chọc em。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_15.mp3
+msg,1,<size=32>Chắc chắn……hôm nay Papa-kun sẽ bảo em tự làm phải không？ Để trêu chọc Tenkai-chan hay xấu hổ……đến cùng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_16.mp3
+msg,1,<size=32>Em thật tốt vì là của anh……vì cảm giác “thích” thật lòng、 chạm đến nơi sâu thẳm nhất của em……thật sự、 em sẽ phát điên mất。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_17.mp3
+msg,1,<size=32>Vậy thì……em sẽ cho anh vào…… Hãy nhìn em xấu hổ nhé……――À。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_18.mp3
+msg,1,<size=32>(Ôi……tay em run lên hết cả rồi、 đầu gối cũng không vững…… Sao thế、 ngay cả chỗ đó cũng nhạy cảm…… ánh mắt của Papa-kun、 thật đáng sợ)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_19.mp3
+msg,1,<size=32>(Việc……làm tình với “Otousan” và bị nhìn thấy……Sao mà……À、 nếu nghĩ thêm nữa em có thể khóc mất)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/316403/image/202.jpg,still2,0,0,1,0.5
+endwait,
+spriteoff,still1,0
+endwait,
+playvoice,1,adv/sound/voice/adu316403_02_20.mp3
+msg,1,<size=32>Này……nói em yêu anh lần nữa đi……thật lòng đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu316403_02_21.mp3
+msg,1,<size=32>Ừm……em cũng yêu anh……nên em mới cho anh vào。Dù anh là Otousan……em vẫn thích anh……――À。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/316403/image/203.jpg,still3,0,0,1,0.5
+endwait,
+spriteoff,still2,0
+endwait,
+playvoice,1,adv/sound/voice/adu316403_02_22.mp3
+msg,1,<size=32>Hya、♡ Ạ♡ Sao……Papa-kun♡ んぁ♡ Ạ♡ Haa♡ Cho em……vào đi……ぁ……あぁあぁぁ……――♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_23.mp3
+msg,1,<size=32>(Bị cho vào rồi♡ “Otousan” dương vật♡ Trong em♡ “Otousan” đã cho vào♡♡♡ Àf♡ Papa-kun、 sao……♡)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/316403/image/205.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still3,0
+endwait,
+playvoice,1,adv/sound/voice/adu316403_02_24.mp3
+msg,1,<size=32>A ha……cuối cùng thì、 anh cũng……muốn làm em đúng không？ Papa-kun、 muốn em……Àf♡ Fuu……thế à♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/316403/image/204.jpg,still4,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+playvoice,1,adv/sound/voice/adu316403_02_25.mp3
+msg,1,<size=32>Dương vật……đã chạm đến trước khi xuất tinh……tất cả đều truyền đến em。Ôi、 niềm vui đó、 em đang nếm trải nó……À♡ Haa♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_26.mp3
+msg,1,<size=32>Nhìn vào mắt anh、 em biết hết……anh nghĩ em thật xinh đẹp♡ Lưng em……cách anh lắc hông……cả mông em、 anh đều thích♡ Ehehe……khiêu dâm♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_27.mp3
+msg,1,<size=32>Làm sao đây……em thấy vui quá……A ha ha♡ Papa-kun、 anh thật giỏi……んっ♡ Fufufu♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/316403/image/205.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still4,0
+endwait,
+playvoice,1,adv/sound/voice/adu316403_02_28.mp3
+msg,1,<size=32>(Tay không còn run nữa……đầu gối cũng、 có lẽ sẽ cử động được……À♡ Dương vật、 cọ xát……theo một nghĩa khác、 thật chặt♡)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_29.mp3
+msg,1,<size=32>Vâng、……んんぅ♡ んは、ぁ♡ Không♡ Ạ……Fuu♡ Dương vật♡ Đừng nhìn……lúc em đi lấy nó……♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/316403/image/204.jpg,still4,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+playvoice,1,adv/sound/voice/adu316403_02_30.mp3
+msg,1,<size=32>んっ♡ Lắc lư……cách lắc hông vô dụng……♡ Àf♡ Papa-kun dương vật……cọ xát、 em muốn♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_31.mp3
+msg,1,<size=32>Em xấu hổ……nên không thể giỏi hơn được nữa♡ Nếu anh nghĩ em vụng về、 thì tự làm đi♡ Đồ ngốc♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/316403/image/205.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still4,0
+endwait,
+playvoice,1,adv/sound/voice/adu316403_02_32.mp3
+msg,1,<size=32>Kya！ んぅぅっ♡ À……dương vật♡ H、Ạ♡ Ya♡ Sao♡ Sao……Ạ♡ Em không cử động……mà♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_33.mp3
+msg,1,<size=32>Anh đang nhắm vào điểm yếu của em♡ Chậm rãi、 lắc lư♡ Anh không hề……làm mạnh……nhưng em vẫn cảm thấy thích thú……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_34.mp3
+msg,1,<size=32>Em đang bị Papa-kun làm cho thích thú……À♡ Ann♡ んぁ♡ Ạ♡ Chỗ này♡ Em thích♡ Chỗ này♡ Chỗ này♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/316403/image/206.jpg,still6,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+playvoice,1,adv/sound/voice/adu316403_02_35.mp3
+msg,1,<size=32>Em rất thích、 Papa-kun♡ Ạ♡ Haa♡ Ạっ♡ Ya、♡ Ạ♡ Siết chặt……♡ Yaan♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_36.mp3
+msg,1,<size=32>Chỉ mình em……cảm nhận……À♡ Haa♡ Àっ♡ Àっ♡ Dù chậm rãi như vậy♡ Em phát điên vì xấu hổ mất♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_37.mp3
+msg,1,<size=32>Em……sẽ lên đỉnh……bỏ lại “Otousan”♡ Àf♡ Em♡ Sẽ lên đỉnh……ngay、 bây giờ♡ Ua♡ Ạ♡ Ạ♡ Ạ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_38.mp3
+msg,1,<size=32>Em không muốn……lên đỉnh một mình♡ Papa-kun♡ Em xấu hổ lắm♡ Đừng bỏ em……làm cùng em đi♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_39.mp3
+msg,1,<size=32>Làm ơn đi♡ Như mọi khi、 mạnh mẽ lên♡ Làm loạn lỗ nhỏ của em đi♡ Làm cái em thích đi♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_40.mp3
+msg,1,<size=32>Làm ơn、 Otousan……À♡ Hiuっ♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/316403/image/207.jpg,still7,0,0,1,0.5
+endwait,
+spriteoff,still6,0
+endwait,
+playvoice,1,adv/sound/voice/adu316403_02_41.mp3
+msg,1,<size=32>À hiっ♡ Hiっ♡ Hiààっ♡ Àっ♡ んぁ……Ann♡ Pa、Pa♡ Ya♡ Ạ♡ Đột nhiên、 sâu……Ua♡ À♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_42.mp3
+msg,1,<size=32>Hiu♡ U♡ Ạ♡ Ạ♡ Ya♡ Ạ♡ Mông♡ Mông của em♡ Anh tự ý di chuyển nó、 và lắc lư……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_43.mp3
+msg,1,<size=32>Àっ♡ Ạ♡ Ạ♡ Tuyệt vời♡ Tuyệt vời đến chỗ……sắp lên♡ Sắp lên nhiều lần♡ Àf♡ Ua♡ Ạ♡ Ạ♡ Yaan♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_44.mp3
+msg,1,<size=32>Papa-kunっ♡ Cái này♡ Cái này không được♡ Ạ♡ Nhanh、 quá♡ Lớn♡ Em nhận quá nhiều rồi♡ Hiààà♡ À♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_45.mp3
+msg,1,<size=32>Ya♡ Không thể♡ Cố nhịn♡ Không thể được rồi♡ Ạ♡ Ạ♡ Papa-kun♡ Không thể nữa rồi♡ Không thể mà♡ À♡ Không thểえ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+flash,255,255,255,2,0.5,0.5
+endwait
+
+
+playvoice,1,adv/sound/voice/adu316403_02_46.mp3
+msg,1,<size=32>Higuu♡ Ua♡ Àààààà♡ Àーっ♡♡♡ Hià♡ Àーっ♡♡♡ Dừng lại♡ Ha hi♡ Hiuuuu♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_47.mp3
+msg,1,<size=32>《Trời ơi、 đầu óc em♡ đang quay♡ quay mãi♡♡♡ Chà xát chim nhỏ♡ vang vọng thẳng vào đầu em đây♡♡♡》</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_48.mp3
+msg,1,<size=32>《Ưm♡ Ưm không ngừng♡♡♡ Chim nhỏ♡ đâu rồi♡♡♡ Em không biết mình đang chà xát ở đâu♡ Cứ như đầu em đang bị chà xát vậy♡》</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_49.mp3
+msg,1,<size=32>《Bay♡ Bay lên nào♡ Em♡ Đến 'bố♡'♡ Được yêu thương nhiều đến vậy…… Em hạnh phúc quá……――Á♡》</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_50.mp3
+msg,1,<size=32>《'YÊU ANH'》</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+flash,255,255,255,4,0.3,1.0
+endwait
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+sprite,adv/image/character/316403/image/208.jpg,still8,0,0,1,0.5
+endwait,
+spriteoff,still7,0
+endwait,
+playvoice,1,adv/sound/voice/adu316403_02_51.mp3
+msg,1,<size=32>――……Áh♡ Phù♡ Suhu……ưaaa……áa……♡ Thích……quá……uá……áa……――áhá♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_52.mp3
+msg,1,<size=32>（Áa……Em muốn cho bản thân trông thật tốt dù chỉ một chút……đã bay mất rồi♡ Vì muốn trông thật đáng yêu nên em xấu hổ……Tình yêu như vậy……đã từng tồn tại mà♡）</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_53.mp3
+msg,1,<size=32>（Tinh dịch được bắn vào tim……vẫn còn……chảy ra♡ Tất cả đã bay đi hết rồi……Em yêu anh、 hạnh phúc、 và tràn đầy♡）</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/316403/image/209.jpg,still9,0,0,1,0.5
+endwait,
+spriteoff,still8,0
+endwait,
+playvoice,1,adv/sound/voice/adu316403_02_54.mp3
+msg,1,<size=32>Bố……bố thật……tàn nhẫn quá……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_55.mp3
+msg,1,<size=32>Em thấy như mình đã cháy sạch phần trái tim dành cho tình yêu♡ Chắc là……từ giờ chúng ta không thể làm bố con bình thường được nữa rồi♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_56.mp3
+msg,1,<size=32>Tốt rồi nhé、 bố à…… Con yêu bố。Không phải với tư cách là bố、 mà là một chàng trai……áhá……há、 phù……――nh♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/316403/image/210.jpg,still10,0,0,1,0.5
+endwait,
+spriteoff,still9,0
+endwait,
+playvoice,1,adv/sound/voice/adu316403_02_57.mp3
+msg,1,<size=32>Á……há♡ Há phù♡ Ra nhiều thật đấy……áa♡ Em đáng lẽ không thể có con được mà……hì hì♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_58.mp3
+msg,1,<size=32>Thần chiến tranh thật kỳ lạ……ngay cả khi chỉ là suy nghĩ thôi cũng có thể trở thành hiện thực♡ Chắc chắn、 khoái cảm vừa rồi chính là 'kinh nguyệt đầu tiên' của em……――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu316403_02_59.mp3
+msg,1,<size=32>Cảm giác thụ tinh cho trứng của con gái thế nào hả……bố à？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+bg,color_0_0_0,0,255
+endwait,,,,,,,,,,,
+spriteoff,all,1
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Tenkai</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu316403_02_60.mp3
+msg,1,<size=32>Vậy sao……Vậy thì、 em sẽ cầu mong cho sự làm tổ nhé。Nếu may mắn、 bố có thể thấy mặt cháu của mình đấy……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+
+
+fadeinblack,0.5
+endwait
+name, 
+endwmsg, 
+spriteoff,all,0.5
+endwait
+bgoff,1.0
+stopbgm
+endwait

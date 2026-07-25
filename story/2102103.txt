@@ -1,0 +1,480 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg5000901.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_001.mp3,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Ôi。。。cảnh vật đột nhiên thay đổi nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,arice,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:001,mid,-300,-220,0.8,0.5,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Đây là vùng đất hoang gần thành phố nô lệ Orb。Lạnh đi khi đến gần phương Bắc là điều đương nhiên。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Đây là một ví dụ về thời tiết bất thường do Ma Vương thống trị。Cho đến đây、 nơi này đã bị chi phối bởi 'Ngọn lửa Ragnarok'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Ý cậu là nó được sưởi ấm bởi tàn dư nhiệt của hắn ta sao。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+stopbgm,0.2
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,jan1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:005,jan,0,0,0,0,,,,
+imgconf,jan,jan1,30,-750,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>—*phụt*—</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+playbgm,adv/sound/bgm/bgm_013.mp3,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:005,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Này người khuân vác hành lý、 vất vả quá！ Jeanne hắt hơi trông đáng yêu quá đi！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:003,dan,300,-320,0.7,0.5,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:004,mid,-300,-220,0.8,0,,,,
+anm,tint,dan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Alice。。。Em lo lắng cho chuyện đó hơn là tình hình hiện tại sao。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:000,jan,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0.5,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Ừm、 vì nó đáng yêu mà。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:002,jan,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>A ha ha。。。Alice đúng là hơi kỳ lạ đó nha。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Đúng rồi。。。Cậu mặc bộ đồ mỏng manh và tuyệt đẹp như vậy、 có bị lạnh không？ Tớ có nên giật lấy cái áo choàng của lão già kia cho cậu không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Ể。。。A。。。Ưu。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:000,jan,-300,-220,0.8,0,,,,
+msg,0,<size=32>…………Ừm。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:002,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:007,jan,-300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>K-không sao đâu。。。Mà này、 Alice、 lại đây một chút。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:005,arice,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Hả、 gì vậy。。。？ Tớ hạnh phúc vì đôi môi xinh xắn của Jeanne đang ở gần tai tớ nè。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Nghe này。。。Ưu。。。—</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Ừm？ Cậu ngại。。。là sao？ Là người trông trẻ à？ À、 ý cậu là chuyện khuân vác hành lý。。。Ưm ưm ưm？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0,,,,
+msg,0,<size=32>Tớ không hiểu sao cậu lại thấy cái đó ngầu hay ngại ngùng、 nhưng nếu Jeanne nghĩ vậy thì cứ lấy cái áo choàng đi thôi！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:005,jan,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Gi-giọng cậu to quá！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Dù nói vậy。。。nhưng Jeanne、 trước đây cậu vẫn để cho lão già đó bế hay cõng mà。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0,,,,
+msg,0,<size=32>Thật lòng mà nói、 việc cậu trốn trong áo choàng của lão già đó trông đáng yêu lắm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:000,jan,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>T-tớ đã làm vậy sao。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:006,arice,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>…………Cậu vẫn chưa nhớ lại được nhiều sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Ừm。。。Chuyện về 'Người trông trẻ' — về Papa。。。Sao cứ mãi luẩn quẩn trong đầu Jeanne vậy。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:006,jan,-300,-220,0.8,0,,,,
+msg,0,<size=32>Jeanne biết người đó là người quan trọng ngay từ khi nhìn thấy mặt người đó。Nhưng、 Jeanne không thể nhớ lại 'quá khứ'。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>。。。Đầu cậu có đau không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:002,jan,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Ừm。。。Không sao đâu、 Alice。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Vậy。。。thì không cần lo lắng gì cả。Dù sao thì、 không nhớ lại chuyện về lão già đó cũng không sao đâu！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:007,arice,300,-220,0.8,0,,,,
+msg,0,<size=32>Dù sao thì hắn ta cũng chẳng thay đổi gì cả。Là một kẻ biến thái vừa yêu Jeanne say đắm、 vừa yêu cả tớ nữa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0,,,,
+msg,0,<size=32>Những lúc như vậy、 cứ để hắn ta lo lắng và nịnh nọt là được。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:007,jan,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>…………Ừm♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+bg,color_0_0_0,1,255
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,jan1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:002,jan,0,0,0,0,,,,
+imgconf,jan,jan1,30,-750,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>—。。。Cảm ơn。。。Alice。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+bg,adv/image/bg/bg5000901.jpg,1,255
+endwait
+
+playbgm,adv/sound/bgm/bgm_009.mp3,0
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:006,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0.5,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Tướng quân。。。Trí nhớ của Jeanne vẫn còn。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Đó là ngay sau khi tiêu diệt Ma Vương。。。Ban đầu、 chúng tôi lo ngại về ảnh hưởng của Ánh sáng Đỏ。。。nhưng。。。cơ thể cô ấy khỏe mạnh、 thậm chí còn tốt hơn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Cô ấy nhớ tôi và Alice、 nhưng chỉ có ký ức về Tướng quân là hoàn toàn biến mất、 như thể 'đã sống một cuộc đời khác'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0,,,,
+msg,0,<size=32>Chẳng lẽ、 chiến trường ở Vương quốc đã mất Franflawa đã gây ra cú sốc mạnh cho Jeanne sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:003,mid,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Chứng quên lãng do căng thẳng sẽ thuyên giảm theo thời gian。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0,,,,
+msg,0,<size=32>Vấn đề hơn cả là。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Cánh tay của Alice'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:004,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0.5,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Trong lúc tôi và Midway đang truy đuổi Ma tộc、 Jeanne đã được bao bọc bởi 'Tơ lụa Ánh sáng'、 còn Alice thì mất đi cánh tay。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0,,,,
+msg,0,<size=32>Người duy nhất chứng kiến cảnh tượng đó là Tướng quân。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Lúc đó、 tôi và Reishiki đã bị cầm chân bởi Ma tộc mạnh mẽ、 chỉ có Alice chạy tới được。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:000,mid,-300,-220,0.8,0,,,,
+msg,0,<size=32>Kết quả' còn lại là 'Chủ tịch' bị thương nặng、 Alice nói rằng mình đã mất cánh tay。。。và Jeanne bất tỉnh。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Theo lời khai của Alice、 Chủ tịch đã bị vỡ giáp và gục ngã、 Jeanne thì bị bao vây bởi Ma tộc。。。Rồi、 ánh sáng đã giáng xuống。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Tướng quân và Jeanne mất trí nhớ ngắn hạn、 còn Jeanne thì。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Reishiki。。。Liệu có khả năng Tướng quân cũng bị 'mất ký ức về ai đó' giống như Jeanne không。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Tướng quân nhớ tên tất cả những đứa trẻ ở Vườn Sansan。Kể cả những đứa đã độc lập và sống trong thành phố。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:003,mid,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Jeanne cần lấy lại ký ức mới biết được sự thật。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Ừm。。。Tôi sẽ ghi nhớ vụ này dưới mật danh 'Cánh tay của Alice'。Trong lúc đó、 chúng ta hãy bảo vệ Tướng quân và Jeanne。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>— Đã rõ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+bg,color_0_0_0,1,255
+endwait
+
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

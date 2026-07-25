@@ -1,0 +1,414 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg0100201.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_014.mp3,0
+endwait
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:000,val,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:000,rag,400,-220,0.8,0.5,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Minashigo là—sức mạnh sinh ra để chống lại bất hạnh của những đứa trẻ mang nỗi buồn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Einherjar của Asgard cũng giống như Minashigo。Minashigo cũng tồn tại trong thế giới của Ma Vương—</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:001,rag,400,-220,0.8,0,
+msg,0,<size=32>Và Minashigo có một điều cấm kỵ。。。đó là 'Mamimno Hanayome'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Làm ô uế linh hồn cao quý của Minashigo bằng linh hồn ô uế của Ma Tộc。Linh hồn vô tội của dũng sĩ rất dễ bị vấy bẩn và nhanh chóng sa đọa thành nô lệ của Ma Tộc。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2,,
+bg,color_0_0_0,1,255
+endwait
+
+spriteatlas,adv/image/character/303501/atlas/stand_a,body:000,hana,300,-220,0.8,0.5,,,
+spriteatlas,adv/image/character/303401/atlas/stand_a,body:000,me,-300,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Ma Tộc là những linh hồn yếu đuối、 không thể trở thành Minashigo。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Ban đầu、 họ là những chiến binh đã chết ở các thế giới khác nhau、 thông qua 'Chisui no Mandara'、 bị chính tâm hồn yếu đuối của mình ăn mòn và tái sinh。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+bg,adv/image/bg/bg0100201.jpg,1,255
+endwait
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:000,val,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:000,rag,400,-220,0.8,0.5,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Linh hồn của đàn ông kỳ lạ thay thường trở thành Ma Tộc、 nhưng những trinh nữ có linh hồn mạnh mẽ chịu đựng được Mandara sẽ được sinh ra với tư cách là 'Minashigo'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:001,rag,400,-220,0.8,0,,,,
+msg,0,<size=32>Thiện và ác sinh ra từ cùng một Mandara。。。Đây là lý do tại sao Ma Tộc có thể làm ô uế và đọa lạc linh hồn của Minashigo。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:006,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:006,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Ta nghe nói Ma Tộc coi Minashigo mà họ nô dịch như gia đình。'Hanayome'。。。Thật là một cách gọi ác độc không thể nghe nổi。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:001,rag,400,-220,0.8,0,,,,
+msg,0,<size=32>Ngươi có cho rằng ta là kẻ vô đạo khi lợi dụng Minashigo của Nirvana không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:001,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>Không。。。Hành động của Ragnarok-sama là vì tương lai của Asgard。Tôi—không。。。tất cả chúng tôi đều biết ơn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:001,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Đúng vậy。。。Đúng như vậy、 Sigrún。Đối với ta、 không có gì có thể ưu tiên hơn tương lai của các ngươi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:004,rag,400,-220,0.8,0,,,,
+msg,0,<size=32>Vậy mà—tại sao bọn trẻ lại ra nghênh chiến！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:006,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:004,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Tại sao。。。Ta đã bao giờ giao cho các ngươi nhiệm vụ phải chết chưa！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:000,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>Chúng tôi。。。là những linh hồn dũng cảm được nuôi dưỡng để chiến đấu trong Ragnarok。Và là những người lựa chọn Einherjar cao quý。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:002,val,-300,-220,0.8,0,,,,
+msg,0,<size=32>Dù hình thức có khác、 đây là một 'cuộc chiến' đặt cược tương lai của Asgard。Liệu chúng tôi có thể không cầm kiếm sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:000,val,-300,-220,0.8,0,,,,
+msg,0,<size=32>Giờ Ragnarok-sama đã trở thành 'Ma Vương'、 Valkyrie chính là tiên phong của Ma Vương。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Nếu mục đích là bẻ gãy trái tim của Minashigo Nirvana không có sự chuẩn bị、 thì việc bị bắt làm nô lệ、 chỉ là Minashigo đã mua sẽ không đủ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:004,val,-300,-220,0.8,0,,,,
+msg,0,<size=32>Chúng tôi、 Arc Valkyrie、 chiến đấu với sự chuẩn bị！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:006,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>…………！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:002,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:001,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Sigrún。。。Sức mạnh có thể đối đầu với Tai Họa đã biến mất khỏi vũ trụ này。Chúng ta đã khuất phục với tư cách là kẻ bại trận。。。và giờ chỉ còn là gia súc cầu xin mạng sống。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:000,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>。。。Vâng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:001,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Các Thần Chiến Bại trước Tai Họa đã phải chịu đựng sự tra tấn、 đe dọa、 và cuối cùng là tẩy não không thể tưởng tượng nổi。。。tất cả đều liên quan đến 'cốt lõi' của Thần Chiến。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Việc các Thần Chiến bị điên và phục tùng Tai Họa là do sự điên cuồng trên chiến trường và 'tinh thần tiêu cực' như phân biệt sự sống、 vốn được宿す như bản năng、 đã khuếch đại và trở nên điên loạn—để trở thành Ma Vương。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:006,rag,400,-220,0.8,0,,,,
+msg,0,<size=32>Trong trường hợp của ta、 Ragnarok mà tên gọi này bắt nguồn—tức là、 'Con thú tượng trưng cho sự hủy diệt' và 'Thế giới tái sinh' tồn tại như cốt lõi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Asgard、 nơi thiếu người bảo vệ thế giới và bị Tai Họa tàn phá。Nếu ta còn sót lại bị diệt vong、 bản thân sự tồn tại sẽ lung lay và không lâu nữa sẽ biến mất—</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:002,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>—Nhưng、 Ragnarok-sama đang phục tùng Tai Họa vì sự sáng tạo của 'Tân Thế Giới Izavel' sau khi Asgard diệt vong。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:000,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:002,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>Ragnarok-sama、 người đã phải giết người bảo vệ thế giới、 Odin-sama。。。Ngài cũng đang bảo vệ ngài ấy。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:002,val,-300,-220,0.8,0,,,,
+msg,0,<size=32>Việc phong ấn Odin-sama tại Lâu đài Franfleur là để đảm bảo cho tương lai sau khi thất bại、 và để ngài ấy cai quản nơi đó。。。phải không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:000,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Nếu 'Odin hiện tại' có ý đó thì。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:006,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>Chúng tôi。。。Valkyrie、 không muốn mất Ragnarok-sama。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:006,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:000,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>。。。Minashigo mà Ragnarok-sama đã đi gặp、 liệu có đến được Minashigo no Yuusha không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:006,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Đừng quá đặt hy vọng vào Minashigo no Yuusha。。。Đối với Tai Họa、 đó chỉ là sự tồn tại không hơn gì 'vật hiến tế'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Cuộc xâm lược Nirvana là thử thách để 'nuôi dưỡng Minashigo'。Máu và bất hạnh chảy ra từ chiến tranh sẽ đánh thức Minashigo。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:003,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>Tại sao Tai Họa đó lại làm những việc như nuôi dưỡng Minashigo。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:003,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>。。。Đối với kẻ dị thường đó、 Minashigo có lẽ giống như rượu ngon。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:001,rag,400,-220,0.8,0,,,,
+msg,0,<size=32>Hắn muốn nhấm nháp、 say sưa。。。máu và tuyệt vọng của Thánh Nữ đã trở thành Yuusha。。。Thần Chiến sinh ra từ máu chảy trong chiến tranh—</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:006,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>Tai Họa。。。có ý định ăn Minashigo no Yuusha sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:001,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Ngoài điều đó ra、 ta không nghĩ ra lý do nào khác để nuôi dưỡng Yuusha。Hắn không có sự cao thượng nào để mong muốn sự hủy diệt của chính mình。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:000,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>。。。Ragnarok-sama。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:006,val,-300,-220,0.8,0,,,,
+msg,0,<size=32>Bất hạnh của Minashigo' cũng đối với Ragnarok-sama—</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:004,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+shake,0.1,4,20,20
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Sigrún！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:005,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>…………！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:004,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>。。。Đừng nói nữa。。。！！ Nếu ta mất đi ngươi、 ta sẽ—</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:006,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>。。。Xin lỗi。。。Ragnarok-sama。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:001,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Chỉ cần bạn tin tưởng tôi。Thế giới này。。。Asgard、 tôi sẽ bảo vệ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Dù cho thân xác này có tan biến。。。chỉ cần có thể nối dài tương lai của Asgard、 và cả mạng sống của Odin、 tôi nguyện tan biến vào hoàng hôn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:006,rag,400,-220,0.8,0,,,,
+msg,0,<size=32>Hãy sống sót。。。Các ngươi nhất định phải。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:006,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>………… Vâng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+bg,color_0_0_0,1,255
+endwait
+
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+bg,adv/image/bg/bg0100201.jpg,1,255
+endwait
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:001,rag,100,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Có những người tôi đã quyết tâm bảo vệ。。。Dù có phải lết trong bùn lầy、 tôi cũng phải giữ vững ý chí này。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:004,rag,100,-220,0.8,0,,,,
+msg,0,<size=32>Tương lai chỉ có tuyệt vọng、 tôi sẽ thiêu rụi nó cho mà xem。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

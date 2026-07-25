@@ -1,0 +1,442 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg0001201.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_001.mp3,0
+endwait
+
+name,
+msg,0,<size=32>Cảng quốc Zeta · Khu vực rừng rậm</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:000,mid,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:006,arice,300,-220,0.8,0.5,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>——A、 đã thiếu nụ cười của Jeanne rồi đây。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Chúng ta còn chưa hành quân được hai tiếng đâu、 Alice。Có hơi hao nhiên liệu quá không……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Bị cái kẻ ăn sắt vụn như cô nói thế thì tệ nhất đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0,,,,
+msg,0,<size=32>Nhưng mà、 thử nghĩ xem nào…… cái đội hình này……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+endwait
+
+msg,0,<size=32>Có Reishiki nhìn thì bình thường mà lại nhiệt huyết đến đáng sợ đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+
+endwait
+
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:002,rei,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Tướng quân、 lần sau tìm thấy ma dân thì hãy dùng cho việc huấn luyện chiến đấu của Alice nhé。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+
+endwait
+
+
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0,,,,
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:000,mid,-300,-220,0.8,0.5,,,,
+anm,tint,mid,150_150_150,0.0001,0
+
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Rồi có ông già đen thui to lớn đeo đồ đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:006,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0.5,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Rồi con chó ngu đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:000,mid,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Có con chó nào à？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:007,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Đi bộ hai tiếng với mấy người này thì chán chết mất thôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Tuy nhiên、 lần tác chiến này là chiến dịch chớp nhoáng、 sau khi để lại lực lượng phòng thủ căn cứ tại Zeta。Vì không thể hành quân với lực lượng lớn、 nên đội hình này là hợp lý。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:003,mid,-300,-220,0.8,0,,,,
+msg,0,<size=32>Người bảo vệ thế giới mạnh nhất、 Chiến thần mạnh nhất…… và cả Black Knight nữa。Alice cũng ẩn chứa tố chất mà Minashigo thông thường không có。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:001,mid,-300,-220,0.8,0,,,,
+endwait
+
+
+msg,0,<size=32>Dù có chạm trán ma dân、 cũng sẽ tiêu diệt trong chớp mắt và hoàn thành áp chế。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Sức chiến đấu gì đó tôi chẳng quan tâm…… bây giờ tôi đang nói về cái 'chán ngắt' suốt hai tiếng này đây。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Hễ mở miệng là huấn luyện đặc biệt của người bảo vệ thế giới、 tên Chiến thần ngu ngốc lắm mồm chán òm、 và ông già đeo đồ chưa nói lấy một lời từ nãy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:007,arice,300,-220,0.8,0,,,,
+msg,0,<size=32>Có biết làm cho cô nàng Alice dễ thương nhất thế giới này chán đến mức nào không hả？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:010,mid,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Chẳng phải Midway đây đang làm bạn tán gẫu với cô đó sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:004,mid,-300,-220,0.8,0,,,,
+msg,0,<size=32>Hả？ Alice…… nãy cô có nhắc đến tên Chiến thần nào khác ngoài tôi không？ Nói là ngu ngốc lắm mồm…… rốt cuộc là vị Chiến thần nào đã đi cùng vậy nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Đúng là đồ ngốc nhất thế gian。Haa…… này、 ông già？ Jeanne không nói、 nhưng đáng lẽ có thể đưa mấy Minashigo khác đến chứ nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0,,,,
+msg,0,<size=32>Có lý do gì mà bắt buộc phải là nhiệm vụ thâm nhập sao？</size>,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,mid,0,
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,-300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Ừm nhỉ…… Alice nghĩ nếu ma dân và con người đánh nhau、 thì bên nào sẽ thắng？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>…… Cả lũ tôi đánh bay hết được không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Thì tinh thần thì đáng khen、 nhưng bánh vẽ thì không ăn được đâu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,-300,-220,0.8,0,,,,
+msg,0,<size=32>Nếu dẫn quân、 Ma vương chắc chắn sẽ nhận ra hành động của chúng ta。Lũ ma dân với số lượng lấp đầy chân trời sẽ được triệu tập để đón đánh。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:005,arice,300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Uge……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Đối lại、 quân đội của chúng ta dù gom lại cũng chưa đến trăm Minashigo、 và vài Chiến thần cực ít đã được tướng quân thu phục và hợp tác với con người……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Nhờ có căn cứ và tường thành của quốc gia cảng Zeta、 cùng với vô số kết giới đã xây dựng đến giờ、 cuối cùng mới bảo vệ được con người khỏi mối đe dọa của ma dân。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,-300,-220,0.8,0,,,,
+msg,0,<size=32>Nếu chiến tranh toàn diện nổ ra、 hiển nhiên chúng ta sẽ thua vì chênh lệch số lượng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Thế nên mới để mọi người ở lại Zeta、 hả。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Đúng vậy…… dù có đánh bại Ma vương、 nhưng nơi về bị giày xéo thì cũng vô nghĩa thôi、 phải không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,-300,-220,0.8,0,,,,
+msg,0,<size=32>Ít nhất、 nếu không phá hủy 'Chisuino Man Dara' kẻ gọi ma dân vào Nirvana、 thì chiến tranh toàn diện là bất khả thi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Thế nên mới định lôi con Jeanne đang sợ hãi đi cùng、 phải không。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>…… Alice、 đừng khinh thường đứa bé đó quá。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Sức mạnh ẩn chứa trong Jeanne là sức mạnh của Thánh nữ vô tội。Vô số bất hạnh và tuyệt vọng sẽ khiến sức mạnh của Minashigo trở nên mạnh mẽ hơn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,-300,-220,0.8,0,,,,
+msg,0,<size=32>Giành lại vong quốc Franfleur là nguyện vọng tha thiết của Jeanne。Đứa bé ấy nhất định…… sẽ không chịu gục ngã mãi đâu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:008,rei,-300,-220,0.8,0,,,,
+msg,0,<size=32>Đứa bé ấy sẽ đứng dậy và đuổi theo chúng ta。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Hừ…… vậy thì、 để cho đứa bé ấy không phải sợ hãi、 chúng ta mau mau đánh bay Ma vương đi chứ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0,,,,
+msg,0,<size=32>Tôi không muốn thấy cảnh nó khóc ở nơi bố mẹ nó đã chết đâu——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+name,
+msg,0,<size=32>——Paki</size>,,,,,,,,,
+clickwait,,,,,
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:002,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:005,arice,300,-220,0.8,0.5,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>………… Ông già vô tư kia？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0,,,,
+msg,0,<size=32>Không、 ông…… từ nãy đến giờ cứ im lặng、 đang làm gì vậy？ Cứ lặng lẽ bẻ cành cây rắc rắc、 khá là rùng mình đấy……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>À、 là 'shiori' đó à……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Cái gì đấy…… cái mà mọi người kẹp trong sách ấy hả？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Nguồn gốc giống nhau đấy…… viết là bẻ cành、 gọi là shiori (bẻ cành)。Là mẹo để không bị lạc đường về。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Hừm…… có vẻ tỉ mỉ、 hợp với ông già nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Nghe nói hồi xưa Jeanne được cha của Franfleur dạy cho。Đứa bé ấy mỗi khi đi dã ngoại cũng thường làm vậy nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Này、 công việc này quá đẹp để mấy người đàn ông già như ông làm đấy。Để tôi làm cho、 ông tránh ra đi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:005,dan,0,-320,0.7,0.5,,,,
+endwait
+
+shake,0.2,2,20,0,dan,,,
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>……！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:000,mid,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Alice à、 cô toàn nghĩ về Jeanne thôi nhỉ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+stopbgm,0.5
+spriteoff,all,0.5
+bg,color_0_0_0,1,255
+endwait
+
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+bg,adv/image/bg/bg0001202.jpg,1,255
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>……dấu vết của Shiori。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Ba……——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

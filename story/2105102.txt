@@ -1,0 +1,579 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+stopbgm,,,,,,,,,,,
+fadeinblack,0,,,,,,,,,,
+bg,adv/image/bg/bg5000303.jpg,0,,,,,,,,
+endwait,,,,,,,,,,,
+fadeoutblack,1.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_038.mp3,0,
+endwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>——Tôi mang trong mình những lời cầu nguyện của những người tôn thờ mặt trời。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Tướng quân——Tai họa của ngôi sao đen 'Dan Dandelion' đã thức tỉnh vì tình yêu dành cho Minashigo、 phản ứng mạnh mẽ với thần thoại mặt trời、 có thể chữa lành phần nào cơ thể bị thương của mình。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/ef/noise_1.png,noise_1,0,0,1,0.2
+endwait
+playse,/adv/sound/se/noise_1.mp3
+endwait,,,,,,,,,,,
+spriteoff,noise_1,0.1
+endwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Cả ngày hôm đó khi thua trận trước tai họa của ngôi sao trắng và chạy trốn thoát thân。。。cũng đã từng nép sát vào nhau như thế này。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,rei1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei2,0,0,0,0,,,,
+imgconf,rei2,rei1,80,-800,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>――Tướng quân</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Kể từ lúc đó、 tôi đã trở nên yếu đuối đến mức nào？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Ít ra thì không thể so sánh với lúc rời quê hương để đối đầu với tai họa và sa đọa xuống vùng đất này。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Để thay đổi quỹ đạo rơi của tòa thành trên trời、 Tướng quân đã vung kiếm。Tôi、 thậm chí không rút kiếm、 đã chạy ra che chở cho lũ trẻ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Quên mất sứ mệnh、 chỉ cố gắng trở thành lá chắn cho người mình yêu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Tôi。。。đã trở nên ngu ngốc qua vai trò làm mẹ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>………………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,dan1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:006,dan2,0,0,0,0,,,,
+imgconf,dan2,dan1,0,-1360,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>――…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:000,dan2,0,0,0,0,,,,
+imgconf,dan2,dan1,0,-1360,,,0,2,2,0
+endwait,,,,,,,,,,,
+
+
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,rei1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei2,0,0,0,0,,,,
+imgconf,rei2,rei1,80,-800,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>……Tốt quá、 ngài đã tỉnh dậy rồi</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+stopbgm,0.4,,,,,,,,,,
+endwait
+bg,adv/image/bg/bg0500301.jpg,1,255
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_004.mp3,0,
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………――ッ！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Tướng quân、 xin đừng gắng sức。Hiện tại an toàn đã được đảm bảo</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+msg,0,<size=32>Tướng quân đã rút kiếm để phá hủy dị giới đang rơi xuống、 và bị mất ý thức do cú va chạm</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+msg,0,<size=32>Đây không phải Sansan Garden。。。Có lẽ là lãnh địa của Ma vương còn sót lại。。。Bên trong tòa thành trên trời đã rơi xuống――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+bg,color_0_0_0,1,255
+endwait
+bg,adv/image/bg/bg0500101.jpg,1,255
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Ma đô trên trời 'Olympus</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+msg,0,<size=32>Nếu dự đoán của Thần binh Neptune khi điều tra khu vực xung quanh là đúng、 thì dị giới này là lãnh địa của Ma vương Titanomachia</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+msg,0,<size=32>Hiện tại、 Neptune cùng xâm nhập vào dị giới này đang thám hiểm xung quanh、 nhưng đã xác nhận có núi lơ lửng trên trời、 thậm chí còn có cả thành phố</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+msg,0,<size=32>Ngoài ra。。。Không xác nhận được sự hiện diện của các Chiến thần đồng minh bao gồm Midway。Có lẽ đã bị phân tách trong cuộc xung đột ma đô</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+bg,color_0_0_0,1,255
+endwait
+bg,adv/image/bg/bg0500301.jpg,1,255
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:001,dan,0,-320.0,0.7,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,dan,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,0,-220.0,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Vâng。。。Lấy ngôi đền này làm căn cứ、 tôi đã chăm sóc cơ thể của Tướng quân。Cảnh giới xung quanh thì Jeanne và những người khác。。。– Xin hãy đợi！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,rei,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:004,dan,0,-320.0,0.7,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………ッ</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,dan,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,0,-220.0,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Nhờ truyền sức mạnh của tôi、 cơ thể ngài đã hồi phục một chút、 nhưng không ở trạng thái có thể đứng dậy chiến đấu được</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,0,-220.0,0.8,0,,,,
+msg,0,<size=32>Tôi hiểu tâm trạng lo lắng cho các Minashigo。Nhưng bây giờ xin hãy nghỉ ngơi đi。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,rei,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:006,dan,0,-320.0,0.7,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,dan,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,nepu1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/100301/atlas/stand_b,body:002,nepu2,0,0,0,0,,,,
+imgconf,nepu2,nepu1,100,-780,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Neptune</size>,,,,,,,,,,
+msg,0,<size=32>Có cảm giác đáng sợ nhưng – cậu dậy rồi à？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100301/atlas/stand_b,body:001,nepu,-300,-220.0,0.8,0.5,,,,
+anm,tint,nepu,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220.0,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Neptune。。。Tướng quân bây giờ。。。――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100301/atlas/stand_b,body:001,nepu,-300,-220.0,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Neptune</size>,,,,,,,,,,
+msg,0,<size=32>Phải tuyệt đối yên tĩnh chứ。。。Nhưng cái tên cuồng Minashigo đó、 không nhìn thấy mặt các cô con gái thì không yên lòng đâu</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100301/atlas/stand_b,body:000,nepu,-300,-220.0,0.8,0,,,,
+msg,0,<size=32>Mấy đứa Minashigo ở ngoài kia cũng run rẩy vì lo lắng。Cậu biết là nên cho bọn nhỏ gặp nhau ngay bây giờ chứ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:007,dan,0,-320.0,0.7,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,dan,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100301/atlas/stand_b,body:002,nepu,-300,-220.0,0.8,0.5,,,,
+anm,tint,nepu,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220.0,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Tướng quân。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100301/atlas/stand_b,body:002,nepu,-300,-220.0,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Neptune</size>,,,,,,,,,,
+msg,0,<size=32>Làm cho họ yên lòng đi。。。Nào、 bà mẹ cậu hãy đi gọi họ。Nếu biết Kuro-chan an toàn、 họ sẽ không gây ồn ở đây đâu</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,300,-220.0,0.8,0,,,,
+anm,tint,nepu,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>。。。Phải nhỉ</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:001,dan,0,-320.0,0.7,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,dan,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100301/atlas/stand_b,body:001,nepu,0,-220.0,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Neptune</size>,,,,,,,,,,
+msg,0,<size=32>À。。。Reishiki có vẻ như đang suy nghĩ quá độ。Con gái có gương mặt như thế thì nguy hiểm lắm nha？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100301/atlas/stand_b,body:001,nepu,0,-220.0,0.8,0,,,,
+msg,0,<size=32>Cũng có lúc làm ra những chuyện ngu ngốc như Gigant Machia。Tuy tự xưng là Thần binh、 nhưng thần không phải là toàn năng như con người nghĩ đâu</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100301/atlas/stand_b,body:002,nepu,0,-220.0,0.8,0,,,,
+msg,0,<size=32>Bình thường thì nghĩ là Kuro-chan sẽ xoay xở được。。。mà、 ta có thể thảnh thơi được。。。nhưng mà。。。――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,nepu,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:001,dan,0,-320.0,0.7,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,dan,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100301/atlas/stand_b,body:000,nepu,0,-220.0,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Neptune</size>,,,,,,,,,,
+msg,0,<size=32>Phải rồi。。。Trước hết、 hãy giới thiệu đây là đâu đi</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,nepu,0.5
+endwait,,,,,,,,,,,
+
+
+msg,0,<size=32>Ma đô Olympus này vốn là ngôi đền nơi chúng ta ở。Hoặc là dị giới được tạo ra mô phỏng theo nó</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,nepu1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/100301/atlas/stand_b,body:001,nepu2,0,0,0,0,,,,
+imgconf,nepu2,nepu1,100,-780,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+msg,0,<size=32>Có cái này thì thủ phạm cũng rõ ràng。Là Ma vương đã phản bội Thần binh。。。'Titanomachia'、 không sai</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+bg,color_0_0_0,1,255
+endwait
+bg,adv/image/bg/bg0500401.jpg,1,255
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Neptune</size>,,,,,,,,,,
+msg,0,<size=32>Dị giới sinh ra từ chiến trường nơi các vị thần tranh giành chủ quyền、 khiến trời đất đảo lộn。Đó là thế giới của ta và 'Thần binh Zeus</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+msg,0,<size=32>Bởi siêu vũ khí khổng lồ 'Typhon'、 thế giới của chúng ta đã bị xé thành trật tự、 hỗn loạn、 và。。。địa ngục</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+msg,0,<size=32>Trên bầu trời trật tự 'Olympus Cosmos'、 Thần binh Zeus ngự trị、 Ma vương Titanomachia cùng Typhon ở lại bầu trời của hắn</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+bg,color_0_0_0,1,255
+endwait
+bg,adv/image/bg/bg0200201.jpg,1,255
+endwait,,,,,,,,
+
+
+name,<size=32>Neptune</size>,,,,,,,,,,
+msg,0,<size=32>Ở biển hỗn loạn 'Trina Enarios'、 ta trôi dạt đến、 và bị nhét cho con bài xui xẻo tên Ma vương Gigant Machia。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+msg,0,<size=32>À。。。Địa ngục 'Tartarus' đã biến mất ở đâu đó rồi。Giống như địa ngục của Asgard、 nó tan chảy và biến mất</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+msg,0,<size=32>Tai họa đã làm gì đó…… nhưng nhờ vậy、 tao và các anh hùng Gigant Machia chẳng còn ai sống sót cả。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+bg,adv/image/bg/bg0500301.jpg,1,255
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100301/atlas/stand_b,body:001,nepu,0,-220.0,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Neptune</size>,,,,,,,,,,
+msg,0,<size=32>Một số vị thần trôi dạt、 hóa thành những tồn tại khác、 sinh ra đủ loại thế giới ảo tưởng……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100301/atlas/stand_b,body:003,nepu,0,-220.0,0.8,0,,,,
+msg,0,<size=32>Thế giới của bọn tao là 'cội rễ của thần thoại' đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100301/atlas/stand_b,body:002,nepu,0,-220.0,0.8,0,,,,
+msg,0,<size=32>Thôi thì…… đơn giản là 'phiền phức'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100301/atlas/stand_b,body:000,nepu,0,-220.0,0.8,0,,,,
+msg,0,<size=32>Đây là chiến trường nguyên nhân của dị giới đã sinh ra hai thần binh đó。Reishiki sốt ruột cũng phải thôi。Ngay cả tao bây giờ cũng muốn có Zeus kia。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100301/atlas/stand_b,body:003,nepu,0,-220.0,0.8,0,,,,
+msg,0,<size=32>Vào lúc đó…… Hắc-chan、 mày lại ngã xuống。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,nepu,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:006,dan,0,-320.0,0.7,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,dan,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100301/atlas/stand_b,body:006,nepu,0,-220.0,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Neptune</size>,,,,,,,,,,
+msg,0,<size=32>Vì trước nay được bảo vệ bởi 'con bài tẩy' có thể đẩy lui cả tai họa、 nên Reishiki mới kìm được sự bảo vệ quá mức đó nhỉ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100301/atlas/stand_b,body:006,nepu,0,-220.0,0.8,0,,,,
+msg,0,<size=32>Tình hình hiện tại nguy hiểm hơn tưởng…… dù có đủ thần binh、 cũng không thể nói chắc 'không ai chết'…… hiểu chứ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,nepu,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:001,dan,0,-320.0,0.7,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,dan,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100301/atlas/stand_b,body:001,nepu,0,-220.0,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Neptune</size>,,,,,,,,,,
+msg,0,<size=32>Chẹp…… tao muốn nói một câu tục tĩu nào đó lắm đấy。Nếu Machia ở đây thì có thể đối phó、 nhưng cái đồ vô dụng đó lại vắng nhà。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100301/atlas/stand_b,body:004,nepu,0,-220.0,0.8,0,,,,
+msg,0,<size=32>Vì vậy、 tao sẽ trả lời nghiêm túc…… khi 'nếu như' xảy ra、 bọn tao thần binh sẽ trả ơn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Neptune</size>,,,,,,,,,,
+msg,0,<size=32>– Hãy cố mà bảo vệ hy vọng của vũ trụ này nhé。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+fadeinblack,0.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+spriteoff,all,0.5,,,,,,,,,
+endwait,,,,,,,,,,,
+bgoff,1.0,,,,,,,,,,
+endwait,,,,,,,,,,,

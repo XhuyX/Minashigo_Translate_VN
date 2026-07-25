@@ -1,0 +1,563 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg0100202.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_010.mp3,0
+endwait
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:000,odn,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Cuộc họp chiến lược đã kết thúc chưa vậy？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:001,odn,0,-220,0.8,0,,,,
+msg,0,<size=32>Black Knight-sama。。。không、 ngài đây ư？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:002,odn,0,-220,0.8,0,,,,
+msg,0,<size=32>Đại Ma Vương của cuộc chiến tranh chiều không gian。。。Tai họa-sama？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,dan1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:004,dan,0,0,0,0,,,,
+imgconf,dan,dan1,0,-1560,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:007,odn,0,-220,0.8,0.5,,,,
+endwait
+
+shake,0.1,3,10,10,odn
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Híc—xin。。。xin lỗi。。。hức。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:004,odn,0,-220,0.8,0,,,,
+msg,0,<size=32>Ưm、 ừm！ Khụ khụ。。。T-thật sự xin lỗi、 khụ、 Black Knight-sama？ Tôi。。。có thể nói chuyện một chút không ạ。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:001,odn,0,-220,0.8,0,,,,
+msg,0,<size=32>Ngài đến Cung điện Asgard này để làm việc đó、 đúng không ạ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:004,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:007,odn,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Cái。。。cái việc nắm chặt tay lại ấy。。。đáng sợ lắm、 nên là。。。Thư giãn。。。đi。。。được không ạ。。。a、 he he。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:003,odn,0,-220,0.8,0,,,,
+msg,0,<size=32>Ờm。。。ngài。。。ngài là Đại Ma Vương。。。Tai họa-sama、 đúng không ạ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:004,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:000,odn,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Lúc nãy、 khi ngài chuyển đến Cung điện Asgard này、 Black Knight-sama đã chạm vào sức mạnh của Mandala。。。Từ đó、 tôi đã có được sự chắc chắn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:001,odn,0,-220,0.8,0,,,,
+msg,0,<size=32>Ngài đã điều khiển Mandala của Trái Đất sâu hơn cả Ma Vương Midway。。。Và cả khí thế mà tôi vẫn cảm nhận được bây giờ。。。chính là sức mạnh đã bẻ gãy ngọn giáo của tôi trong Thánh chiến。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:001,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:003,odn,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>。。。Hả？ Ngài không hiểu ư。。。？ À、 là ngài đang suy nghĩ cho tôi sao？ Ừm、 vậy ạ。。。ngài không hiểu đâu nhỉ。。。Ể？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:001,odn,0,-220,0.8,0,,,,
+msg,0,<size=32>Không phải là chuyện đó。。。vậy thì。。。chẳng lẽ là—</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:003,odn,0,-220,0.8,0,,,,
+msg,0,<size=32>Mất trí nhớ。。。Ngài thật sự không nhớ gì sao。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:001,odn,0,-220,0.8,0,,,,
+msg,0,<size=32>Không。。。nếu vậy thì tôi cũng hiểu thái độ của Reishiki。。。Với mười năm thời gian、 không đời nào cô ấy lại không nghi ngờ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Ngài。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:006,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:004,odn,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Chậc。。。Cầu xin mạng cũng vô ích thôi sao。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Franflawa đã được giải phóng。。。những người còn sót lại của 'Minashigo của Asgard' đã mất đi sự che chở cuối cùng là Ma Vương。。。và giáp với lãnh địa của Gigant Machia。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:006,odn,0,-220,0.8,0,,,,
+msg,0,<size=32>Thật tệ。。。A、 chết tiệt。。。Mọi thứ đổ bể hết rồi à。。。！ Những anh hùng của tôi đã sống sót qua Hoàng hôn、 lại sắp bị cướp đi một lần nữa ư！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:004,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:001,odn,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>—。。。Tôi có một yêu cầu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Nơi từng là Franflawa。。。hãy thống trị vùng đất này。。。Đổi lại、 tôi sẽ。。。—</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+stopbgm,0.5
+name,
+msg,0,
+spriteoff,all,0.2
+bg,color_0_0_0,1,255
+endwait
+
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,
+bg,adv/image/bg/bg0100107.jpg,1,255
+endwait
+
+playbgm,adv/sound/bgm/bgm_004.mp3,0
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:001,dan,300,-320,0.7,0.5,,,,
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:000,mid,-300,-220,0.8,0.5,,,,
+anm,tint,dan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Việc thần binh Odin đồng hành。。。việc thuyết phục đã thất bại sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:006,dan,300,-320,0.7,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Thất bại trong Thánh chiến đã làm cô ấy biến chất theo cách đó ư。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Hừm。。。chỉ là một trong những át chủ bài vô dụng thôi mà？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,-300,-220,0.8,0,,,,
+msg,0,<size=32>Chúng ta đã tự mình đánh bay Ragnarok rồi。Chúng ta cũng đã biết về đứa trẻ có thể trở thành Anh hùng của Minashigo。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:007,arice,-300,-220,0.8,0,,,,
+msg,0,<size=32>Giống như lúc đuổi đám Ma tộc khỏi đất nước của Jeanne vậy、 chỉ cần làm điều tương tự ở nơi gọi là thành phố nô lệ là được mà！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:002,rei,300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>。。。Đúng vậy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,rei,0
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:001,mid,300,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Alice、 cô có thể có tố chất làm chỉ huy hơn tôi nghĩ đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,-300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Khụ khụ、 so với đám lính quèn như chỉ huy、 tôi thà làm nữ hoàng và làm Jeanne hạnh phúc cả đời còn hơn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:004,mid,300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>。。。Cô thật kiên định、 Alice。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,-300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Vậy？ Lần này cũng làm theo chiến lược cũ thôi sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,mid,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Ừm。。。Giống như lần trước、 tiền tuyến là Ma Vương、 với vô số Ma tộc không ngừng cản đường。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0,,,,
+msg,0,<size=32>Tôi đã tốn thời gian chữa trị vết thương của Tướng quân do cuộc chiến với Ma Vương。。。Biên giới luôn trong tình trạng cảnh giác cao độ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+msg,0,<size=32>Ông ta đúng là mạnh thật。。。nhưng mà chỉ chiến đấu một chút rồi ngã gục thì có ích gì chứ。。。Không có cách nào sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Dù sao thì、 sức mạnh của ông ta cũng đã hồi phục đáng kể rồi。Khi bắt đầu cai trị Zeta、 ông ta còn không mặc nổi bộ giáp giả。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,300,-220,0.8,0,,,,
+msg,0,<size=32>Lẽ ra chúng tôi muốn ông ta nghỉ ngơi thêm một chút nữa、 nhưng tin tức từ Odin thì không thể phớt lờ được。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,rei,0
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:003,mid,300,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Tuy nhiên、 không phải lúc nào cũng bi quan như vậy đâu。Trong thời gian Jeanne và Black Knight dưỡng thương、 chúng tôi đã củng cố sự chiếm đóng ở các vùng đất bị chiếm đóng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Thông qua cuộc viễn chinh tiêu diệt Ma tộc、 tàn tích Franflawa đã bị Minashigo chiếm đóng。Asgard đã đầu hàng và trở thành căn cứ tiền phương cho trận chiến với Ma Vương Gigant Machia。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:001,mid,300,-220,0.8,0,,,,
+msg,0,<size=32>Bây giờ chúng ta đã ngăn chặn sự tái phát của Mandala và tiêu diệt đám Ma tộc xung quanh、 việc mở rộng quyền sinh tồn của nhân loại có thể coi là một bước tiến vĩ đại。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:010,mid,300,-220,0.8,0,,,,
+msg,0,<size=32>Chiến tranh không chỉ có tấn công đâu、 Alice。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,-300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Ừ thì、 không phải lo lắng phía sau cũng tốt đấy chứ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,mid,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Lần này chiến trường là thành phố nô lệ。Ở đấu trường do Ma Vương Gigant Machia quản lý、 rất nhiều Minashigo đang bị giam giữ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Sự tồn tại của họ có thể coi là con tin đối với chúng ta。Chúng ta phải giải phóng họ và lôi kéo các ứng viên Anh Hùng về phe mình。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Ý cậu là nếu hành động của chúng ta bị lộ thì sẽ rắc rối、 đúng không？ Nhưng nếu đối phương vì thế mà lơ là cảnh giác thì sẽ dễ dàng hơn。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,arice,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:004,jan,-300,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Nhưng mà、 nếu không mau đi cứu。。。mọi người sẽ。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Jeanne、 sự vội vàng sẽ dẫn đến sơ suất。Dù cái tên mà cậu nghe từ Odin khiến cậu bận tâm。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,rei,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Hiko Godbirth'、 đúng không。。。？ Jeanne、 đó là bạn của cậu hồi còn bé、 phải không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Ừm。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Bạn thời thơ ấu của Jeanne、 có vẻ có địa vị cao lắm ở Lai Baldr nhỉ。Nếu cậu ấy gia nhập、 có lẽ sẽ trùng vị trí của tớ đấy？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,jan,0
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:003,mid,-300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Alice、 tôi lo lắng cho tiềm năng của cô đấy、 ở một mức độ điên rồ。Sẽ không có gì trùng lặp đâu、 cô cứ yên tâm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Đồ ngốc。。。Cậu vừa nói gì cơ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:009,mid,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+shake,0.1,5,10,0,mid,
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Híc。。。Kh-không có gì hết。。。Midway là thiên tài mà。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:001,dan,300,-320,0.7,0.5,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:004,jan,-300,-220,0.8,0,,,,
+anm,tint,dan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Ừm。。。Tớ nhất định phải cứu Hiko。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:002,jan,-300,-220,0.8,0,,,,
+stopbgm,0,
+endwait
+
+msg,0,<size=32>Chúng ta cùng cố gắng nhé。。。'Giám đốc'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:005,dan,300,-320,0.7,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+playbgm,adv/sound/bgm/bgm_018.mp3,0
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………ッ</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:005,jan,-300,-220,0.8,0,,,,
+anm,tint,dan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Á。。。Ờm。。。Lại、 tớ lại nhầm rồi。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,jan1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:003,jan,0,0,0,0,,,,
+imgconf,jan,jan1,30,-750,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Xin lỗi。。。Papa。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+bg,color_0_0_0,1,255
+endwait
+
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+bg,adv/image/bg/bg0001101.jpg,1,255
+endwait
+
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+slideinblack,1,left
+endwait
+
+name,
+msg,0,
+bg,adv/image/bg/bg5000901.jpg,0,255
+endwait
+
+slideoutblack,1,left
+endwait
+
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

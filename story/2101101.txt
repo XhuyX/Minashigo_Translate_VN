@@ -1,0 +1,628 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg5000306.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_001.mp3,0
+endwait
+
+name,
+msg,0,<size=32>Hôm nay cũng vậy、 Akai Hikari đổ xuống Nirvana。Đó là dấu hiệu ma dân rơi vãi xuống thế giới này。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Mọi khi、 chỉ cần ai đó được chọn để trừng phạt ma dân、 và Jeanne chỉ cần nhìn điều đó với khuôn mặt buồn bã。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Nhưng、 ngày hôm ấy——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+stopbgm,0.5
+bg,color_0_0_0,1,255
+endwait
+
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>……。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+bg,adv/image/bg/bg0000101.jpg,1,255
+endwait
+
+playbgm,adv/sound/bgm/bgm_004.mp3,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>——Cuối cùng、 ngày này cũng đã đến rồi nhỉ……Tướng quân。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:006,dan,0,-320,0.7,0.5,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+endwait
+
+anm,tint,dan,150_150_150,0.0001,0
+name,
+msg,0,<size=32>Khi Reishiki mẹ mở lời、 papa khẽ、 và thật chắc gật đầu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,300,-220,0.8,0.5,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,-300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,300,-220,0.8,0,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,-300,-220,0.8,0,,,,
+anm,tint,arice,255_255_255,0.0001,0
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Bầu không khí này……có chuyện gì vậy……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2,,
+endwait
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:001,mid,0,-220,0.8,0.5,,,,
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Alice……bây giờ hãy nghe Reishiki nói đã。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2,,
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Alice、 cũng có liên quan đến chị、 nên hãy nghe kỹ những gì tôi sắp giải thích。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,0,-220,0.8,0,,,,
+msg,0,<size=32>Chúng tôi、 trước khi xây dựng Sansan Garden trên vùng đất này、 đã từng thua trận trước Tai Họa một lần。Chiến lực đã mất、 Ma Vương、 vị chiến thần hùng mạnh、 đã thống trị tất cả các lục địa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Tướng quân và tôi đã chuẩn bị để phản công lại Ma Vương。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:008,rei,0,-220,0.8,0,,,,
+msg,0,<size=32>Ma Vương sở hữu sức mạnh đi qua thế giới ảo ảnh nhờ Tai Họa、 dù có dồn ép đến đâu、 lưỡi kiếm của chúng ta cũng không thể chạm tới。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,0,-220,0.8,0,,,,
+msg,0,<size=32>Điều đầu tiên cần tìm là điều kiện tuyệt đối để đánh bại Ma Vương——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:000,mid,-300,-220,0.8,0.5,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>——Nghĩa là Midway này là nhân vật chủ chốt、 đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Đúng vậy……Vì thế chúng tôi đã chờ đợi 'sự ra đời của một Ma Vương mới'。Và cuối cùng、 chúng tôi đã có được chị……Chiến thần Midway。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:003,mid,-300,-220,0.8,0,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Nghĩa là các người đã thu giữ 'công nghệ của kẻ địch' là tôi từ đội quân Tai Họa。Nhưng chỉ có tôi và Reishiki……với thế này thì không thể với tới Tai Họa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:001,mid,-300,-220,0.8,0,,,
+msg,0,<size=32>Điều kiện tuyệt đối thực sự、 không phải là 'chiến lực' để đánh bại Tai Họa sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Lá bài đó đã có rồi、 Midway。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,jan1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,0,0,0,0,,,,
+imgconf,jan,jan1,30,-750,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>…………！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Phúc lành từ thần ban cho cô ấy、 là 'sức mạnh tiêu diệt Tai Họa' đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Có lẽ、 các Ma Vương gọi đây là 'Minashigo no Yuusha'、 và cảnh giác như thực thể duy nhất có thể chạm tới Tai Họa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Hành vi gọi là 'Minashigo gari' diễn ra trong lãnh thổ Ma Vương thống trị、 là để bắt giữ Minashigo no Yuusha đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:000,mid,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0.5,,,
+anm,tint,arice,255_255_255,0.0001,0
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Sức mạnh tiêu diệt Tai Họa……thứ đó、 thực sự tồn tại sao……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:000,mid,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Câu trả lời là Yes、 Alice。Midway đã được yêu cầu thu hồi chị bởi mệnh lệnh của một Ma Vương khác。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:001,mid,-300,-220,0.8,0,,,,
+msg,0,<size=32>Với tư cách là 'ứng cử viên Minashigo no Yuusha' do Ma Vương tuyển chọn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Mình……là ứng cử viên Minashigo no Yuusha……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:006,mid,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Khả năng không cao lắm……nhưng tuyệt đối không phải Zero。Dưới trướng Ma Vương、 có vô số Minashigo là ứng cử viên nên……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:001,mid,-300,-220,0.8,0,,,,
+msg,0,<size=32>Reishiki……nếu Alice là Minashigo tối thượng mà Ma Vương Yuga đã chỉ ra、 thì với lá bài tẩy là 'không có vai trò'、 tôi không thể đặt cược chip được。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,arice,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0.5,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Đừng hấp tấp、 lá bài tẩy mà tôi nói không phải Alice đâu。Dù nếu cô ấy trở thành lá bài tẩy thứ hai thì tôi thấy cũng đáng tin cậy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:005,mid,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Thế thì rốt cuộc là ai……——Không lẽ！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,0,-220,0.8,0.5,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,
+msg,0,<size=32>Midway đưa mắt nhìn qua khuôn mặt của những người tụ họp ở đây。Và cô ấy nhìn chằm chằm vào khuôn mặt tôi bằng đôi mắt tròn xoe。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,0,-220,0.8,0,,,,
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,jan,150_150_150,0.0001,0
+name,
+msg,0,<size=32>Sâu trong cổ họng、 thắt lại、 nghẹn khô。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+name,
+msg,0,
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:001,dan,0,-320,0.7,0.5,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:008,rei,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Jeanne……đứa bé này có lai lịch từng được ca ngợi là Thánh nữ ở Flower Country。Nó có thể phá hủy 'Chisui no Mandara' sinh ra ma dân đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2,,
+endwait
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:005,mid,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Cái Akai Hikari đó ư！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2,,
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Ừ……sự thật là、 ma thuật Jeanne sử dụng thể hiện sức mạnh mạnh mẽ với những thứ theo phe Tai Họa……chúng tôi rèn luyện Jeanne như lá bài tẩy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Phụt phụt……Jeanne dễ thương thế này mà là Thánh nữ、 cái thằng Thần ấy cũng biết đạo lý đấy chứ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,0,-220,0.8,0,,,,
+msg,0,<size=32>Nhưng、 mình không đồng ý đâu……bọn chị、 định giao cuộc chiến với Ma Vương cho một mình Jeanne sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,rei1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:004,rei,0,0,0,0,,,,
+imgconf,rei,rei1,80,-1000,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Đừng coi thường。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:005,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>——！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0,,
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Dù là võ sĩ đã gãy kiếm、 thân này vẫn là binh lính như thần bảo hộ thế giới。Dù ở thế giới khác、 chiến trường khác、 linh hồn ta không vẩn đục……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,0,-220,0.8,0,,,,
+msg,0,<size=32>Bảy người khác ngoài tôi đã ngã xuống trước Tai Họa、 cách tồn tại của họ cũng giống vậy。Nếu 'lá bài' còn thiếu đã được tập hợp、 chắc chắn họ sẽ lại chống cự。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Lá bài đã tập hợp được là 4 lá——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.5
+bg,color_0_0_0,1,255
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_d,body,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Thanh kiếm duy nhất từng giao đấu được với Tai Họa——Tướng quân</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.5
+endwait
+
+spriteatlas,adv/image/character/300101/atlas/stand_a,body:000,mid,0,-220,0.8,0.5,,,,
+endwait
+
+msg,0,<size=32>Chiến thần dẫn đường đến sào huyệt Ma Vương、 Midway</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.5
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_b,body:001,jan,0,-220,0.8,0.5,,,,
+endwait
+
+msg,0,<size=32>Thánh nữ Jeanne – kẻ hủy diệt lời nguyền sinh ra ma dân。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.5
+endwait
+
+bg,adv/image/bg/bg0000101.jpg,1,255
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Và là nơi phong ấn ba Thế giới Thủ hộ giả。Nếu thêm tôi vào、 Thế giới Thủ hộ giả sẽ thành bốn người……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0.5,,,
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:000,mid,-300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Ra vậy…… Nếu chỉ là Ma vương cỡ đó thì có thể khống chế được rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,arice,255_255_255,0.0001,0
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Chuyện đó……Không phải Jeanne thì không làm được à？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Alice……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Mấy tên Thế-giới-Thủ-hộ-giả gì đó dù có tập trung bao nhiêu người cũng chẳng liên quan。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:006,arice,0,-220,0.8,0,,,
+msg,0,<size=32>Cô gái dịu dàng này、 đang nghĩ rằng chiến đấu rất đáng sợ。Ánh mắt cô ấy đầy lo âu、 đang hoang mang đấy……mà anh định kéo cô ấy theo à？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,0,-220,0.8,0,,,
+msg,0,<size=32>Ông già này – anh định biến Jeanne thành 'công cụ' hả？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:004,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Chuyện đó、 tôi không để xảy ra đâu。Cô gái giống thiên thần này sẽ được ở một nơi hạnh phúc。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,0,-220,0.8,0,,,
+msg,0,<size=32>Biết đâu tôi cũng là cái gọi là 'Anh hùng Minashigo' đó chứ？ Reishiki、 anh……không muốn tăng thêm quân bài sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Alice……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Dù gì thì ban đầu cũng đến đập Ma vương đúng không？ Bọn Tử-truy-Mạn-đà-la tính sau……Hãy thử với tôi đi！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,0,-220,0.8,0,,,
+msg,0,<size=32>Công-việc của Jeanne、 sẽ do tôi làm thay！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,jan1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:006,jan,0,0,0,0,,,,
+imgconf,jan,jan1,30,-750,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>…………！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>…………Được rồi、 tôi đồng ý。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,0,-220,0.8,0,,,,
+msg,0,<size=32>Alice、 thực ra chúng tôi cũng muốn rèn luyện cô。Và với quyết tâm nghĩ cho bạn bè ấy、 tôi đã cảm nhận được trái tim Yamato……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:008,rei,0,-220,0.8,0,,,,
+msg,0,<size=32>Việc tiêu diệt Ma vương có thể thực hiện được nhờ Chiến thần Midway và Thế giới Thủ hộ giả。Và cả Minashigo có tố chất Anh hùng nữa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,0,-220,0.8,0,,,,
+msg,0,<size=32>Vốn dĩ tiêu diệt Ma vương cũng chỉ là một nước cờ để rèn luyện Jeanne thôi。Nếu cô là 'ứng cử viên Anh hùng Minashigo' thì chúng tôi sẽ đặt cược vào điều đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2,,
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Hừ……cứ thử xem nào。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2,,
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>– Cô hiểu rồi đấy、 thất bại còn nặng hơn cái chết。Ma dân sẽ làm mọi cách để làm ô uế và hủy hoại Minashigo。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,0,-220,0.8,0,,,,
+msg,0,<size=32>Đó là quyết tâm sau khi hiểu rõ điều đó、 và tôi nghĩ vậy được chứ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Đừng có coi thường người ta chứ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:007,arice,0,-220,0.8,0,,,
+msg,0,<size=32>Cái 'Công-việc' của tôi、 là quyết định bảo vệ Jeanne đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:004,rei,0,-220,0.8,0.5,,,,
+endwait
+
+shake,0.2,2,20,10,,,
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Cái tinh thần đấy tốt lắm！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Từ giờ sẽ khởi động 'Chiến dịch Orphans Order'！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.5
+bg,color_0_0_0,1,255
+endwait
+
+bg,adv/image/bg/bg0100101.jpg,1,255
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Mục tiêu thứ nhất、 di tích vong quốc Franflaw！ Chinh phạt Ma vương Ragnarok、 giải phóng Thế giới Thủ hộ giả Odin！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

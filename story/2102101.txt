@@ -1,0 +1,682 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg0000301.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_001.mp3,0
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,odn1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:002,odn,0,0,0,0,,,,
+imgconf,odn,odn1,30,-650,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>？？？</size>,,,,,,,,,
+msg,0,<size=32>— Hừm。。。đây là thành của bộ giáp đen kia sao。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:002,odn,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,300,-220,0.8,0.5,,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>— Odin。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:000,odn,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>— Lâu rồi không gặp。。。Người bảo vệ thế giới Đại chiến thế giới。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0,,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>— Vâng、 thật vậy。。。Chúng ta đã mất quá nhiều thời gian。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0,,,,
+msg,0,<size=32>— Em vẫn chỉ giải thoát được mỗi mình chị khỏi Ma Vương。Nhưng giờ em đã có được vị thần chiến tranh dũng mãnh、 người đã đi đầu trong cuộc phản công tai họa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:008,rei,300,-220,0.8,0,,,,
+msg,0,<size=32>— Cuộc phản công tai họa、 giờ mới bắt đầu đây。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+stopbgm,0
+endwait
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:003,odn,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>— Kh-không thể nào。。。có phải không ạ。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:003,rei,300,-220,0.8,0,,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>— ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:004,odn,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>— ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playbgm,adv/sound/bgm/bgm_013.mp3,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0,,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>— 。。。？ Odin？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:000,jan,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:007,arice,300,-220,0.8,0.5,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+anm,jump,arice,300_-220_20_2,0.5,0
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— Này、 người mang đồ đi！ Ngày nhận tiền tiêu vặt là phải hẹn hò với Alice đáng yêu này、 hiểu chưa hả ông già！！ Sao lại định chạy trốn chứ、 đồ già！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:005,jan,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>— Ư、 ứu。。。Alice。。。không được ạ。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:007,jan,-300,-220,0.8,0,,,,
+msg,0,<size=32>— Giám đốc vườn trẻ—。。。à。。。làm Papa buồn。。。ạ。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:005,rei,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:001,odn,-300,-220,0.8,0.5,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>— Hừm。。。đây là Thánh nữ của Franfleur sao。。。Ma Vương Ragnarok đã bị đứa trẻ này và bộ giáp đen này đánh bại ư？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:003,rei,300,-220,0.8,0,,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>— Vâng、 vâng。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:002,odn,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>— Vậy、 bộ giáp đen khét tiếng thì。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:004,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>— ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+stopbgm,0,
+name,
+msg,0,
+endwait
+
+shake,0.2,4,30,30,,,
+name,<size=32>土下座する世界守護者</size>,,,,,,,,,
+msg,0,<size=50>— …… Xin lỗi ạ！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playbgm,adv/sound/bgm/bgm_012.mp3,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:005,rei,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>— Odin！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:005,odn,0,-220,0.8,0.5,,,,
+endwait
+
+shake,0.1,3,10,10,odn
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>— Ư、 ư。。。phù。。。khốn。。。căng thẳng đến mức muốn nôn thốc nôn tháo。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,-300,-220,0.8,0.5,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— 。。。Con nhỏ này là cái quái gì vậy？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>— Cô ấy là người bảo vệ thế giới của thế giới khác 'Asgard' — Odin。Vị thần chiến tranh dũng mãnh、 người đầu tiên đối đầu với tai họa và lập công đầu tiên。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:005,arice,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— 。。。Là cô ta sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:003,rei,300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>— 。。。Có lẽ vậy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:004,odn,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>— Các người đang coi thường tôi。。。đang coi thường tôi。。。Hức。。。Cái quái gì vậy。。。Có gì lạ lắm sao khi thấy một kẻ thất bại chứ。。。Khốn。。。khốn。。。—</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0.5,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>— Đang lẩm bẩm gì vậy nhỉ。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>— Odin。。。Rốt cuộc、 điều gì đã thay đổi chị vậy？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:006,odn,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>— Thay đổi。。。？ À、 đương nhiên là thay đổi rồi！ Đừng có tưởng bở vì mấy lời nghe có vẻ hay ho như 'lập công đầu' chứ！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:005,odn,0,-220,0.8,0,,,,
+msg,0,<size=32>— Ý các người là sao hả？ Hả？ Kẻ bại trận đầu tiên ấy hả！ Đúng vậy、 tôi là kẻ yếu nhất trong tám người、 là một cục phân！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2,,
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— Đột nhiên lại kích động rồi kìa。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:005,odn,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>— Aaaa！ Đừng nhìn tôi bằng ánh mắt đó！ Đừng nhìn tôi bằng ánh mắt thương hại đó！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:006,odn,0,-220,0.8,0,,,,
+msg,0,<size=32>— Cái gì！？ Tôi là xác mèo chết hay gì hả！？ À đúng rồi！！ Giờ tôi chẳng khác gì thứ nằm lăn lóc trên đường vào mùa xuân cả！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:005,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— Em biết cái này。。。Giống như lúc mọi người 'xuất viện' và trở nên hoảng loạn vì lo lắng vậy。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:005,odn,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>— Đừng có cố nhét cái cốt truyện 'Sia' vào đâyyyy！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:006,odn,0,-220,0.8,0,,,,
+msg,0,<size=32>— Nghe cho rõ đây！ Tôi nói cho mà biết！？ Tôi là kẻ yếu！ Tôi đến đây để cầu xin mạng sống với tư cách là kẻ yếu！ Đúng là đáng thương hại mà！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>— Tôi lặn lội đến đây để liếm giày của bộ giáp đen đấy！ Có gì sai à！？ Yếu đuối thì là ác nhân sao！？ Đúng là suy nghĩ của Loki！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:006,odn,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0.5,,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>— Odin。。。Chị。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:004,odn,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>— Hù。。。hù。。。n、 hù。。。ha。。。ha。。。— Hù。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:002,odn,-300,-220,0.8,0,,,,
+msg,0,<size=32>— Xin lỗi。。。Ý chí hắc ám đang say ngủ ở nơi hoàng hôn dường như đã thức tỉnh。À、 không sao。。。giờ ổn rồi。。。Vết thương cổ xưa đã được phong ấn lại。。。Hức。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:005,arice,300,-220,0.8,0.5,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— Hắc ám。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:004,jan,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>— 。。。Mày đang nói cái quái gì vậy？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:003,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>— ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:001,odn,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>— Tỉnh táo lại nào。。。À、 có chuyện quan trọng cần nói。Dù sao thì、 đó cũng là 'thông tin' có thể quyết định kết quả việc cầu xin mạng sống của tôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+stopbgm,0.5,,
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:002,odn,0,-220,0.8,0,,,,
+msg,0,<size=32>— Ta sẽ mang đến cho các ngươi thông tin về 'Máu Gigant Machia của Ma Vương' đang ngủ yên trong lãnh địa của hắn。Thông tin về những Minashigo đặc biệt。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+playbgm,adv/sound/bgm/bgm_007.mp3,0
+endwait
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:002,odn,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:005,rei,300,-220,0.8,0.5,,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>— Máu của thần — Chẳng lẽ là ứng cử viên cho Minashigo no Yuusha！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:000,odn,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>— Đối với các ngươi、 những kẻ đang nhắm đến việc chinh phục lãnh địa của Ma Vương、 đây chắc hẳn là thông tin mà các ngươi thèm muốn đến tận cổ họng、 đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0,,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>— 。。。Thông tin đó、 bằng cách nào vậy？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:002,odn,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>— Đó là do trinh sát bằng linh hồn。。。Reishiki。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+bg,color_0_0_0,1,255
+endwait
+
+bg,adv/image/bg/bg0100107.jpg,1,255
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>— Ta đã bị 'Lồng lửa' của Ragnarok giam cầm。Nhờ các ngươi đánh bại Ragnarok、 phong ấn đã được giải。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+slideinblack,1,left
+endwait
+
+name,
+msg,0,
+spriteoff,all,0
+bg,adv/image/bg/bg5000901.jpg,0,255
+endwait
+
+slideoutblack,1,left
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>— Tuy nhiên — có lẽ do ảnh hưởng của Mandala、 ta có thể nghe và nhìn thấy tình hình xung quanh bằng ý thức của mình ở một mức độ nào đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+slideinblack,1,left
+endwait
+
+name,
+msg,0,
+spriteoff,all,0
+bg,adv/image/bg/bg0200101.jpg,0,255
+endwait
+
+slideoutblack,1,left
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Đôi mắt và đôi tai này đã tìm thấy ứng viên anh hùng được tập hợp dưới trướng Ma Vương。'Những đứa trẻ bị bỏ rơi với tiềm năng mạnh nhất đang ở đấu trường của 'Thành phố Nô lệ Orb'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+bg,color_0_0_0,1,255
+endwait
+
+bg,adv/image/bg/bg0000301.jpg,1,255
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Thành phố nô lệ。。。Orb。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:005,arice,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Jeanne、 cậu biết sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Đó là đất nước mà Franfleur mua nô lệ đó。Nhưng、 trước đây nó là nơi gọi là 'Thành phố Chiến đấu' mà。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:001,odn,-300,-220,0.8,0.5,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Hừm。。。Nếu cậu tin vào đôi mắt này、 thì nên nhanh chân lên。Ma Vương Gigant Machia là một kẻ cuồng loạn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:002,odn,-300,-220,0.8,0,,,,
+msg,0,<size=32>Nhận được tin tức về cuộc chinh phạt Ragnarok、 ả ta đang định xử tử công khai những đứa trẻ bị bỏ rơi。。。Hạn chót cho kết cục tồi tệ đang đến gần。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playbgm,adv/sound/bgm/bgm_015.mp3,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:008,rei,300,-220,0.8,0,,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>—Tướng quân。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,dan1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:008,dan,0,0,0,0,,,,
+imgconf,dan,dan1,0,-1560,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+stopbgm,0.5
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:008,rei,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:006,odn,-300,-220,0.8,0.5,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Ư。。。Mặt của Black Knight。。。đáng sợ quá。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playbgm,adv/sound/bgm/bgm_012.mp3,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:003,rei,300,-220,0.8,0,,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:004,odn,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0,,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Odin、 cô đang run rẩy trước mọi cử động của tướng quân。。。nhưng cô cũng sẽ đi cùng、 đúng không。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:003,odn,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Hả。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:003,rei,300,-220,0.8,0,,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Ể。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:001,odn,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Tôi không đi đâu？ Tại sao lại vứt bỏ mạng sống đã được cứu chứ。Nói đúng hơn、 đừng nghĩ rằng tôi có thể hành động theo nhóm lúc này。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,rei,0
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:005,arice,300,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Ý cậu là sao。。。？ Cậu không đến để chiến đấu với Ma Vương sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:002,odn,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Hừ。。。Đừng nói những điều ngớ ngẩn。Tôi sẽ trốn trong thùng rác nếu điều đó giúp tôi sống sót、 à phải、 bản thân tôi cũng giống như rác rưởi vậy！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0.5,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Cái này。。。thật sự là người bảo vệ thế giới giống Mẹ Reishiki sao。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,rei1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:008,rei,0,0,0,0,,,,
+imgconf,rei,rei1,80,-1000,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Jeanne。。。đừng có đặt tôi ngang hàng với người đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

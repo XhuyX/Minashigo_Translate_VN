@@ -1,0 +1,496 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg5001701.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_025.mp3,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_a,body:004,arice,0,-220,0.8,0.5,,,,
+endwait
+
+sprite,adv/image/ef/black.jpg,black,0,0,1,0,
+sprite,adv/image/ef/slash2_4.jpg,slash3,-1280,720,0,0,
+endwait,
+
+anm,move,slash3,0_0,0.1,1
+anm,scale,slash3,1.2_1.2,0.1,0
+playse,adv/sound/se/swing_1.mp3,
+endwait
+
+wait,0.3
+
+endwait
+
+sprite,adv/image/ef/blood_1.jpg,blood,0,0,0,0,
+endwait,
+
+anm,scale,blood,1.2_1.2,0.2,0
+playse,adv/sound/se/crush_1.mp3,
+endwait
+
+wait,0.5
+
+endwait
+
+spriteoff,arice,0
+spriteoff,slash3,0
+spriteoff,blood,0.5
+spriteoff,black,0.5
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,yuga1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:006,yuga,0,0,0,0,,,,
+imgconf,yuga,yuga1,130,-1010,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>……Đau quá đi mà</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+shake,0.2,5,20,20,
+playse,adv/sound/se/repair_1.mp3,
+endwait
+
+wait,1
+
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,zetu1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/303603/atlas/stand_a,body:000,zetu,0,0,0,0,,,,
+imgconf,zetu,zetu1,0,-670,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>魔民</size>,,,,,,,,,
+msg,0,<size=32>Ư…… hự……！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+name,
+msg,0,
+endwait
+
+sprite,adv/image/ef/blood_2.jpg,blood_2,0,0,0,0,
+endwait,
+
+anm,scale,blood_2,1.2_1.2,0.2,0
+playse,adv/sound/se/crush_1.mp3,
+endwait
+
+wait,0.3
+
+endwait
+
+spriteoff,all,0.5
+endwait
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Nhưng mà、 đó là cơn thịnh nộ tuyệt vời đấy……Alice。Nếu là bản thể thì、 ừ、 chắc chắn đã chạm tới tận hạch nhân rồi nhỉ</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_a,body:004,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>——Tao cũng chẳng biết phải giết mày bao nhiêu lần mới đủ nữa</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:005,hii,0,-220,0.8,0.5,,
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Alice、 khoan đã！ Bây giờ phải nghe Yuga nói、 sư phụ và Jeanne đang！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Ồ、 có vẻ cô đã kết bạn thông minh nhỉ？ Tôi chúc mừng nhé……Alice đáng yêu……Hề hề hề hề hề hề！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_a,body:004,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>——Đồ。。！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:004,dora,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Mau nói tiếp đi……đồ khốn。Bọn ta cũng muốn giết mày đến phát điên đây</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:005,yuga,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Vậy à？ ……Điều đó thật đáng sợ nhỉ？ Ranh giới giữa sống và chết、 đối với tôi không quan trọng lắm đâu</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Quê hương tôi đã bị Đức Tai Họa biến thành tia sáng rực rỡ của vũ trụ。Nhưng……điều đó đã xảy ra nhiều lần rồi</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Tồn tại những Vũ Trụ khác với Vũ Trụ này、 và Ma Vương Yuga cũng bị tiêu diệt tương ứng với số lượng khả năng đấy</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:004,dora,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Chẹt……vậy là mày cũng biết 'Sự thật của thế giới' à</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Phải……ChiSuInomaNdaLa có sức mạnh vượt qua các chiều không gian</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Chi phối khoảng cách tới thế giới mong muốn、 thống trị không gian ba chiều - sự chuyển dời。Quyền hạn được cho phép đối với bọn ta - Ma Vương、 chỉ đến đây thôi……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:004,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Đức Tai Họa còn tiến xa hơn nữa - đã nắm giữ 'chiều không gian thứ tư' quản lý thời gian、 và vươn tới 'chiều không gian thứ năm' phân nhánh theo số lượng khả năng</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Trong chiều không gian mà ngài ấy thống trị、 các dũng sĩ đã được sinh ra biết bao lần</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:006,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>——Và đã thất bại biết bao lần</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,0,-220,0.8,0.5,,
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>DaFune-chan đã thắng Minashigo no Yuusha không chỉ một lần sao……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Phải、 đã đối mặt với quyết chiến cùng dũng sĩ trong vô số Vũ Trụ và chiến thắng。'Kẻ chiến thắng' trong mọi khả năng……đó chính là Đức Tai Họa hiện tại đấy</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Những ai đạt tới chân lý này đều từ bỏ việc chống lại số mệnh。'Ma Vương Titano Machia' có lẽ là một ví dụ điển hình nhỉ……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:001,dora,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Vậy kẻ bại trận đã từ bỏ như mày đã tiếp xúc với bọn ta vì mục đích gì？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:004,dora,0,-220,0.8,0,,,,
+msg,0,<size=32>Nếu mày định đặt cược vào 'khả năng' đánh bại Tai Họa、 thì đáng ra mày nên thân thiện hơn một chút chứ……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Hề hề……Tôi chẳng hứng thú với mấy chuyện vụn vặt như thắng thua đâu nhỉ？ Chiến tranh không gian - ngay cả Đức Tai Họa giờ đây cũng không còn bị kích thích tính tò mò nữa</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:007,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Sự tò mò của tôi……chỉ có Alice、 cô thôi</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_a,body:004,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>……Hừm</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Nào、 tôi có thể chữa trị bất kỳ căn bệnh nào。Dịch bệnh Kali Avatar đang ăn mòn Jeanne cũng không phải ngoại lệ</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Nhưng……à、 thú thật tôi rất đau lòng khi phải nói……hề hề。Thuốc chữa không đủ đâu……phải、 không dễ dàng kiếm được đâu……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Ngay cả máu của Ookamuzumi cũng không thể đẩy lui căn dịch bệnh một khi đã phát tác……phải、 phải、 chỉ còn cách giao phó việc chữa trị cho tôi thôi</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Dùng thủ đoạn vòng vo……Ngươi định bắt bọn ta làm gì？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Không、 tôi chẳng mong chờ gì ở các cô đâu nhỉ？ Quyền lựa chọn、 ngay từ đầu đã chỉ tồn tại với Alice thôi</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Bởi vì thứ cần thiết để chữa trị cho Jeanne là 'Hạt giống Sự sống</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_a,body:005,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Đó là……chẳng lẽ、 mày……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Đúng vậy、 là nguyên liệu để chữa trị cho cậu Black Knight đấy！ Alice、 từ đây mọi chuyện là tùy vào lựa chọn của cô đấy！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Hãy yên tâm！ Chắc chắn！ Tôi sẽ chữa trị！ Bất kể phải đánh đổi thứ gì、 tôi sẽ tôn trọng lựa chọn của cô！ Và khiến nó thành công！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:006,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Nhưng……a！ Thật đáng thương nhỉ！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:004,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Hạt giống Sự sống' của cô là duy nhất trong tất cả các Vũ Trụ！ Là 'một thứ hoàn hảo duy nhất' được sinh ra từ sự tiếp xúc với Tai Họa đen！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Các cô hiện tại 'không thể chuẩn bị được hai cái'！ Của hả hả hả hả hả！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Há……haha……há……phù、 hừ……a……aaa！ Alice！ Alice！ Alice！ Alice！ Alis！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:007,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Phù……phù……hừ……a……——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:003,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>…………Cô sẽ chọn bên nào？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Người đàn ông mang tình yêu đủ để gieo mầm Sự sống。Và người phụ nữ duy nhất đã trao cho cô hy vọng</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Nào、 hãy đau khổ đi……nỗi 'đau khổ' đó sẽ phá vỡ cái tôi của Alice - thứ định nghĩa Alice là Alice</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Hư Không (Akasha)' được rót đầy 'Cái Tôi (Artman)'、 cơn phẫn nộ siêu việt sẽ đạt tới 'Vũ Trụ (Brahman)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:004,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Thế giới vật chất sẽ thăng hoa cô - kẻ đã đạt tới chân lý - thành một tồn tại tối thượng và bất biến！ Cô sẽ trở thành 'Thần binh' của Nirvana、 nơi không có kẻ bảo hộ thế giới！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>A、 Alice của Chuyển Luân Thánh Vương - không、 danh hiệu Nữ Vương có lẽ thích hợp hơn nhỉ？ Đúng vậy！ Cứ như thế！ Alice của 'Chuyển Luân Nữ Vương'！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:004,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Pháp (Dharma)' của vùng đất này sẽ phục tùng nhiệt huyết của cô！ Bỏ lại Vishnu、 vượt qua Shiva、 cô sẽ sáng tạo！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Hãy thống trị Yuga đi……khụ、 hahahahahahahaha！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+stopbgm,0.2
+endwait
+
+playbgm,adv/sound/bgm/bgm_027.mp3,0
+endwait
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:001,mob,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,300,-220,0.8,0.5,,,
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,mob,-300,-220,0.8,0.5,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:003,yuga,300,-220,0.8,0,,,
+anm,tint,mob,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>………………Ối trời？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:001,mob,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Gâu、 Alice và mấy đứa kia đã ra ngoài rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:005,yuga,300,-220,0.8,0,,,
+anm,tint,mob,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Ối ối ối trời……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:001,mob,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Có lời nhắn này……‘Bọn chị đi bàn chuyện tí、 muốn nói thì nói với tường ấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,
+anm,tint,mob,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>——Hử hừ♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+bg,adv/image/ef/black.jpg,1,255
+name,
+msg,0,
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Thế thì thế thì……mấy đứa phiền phức thật nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

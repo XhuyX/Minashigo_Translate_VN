@@ -1,0 +1,130 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/ef/black.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_009.mp3,0
+endwait
+
+msg,1,<size=32>Lịch sử nhân loại luôn bị ám ảnh bởi văn hóa phong tình、 chẳng kém gì chiến tranh và tôn giáo。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_003_1_00_01.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Thời nào mà chẳng thế、 đàn ông thích gái còn trinh đúng không？ Thế nên、 dù là loại đàn bà hèn hạ đến đâu cũng sẽ nói thế này。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_003_1_00_02.mp3
+clickwait,,,,,,,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,dora1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:007,dora,0,0,0,0,,,,
+imgconf,dora,dora1,130,-1000,,,0,2.0,2.0,0.5
+endwait
+
+msg,1,<size=32>Trận chiến đêm nay là lần đầu ra trận của anh’……cơ mà nhỉ？</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_003_1_00_03.mp3
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+msg,1,<size=32>Dựng lên một trái tim thuần khiết vô tội、 nở rộ như hoa với nụ cười tươi rói……rồi thì、 chỉ cần mặc bộ đồ trang trí bằng ruy băng là xong……có điều đồ lót mà có chút bất ngờ cũng chẳng sao nhỉ。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_003_1_00_04.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Nếu dâng hiến tất cả những ‘lần đầu tiên’、 đàn ông sẽ khiến bọn tôi hạnh phúc。Tôi đã từng là một con đàn bà như thế……một con chim đêm tự lừa dối trái tim mình。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_003_1_00_05.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Ấy chết……cũng không phải muốn đưa nội dung khiêu dâm cho một thằng nhóc。Chẳng qua vì mày hỏi tao ‘mày là cái thá gì’ nên tao mới trả lời thôi。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_003_1_00_06.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Đoạn còn lại……chắc là luyện tập nhỉ？ Cái thể loại đàn bà xấu xa vốn không quen nói thật sau khi tẩy trang。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_003_1_00_07.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Nhưng、 dưới bầu trời bị tuyệt vọng phong tỏa、 để vượt qua vô số xác chết trôi dạt vào bờ、 để viết lại kịch bản của——kẻ chủ mưu thế giới này、 và kết thúc lời mở đầu thực sự。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_003_1_00_08.mp3
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300401/atlas/stand_a,body:001,cata,0,-220,0.8,0.5,,,
+endwait
+
+msg,1,<size=32>Ta sẽ kể cho nghe đây、 Ma vương KataSu Torofu。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_003_1_00_09.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Viên đạn của tao có thể giáng một đòn chưa từng có vào tai ương。Vì thế、 hắn không thể ra tay cho đến khi biết được bí mật của tao……。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_003_1_00_10.mp3
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300401/atlas/stand_a,body:004,cata,0,-220,0.8,0,,,
+msg,1,<size=32>Mày không thể giết tao là để ngăn quả đạn thứ hai ra đời。Là để liên lạc với nhà sản xuất、 tiêu diệt những kẻ gian lận như tao。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_003_1_00_11.mp3
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+msg,1,<size=32>Dù là tai ương、 cũng mang nỗi sợ hãi trước cái chưa biết——buồn cười nhỉ？ À、 phải rồi……kẻ cười cuối cùng là Minashigo gánh trên vai bất hạnh。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_003_1_00_12.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Bọn tôi sẽ đẩy lùi tai ương……nhưng đổi lại、 sẽ mất đi người quan trọng。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_003_1_00_13.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Hành trình thực sự bắt đầu từ đó。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_003_1_00_14.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Nào、 sắp đến giờ kéo màn rồi……！ Ở cảnh tiếp theo、 mày sẽ bị giết một cách thảm hại！</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_003_1_00_15.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>……Có cần tôi đọc to lời mở đầu không nhỉ？</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_003_1_00_16.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>A、 mặt hay đấy……vậy thì bắt đầu cho mày xem。Lời dẫn nhập cho bi kịch này luôn mở màn bằng một cấm kỵ giống nhau。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_003_1_00_17.mp3
+clickwait,,,,,,,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,dora1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:002,dora,0,0,0,0,,,,
+imgconf,dora,dora1,130,-1000,,,0,2.0,2.0,0.5
+endwait
+
+msg,0,<size=32>ＸＸＸＸＸＸ’。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+msg,1,<size=32>Đừng giả vờ quên nhé？ Vì đó chính là cơ hội dẫn đến sự hủy diệt thế giới mà mày đã gây ra đấy——</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_003_1_00_18.mp3
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

@@ -1,0 +1,1224 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+stopbgm,,,,,,,,,,,
+fadeinblack,0,,,,,,,,,,
+title,1,九識親王真如の都
+bg,color_0_0_0,0,255
+endwait,,,,,,,,,,,
+fadeoutblack,1.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_021.mp3,0,
+endwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>– Trước khi tiến hành 'Chiến dịch Orphans Order'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,adv/sound/se/heart_1.mp3
+endwait,,,,,,,,,,,
+wait,0.5
+endwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+stopbgm,0.4,,,,,,,,,,
+endwait,,,,,,,,,,,
+bg,adv/image/bg/bg0600203.jpg,1,255
+endwait,,,,,,,,,,,
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/ef/noise_1.png,noise_1,0,0,1,0.2
+endwait
+playse,/adv/sound/se/noise_1.mp3
+endwait,,,,,,,,,,,
+spriteoff,noise_1,0.1
+endwait,,,,,,,,,,,
+bg,adv/image/bg/bg0600204.jpg,2,255
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_066.mp3,0,
+endwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Yuga' – chính là thế giới lặp đi lặp lại sáng tạo và hủy diệt、 là một sự tò mò quá lớn lao để thu gọn vào một chiến trường mang tên tư tưởng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Đó là người mẹ đối với 'Minashigo no Yuusha Series'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Và rồi – tôi là Minashigo no Yuusha 'Số 998'。Là 'cặp song sinh (dị thường)' được nuôi cấy từ tế bào hóa thân gọi là Kalki。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Sự sống được điều chỉnh để chịu được áp lực chết chóc của 'Akatsuki Gekkou'。Một sản phẩm hoàn chỉnh được truyền máu của 'Anh hùng chủng' mà Ma vương Gigant Machia sở hữu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Cá thể thứ 998 của động vật thí nghiệm do 'Ma vương Yuga (Guru)' tạo ra。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Cái tôi (Artman) của Số 998、 ở đây đã mất phương hướng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,yuusya1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,yuusya2,0,0,0,0,,,,
+imgconf,yuusya2,yuusya1,-30,-640,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>９９８号</size>,
+msg,0,<size=32>«Tại sao tôi lại được sinh ra？»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>«– Hừm？»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+sprite,adv/image/ef/noise_1.png,noise_1,0,0,1,0.2
+endwait
+playse,/adv/sound/se/noise_1.mp3
+endwait,,,,,,,,,,,
+spriteoff,noise_1,0.1
+endwait,,,,,,,,,,,
+bg,adv/image/bg/bg0600201.jpg,2,255
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>«– …………？»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0.5,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>«Số 998、 có vẻ như cả cô cũng có khả năng kết nối đến phía trước của Đại Thụ Sự Sống。»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>«Akatsuki Gekkou»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,yuga1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga2,0,0,0,0,,,,
+imgconf,yuga2,yuga1,130,-810,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>«Đúng vậy – Akatsuki Gekkou、 thứ mà chúng tôi gọi là Brahman (Vô Ngã)。Nó nằm sau mọi hoạt động trong mọi khả năng、 là hiện thực tối thượng và bất biến。。。»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,yuga1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga2,0,0,0,0,,,,
+imgconf,yuga2,yuga1,130,-1010,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+msg,0,<size=32>«Đó là nơi mà Artman (Tự Ngã) – căn nguyên của cá thể nằm sâu nhất bên trong mọi ý thức – đạt đến、 và là một chậu nước đối diện với mọi Karma (Nghiệp)。»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0.5,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:004,yuga,300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>«Sự quan tâm vô tận、 nghiệp vô tận、 ta đã chìm vào tự ngã và luân hồi vô số lần。»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>«Vì vậy、 cô xưng là Guru (Đạo sư)。»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:007,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>«。。。Phải、 cô biết ư？»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>«Đây là lần thứ 49 Số 998 hỏi lý do cho cái tên Guru đấy。»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:003,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>«Vậy ư？»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>«Số 998 được lắp ghép khả năng chống lại việc mất trí nhớ。Trong quá trình tính toán、 ghi chép、 xuất dữ liệu、 không có chỗ cho nghi vấn xuất hiện。»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:004,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>«Vậy sao。。。Thế thì。。。–»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>«'Nơi không thể đặt chân vào nếu không có Sứ mệnh (Shigoto)。'»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0,,,,
+msg,0,<size=32>«Akatsuki Gekkou này là một nơi như vậy。Điều này đã được học vào máu và mạng sống từ trước khi ý thức của Số 998 thức tỉnh。»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>«Vậy、 cảnh tượng này có phải là Akatsuki Gekkou mà Số 998 đã đến được không？»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>«Guru。。。Có phải cô đang nói với Số 998 với 'lòng tốt' không？ 'Hủy diệt (Shiva)' đã gọi cô đấy。。。– Không cần đi ư？»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>«Phải。。。Ngay lúc này、 bên ngoài hẳn đang xảy ra cuộc chiến giữa Tai Họa Trắng và Thần Binh。Một cuộc chiến tranh đặt cược vận mệnh vũ trụ、 sau này sẽ được gọi là 'Thánh Chiến Thần Binh'。»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>«Số 998 có được chọn làm 'Số 1 (Yusha)' không？»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>«– Không？»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>«Số 998、 vì sao cô lại đi đến kết luận nhạt nhẽo như vậy？»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>«Bởi vì tôi được tạo ra mạnh mẽ ngang ngửa。Vậy nên Guru đã đưa Số 998 đến nơi này phải không？»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0,,,,
+msg,0,<size=32>«Đến nơi có thể trở thành Yusha này。»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0,,,,
+msg,0,<size=32>«Thế là Số 998 là Yusha rồi nhỉ？»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>«Số 998、 cái gọi là Yusha đã không còn khơi gợi sự tò mò của tôi nữa。»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:004,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>«Satya、 Treta、 Dvapara、 rồi Kali – sự chuyển giao của bốn thời đại Yuga、 sự thần binh chuyển sinh của sáng tạo、 duy trì và hủy diệt。。。–»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>«Tôi luôn cảm nhận được Akatsuki Gekkou。Đúng vậy、 nếu muốn trở thành、 tôi có thể trở thành Yusha。»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>«Vì vậy、 sau cùng đây chỉ là một sự kiểm chứng。Là chứng minh rằng hóa thân của Số 998 có thể chịu được Akatsuki Gekkou。»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>«Ngày này、 cô đã hoàn thành với tư cách là Minashigo no Yuusha Series。»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,
+msg,0,<size=32>Guru đưa ánh nhìn khô khan vì buồn chán đến những bia mộ xếp hàng。Sự tò mò của bạn không hướng về Số 998、 người đã chứng minh mình là Yusha。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0,,,,
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>«Đang chán à？»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:006,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>«。。。Không có một 'ngoài dự đoán' nào cả。»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:004,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>«Nhưng、 'ngoại lệ' nằm trong tay này。。。Có muốn tôi nói sự thật không、 Số 998？»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>«Hỗn loạn của Kankangakugaku (tranh luận sôi nổi)。。。– Như một ồn ào (Jabberwock) đe dọa ý nghĩa của ngôn ngữ。»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>«Lại là câu chuyện về cuốn sách tranh 'Cơn giận không thể kiểm soát' à？»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>«Lời nói chân lý (Vorpal)。。。Nó sẽ thực sự mổ xẻ tôi、 và tìm ra chân lý từ những lời nói không hoàn hảo và vô nghĩa (tò mò)。»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>«Số 998。。。Hay là、 Số 999。。。'Các bạn (Kalki)' là 'công cụ tuyệt vời (Mesu)' được tạo ra vì điều đó。»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:004,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>«Hãy。。。từ trong tư tưởng Yuga、 tìm ra sự thú vị đáng kinh ngạc。。。Brahman tối thượng vô tận。。。Khặc khặc。。。»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,
+msg,0,<size=32>Tiếng cười rơi vãi、 đôi mắt mất tiêu điểm、 lời nói rời rạc、 ý thức đã chán。Trong sự tò mò của Guru、 Số 998 'vẫn' đang tồn tại。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,yuusya,-300,-220,0.8,0,,,,
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>«Này、 sự quan tâm của Guru là gì？»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,yuusya1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:007,yuusya2,0,0,0,0,,,,
+imgconf,yuusya2,yuusya1,-30,-1100,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+msg,0,<size=32>«Có cách nào để Số 998 tồn tại bên trong sự quan tâm của Guru không？»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:005,yuusya,-300,-220,0.8,0.5,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>«Đúng。。。Đó đấy、 Số 998。Bây giờ、 'cá tính' mà bạn đã cho thấy。。。Nó kích thích sự quan tâm của tôi。»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Bạn có số lần đặt câu hỏi nhiều hơn hẳn so với Số 999 – thực thể song sinh。Trong số những Kuroーン có dục vọng mỏng manh、 bạn lại có chấp niệm mạnh mẽ với số 1 và tôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Đôi khi、 số 998…… bạn đã từng nghĩ mình là 'đặc biệt' chưa？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:005,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0,,,,
+msg,0,<size=32>Số hiệu sản phẩm 998 chẳng có ý nghĩa đặc biệt nào cả。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,yuusya,-300,-220,0.8,0,,,,
+msg,0,<size=32>Số nguyên tố、 số liên tiếp、 số đẹp、 1000…… những con số trước khi đạt đến ký hiệu đặc biệt。Kết quả phân tích thừa số nguyên tố là 2 x 499、 ước số là 1、 2、 499、 998。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Phải nhỉ、 con số của bạn chẳng có ý nghĩa gì。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:007,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>Cái 'ngoại lệ' mà Guru thích…… là việc tôi là cá thể 'song sinh' duy nhất với Số 999。Và hiện tại、 là sản phẩm duy nhất đã đạt đến Akatsuki Gekkou。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Bạn nghĩ tại sao tôi lại biến số 998 thành song sinh？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>Guru không có ngẫu nhiên…… đó không phải là từ ngữ miêu tả sự chưa biết gọi là vận mệnh、 mà là 'nhân quả'…… – kết quả của các sự kiện nối tiếp nhau、 hình thành như lẽ phải。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,yuusya,-300,-220,0.8,0,,,,
+msg,0,<size=32>Vì số 998 đã hoàn thành với tư cách 'Flagship (sản phẩm cao cấp nhất)'、 Guru đã chia tách số 998 để chế tạo Số 999…… chỉ vậy thôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0,,,,
+msg,0,<size=32>Guru thích 999 và 1 à？ Vậy nên muốn làm hư 998 trong thí nghiệm？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:005,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Tôi lại làm cái việc vô ích như vậy sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>Guru là người lãng mạn đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:007,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Tôi…… –？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:006,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>––––</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:007,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Một nhận thức mới…… cảm ơn cô、 số 998。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Để đáp lại cảm giác vui vẻ này、 tôi nói lại lần nữa。Cô và Số 999 rốt cuộc chỉ là nguyên liệu thí nghiệm cho 'số 1 (Alice)'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Về phần cô、 một ngày nào đó tôi sẽ dùng vào thí nghiệm vi khuẩn gây bệnh mang tên ác ý của tôi、 và tiêu hao vì sự hoàn thiện của số 1…… tôi đang lên kế hoạch cho điều đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:005,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>……Tên của Guru？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Kali Avatara…… vi khuẩn mang tên Yuga chỉ bị ác ý thống trị。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:002,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>Khi nào thì số 998 được nhận nó？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Cô có hứng thú sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:002,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>Ừm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,
+msg,0,<size=32>Bởi vì、 đó là tên của 'Mama' phải không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:006,yuga,300,-220,0.8,0,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Vậy à…… không、 hãy để dịp khác。Đã đến lúc kết thúc thí nghiệm này…… và phải đến dưới Tai Họa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>Guru sẽ trở thành Ma Vương nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Ừ…… vì Alice、 kẻ đã giết chết mọi tò mò của tôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>Shiva thế là đủ rồi sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:006,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Sự 'hủy diệt' đáng yêu…… cô ấy sẽ không mất đi。Sẽ xa một chút、 nhưng rồi sẽ lại gần gũi thôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Đi thôi、 số 998。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>–…… ừm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+name,
+msg,0,<size=32>Sáng tạo、 duy trì、 hủy diệt、 '1 (Alice)'、 '999 (Chân lý)'。Shinpei、 Mao、 Yusha、 Akatsuki Gekkou – Tai Họa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Số 998 không có lấy một thứ nào trở thành 'hứng thú' của Guru。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Vì vậy、 Mama không quay lại nhìn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,yuusya1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,yuusya2,0,0,0,0,,,,
+imgconf,yuusya2,yuusya1,-30,-640,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>９９８号</size>,
+msg,0,<size=32>Tai Họa rốt cuộc là gì nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:005,yuusya,-300,-220,0.8,0.5,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:007,yuga,300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>–…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:005,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>……Guru？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Cô có chấp niệm với số 1 nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Trước khi lên mặt đất、 hãy nói về chuyện đó…… câu chuyện về số 1。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:004,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Nguồn gốc của Tai Họa được cho là chính ma quỷ ẩn náu trong tận cùng con người。Nó là sức mạnh hủy diệt tuyệt đối và vô cơ、 mang tính chất tương tự sụp đổ chân không。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>Guru tạo ra số 1 vì hứng thú với Tai Họa à？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Không、 ngược lại…… là 'Dũng Sĩ' đối lập với tồn tại đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Việc tôi bắt đầu sáng tạo dòng Yusha không phải vì được Tai Họa ra lệnh。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:006,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Tất nhiên là đối tượng hứng thú thuần túy…… còn có 'ghen tị'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:005,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>Guru…… ghen tị……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Chiến trường tiếp cận quy luật vũ trụ…… món đồ thú vị chỉ Armageddon biết đến đã khuấy động mãnh liệt sự tò mò của tôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:004,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Đó là tạo vật từ thi thể Dũng Sĩ được chuẩn bị cho Tai Họa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,yuga1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga2,0,0,0,0,,,,
+imgconf,yuga2,yuga1,130,-810,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+msg,0,<size=32>Heavenly Arcane Jade。Một tồn tại được gọi là 'HAJ (Ngọc Bí Ẩn Trên Trời)'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0.5,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:007,yuga,300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Khi biết đến tồn tại đó、 tôi ôm ấp cảm xúc đầu tiên。Dafune…… và tôi đã ghen tị với Armageddon。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>Vậy nên Guru cũng bắt đầu nghiên cứu với thi thể Dũng Sĩ à？ Kalki…… cơ thể mẫu của bọn số 998 là Dũng Sĩ ở chiều không gian nào đó phải không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Ồ hô…… cô biết quá nhiều rồi đấy？ Đây cũng là tính cách đặc trưng của cô、 với 'tính tò mò' nổi trội sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>Tiêu hủy à？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Không、 chắc không sao đâu…… Hiện tại、 không có hành vi nào giá trị hơn việc tôi thốt ra lời nói theo sự tò mò của mình cả。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Nào、 về HAJ do Armageddon và Da Fune sáng tạo、 đại khái sẽ được trang trí bằng những điều bất ngờ tuyệt vời。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Tuy nhiên、 đó chỉ là kết quả của sự tò mò của họ。Chính vì vậy、 tôi đã quyết định thay đổi cách tiếp cận vì bản thân mình。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+endwait
+bg,adv/image/bg/bg0600202.jpg,2,255
+endwait,,,,,,,,,,,
+name,
+msg,0,<size=32>Trong tầm nhìn của Gru、 có một cái lỗ trên Akatsuki GeKkou。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:005,yuusya,-300,-220,0.8,0.5,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>グル</size>,
+msg,0,<size=32>Đó là lỗ không gian mà Da Fune 'vứt bỏ' Dũng sĩ tại nơi này。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>…… Trước đây、 tôi đã được giao một đứa trẻ sơ sinh tại đây。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:005,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>Gru……？ Làm gì có đứa trẻ sơ sinh nào chịu nổi áp lực chết chóc của Akatsuki GeKkou。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Bất ngờ…… A、 đây cũng là từ mà tôi yêu không nỡ rời。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Lạc từ đa chiều、 hoặc tự mình đến đây。Lý do không rõ、 và tôi cũng không quan tâm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:006,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Sự thật là、 ở đây có một đứa trẻ sơ sinh。Và bên cạnh đứa trẻ có một thực thể tựa như người mẹ kề cận。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>Còn Gru thì sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Tôi có chút hứng thú、 nhưng người mẹ đã hóa cát một nửa、 đang mục nát。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Không thể dùng làm nguyên mẫu、 còn đứa trẻ…… nhìn thoáng qua、 không đủ kích thích sự tò mò của tôi。Vì nó không phải Dũng sĩ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:000,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>Đúng là Gru nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:004,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Nhưng、 mà…… Kuku♪ Có lẽ người mẹ trước cái chết biết cách giữ chân tôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,yuga1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga2,0,0,0,0,,,,
+imgconf,yuga2,yuga1,130,-810,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+msg,0,<size=32>Đứa trẻ này là một cuồng nhiệt không thể kiểm soát、 là hóa thân của cơn thịnh nộ mù quáng、 không thể chế ngự。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:006,yuga,300,-220,0.8,0.5,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:005,yuusya,-300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>…… Đó là Shiva？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:006,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Shiva của một khả năng khác…… Tôi cũng đã thoáng nghĩ đến đáp án đó。Nhưng nó nhanh chóng bị phủ nhận。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Tôi đã ôm ấp sự hứng thú lớn lao với đứa trẻ đó、 và nhận nuôi nó。Đổi lại、 tôi 'bảo đảm tương lai của đứa trẻ'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Cô ấy đã hoàn thành Công việc、 hóa cát và biến mất。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>Bảo vệ đứa bé là Công việc của người mẹ、 đúng chứ…… nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Tiêu diệt đứa trẻ một cách chắc chắn hơn mới là Công việc của người đàn bà đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:005,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>——…… Đó có lẽ là cảm xúc mà Số 998 không biết。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:004,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Đứa trẻ thậm chí chịu được áp lực chết chóc của vùng đất này。Đương nhiên、 không hề bị tổn thương bởi bất kỳ tấn công bên ngoài nào。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:006,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Có lẽ người mẹ đã đến vùng đất này để tìm con đường chắc chắn tiêu diệt đứa trẻ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Tôi đã giữ 'đền đáp (lời hứa)' với cô ấy、 và dùng mọi cách để 'làm yếu đi' nó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Đó thực sự là một thứ thú vị…… Dù tôi dùng tất cả sự tò mò tràn đầy của mình để thí nghiệm、 nó vẫn là một đứa trẻ đang thở…… Ku、 hihi♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:007,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Có lẽ trong Universe này…… không、 dù qua đa chiều、 sẽ không tồn tại Yuga nào hạnh phúc đến thế。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:004,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Thật tội nghiệp cho 'Yuga đó'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:002,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>Yuga……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:006,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Phải…… Cô ấy cũng là 'Yuga'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Vùng đất lý tưởng…… hay là、 thời đại hoàng kim…… Giấc mơ thấy trong đêm sốt。Ở 'vũ trụ khác (xứ sở thần tiên)'、 chính tôi…… 'Yuga vùng đất lý tưởng'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,yuusya1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,yuusya2,0,0,0,0,,,,
+imgconf,yuusya2,yuusya1,-30,-640,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>９９８号</size>,
+msg,0,<size=32>Krita Yuga</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,yuusya,-300,-220,0.8,0.5,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:007,yuga,300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>——………… Em biết cái tên đó ở đâu？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>…… Trước Satya、 phía bên kia của hỗn mang được gọi là Nguyên sơ。Vùng đất lý tưởng tồn tại trước Thời đại Hoàng kim…… tên gọi của nó là 'Krita'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,yuusya1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,yuusya2,0,0,0,0,,,,
+imgconf,yuusya2,yuusya1,-30,-640,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+msg,0,<size=32>Tấm bia mộ này…… thông tin khắc trên chuỗi nhân quả của những nhánh cây vươn ra。Khắc trên bình minh của Dũng sĩ、 trên cầu vồng trăng của Minashigo…… — A？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+playse,adv/sound/se/heart_1.mp3
+endwait,,,,,,,,,,,
+shake,0.4,3,10,10
+endwait,,,,,,,,,,,
+sprite,adv/image/ef/noise_1.png,noise_1,0,0,1,0.2
+endwait
+playse,/adv/sound/se/noise_1.mp3
+endwait,,,,,,,,,,,
+spriteoff,noise_1,0.1
+endwait,,,,,,,,,,,
+wait,0.5
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,yuusya,-300,-220,0.8,0.5,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Đừng 'nhìn' thêm khả năng nữa。Vì việc tiêu hủy cô vẫn còn là kế hoạch tương lai mà。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>——…… Gru ở vũ trụ khác đã 'điên' vì điều gì？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>…… Cũng là hứng thú điên cuồng thôi。Chỉ là cô ta không nghiên cứu dòng Yuusha、 mà chìm đắm vào nghiên cứu đứa trẻ đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Chỉ là không thể kiểm soát được…… Đó là 'cơn thịnh nộ' đến mức đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:004,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Cái ngã tối thượng' của cô ta…… Đó chính xác là lý tưởng của tôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:005,yuusya,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>９９８号</size>,
+msg,0,<size=32>Cái ngã tối thượng (Brahman)'…… Đứa trẻ đó、 chẳng lẽ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,300,-220,0.8,0,,,,
+anm,tint,yuusya,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Phải…… Tồn tại duy nhất ngay cả trong đa chiều。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,,
+msg,0,<size=32>Đứa trẻ đó chính là Số 1——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,adv/sound/se/heart_1.mp3
+endwait,,,,,,,,,,,
+wait,0.5
+endwait,,,,,,,,,,,
+
+
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+
+
+msg,0,<size=32>Là 'nguyên liệu' cho Alice Arc Akasha。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+fadeinblack,0.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+spriteoff,all,0.5,,,,,,,,,
+endwait,,,,,,,,,,,
+bgoff,1.0,,,,,,,,,,
+endwait,,,,,,,,,,,

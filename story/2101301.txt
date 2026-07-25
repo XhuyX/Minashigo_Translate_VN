@@ -1,0 +1,475 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+msg,0,
+fadeinblack,0.0
+bg,color_0_0_0,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_010.mp3,0
+endwait
+
+msg,0,<size=32>— Không có loài thú nào tự sát cả。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>— Một con thú bị chặt tứ chi、 nôn ra máu、 thế nhưng、 ánh mắt nó vẫn tha thiết mong cầu được sống。Nàng ta có khí phách của sự sống、 bám lấy sinh mệnh。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,
+bg,adv/image/bg/bg0100201.jpg,1,255
+endwait
+
+spriteatlas,adv/image/character/304012/atlas/stand_a,body:000,val2,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/304012/atlas/stand_a,body:000,val1,300,-220,0.8,0.5,,,,
+endwait
+
+msg,0,<size=32>— Những đứa trẻ này tự xưng mình là Valkyrie、 những người được Ragnarok sủng ái。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>— Chúng sinh ra ở một thế giới khác với Nirvana、 mang trên mình bất hạnh、 nắm chặt ngọn giáo。Nàng ta là Minashigo、 kẻ đã trở thành “kẻ thù của chúng ta” —</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>— và cũng là những “Jeanne giả định” của một thế giới khác。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+sprite,adv/image/ef/black.jpg,black,0,0,1,0,
+sprite,adv/image/ef/slash_1.jpg,slash,-1280,720,0,0,
+endwait,
+
+anm,move,slash,0_0,0.1,1
+anm,scale,slash,1.2_1.2,0.1,0
+playse,adv/sound/se/slash_1.mp3,
+endwait,
+
+wait,0.3
+
+endwait,,
+
+sprite,adv/image/ef/slash1_1.jpg,slash2,1280,720,0,0,
+endwait,
+
+anm,move,slash2,0_0,0.1,1
+anm,scale,slash2,1.2_1.2,0.1,0
+playse,adv/sound/se/slash_1.mp3,
+endwait,
+
+wait,0.3
+
+endwait,,
+
+sprite,adv/image/ef/slash2_1.jpg,slash3,-1280,720,0,0,
+endwait,
+
+anm,move,slash3,0_0,0.1,1
+anm,scale,slash3,1.2_1.2,0.1,0
+playse,adv/sound/se/slash_1.mp3,
+endwait,
+
+spriteoff,slash2,0
+spriteoff,slash,0
+spriteoff,val1,0
+spriteoff,val2,0
+wait,0.6
+
+endwait,,
+
+sprite,adv/image/ef/blood_1.jpg,blood,0,0,0,0,
+endwait,
+
+spriteoff,slash3,0
+anm,scale,blood,1.2_1.2,0.2,0
+playse,adv/sound/se/crush_1.mp3,
+endwait
+
+name,,,,,,,,
+msg,0,<size=32>— Chúng đã mất đi nhiều đồng đội vì tai họa。Chiến tranh dị giới do tai họa mang đến trút xuống、 hỗn loạn lên đến đỉnh điểm、 bất hạnh tràn lan。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,black,1
+spriteoff,blood,1
+endwait
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:001,rag,100,-220,0.8,0.5,,,,
+endwait
+
+msg,0,<size=32>— Và rồi — chúng đã chết đi、 kêu gào rằng chỉ có Ma Vương Ragnarok mới là hy vọng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>— — Ragnarok cũng vì muốn bảo vệ thế giới của mình、 đã yêu thương và huấn luyện họ、 rồi cho tham gia vào cuộc chiến này。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.5
+bg,color_0_0_0,1,255
+endwait
+
+sprite,adv/image/ef/noise_1.png,ef,0,0,1.2,0.5
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>— 「Đã vấy bẩn bằng máu</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>— 「Đôi mắt lý trí、 không giống loài thú</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,ef,1,
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,val1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:006,val,0,0,0,0,,,,
+imgconf,val,val1,0,-1070,,,0,2.0,2.0,0.5
+endwait
+
+msg,0,<size=32>— Ánh mắt của Minashigo của Asgard — của loài người、 cứ quanh quẩn trong đầu tôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+msg,0,<size=32>— Nếu tôi cho rằng đó là sự tẩy não của Ma tộc、 thì có lẽ tôi đã không mang cảm giác buồn nôn thế này。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>— Chính nghĩa ở bờ bên kia — đối lập với chính nghĩa、 lại có một chính nghĩa khác。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+bg,color_0_0_0,0.5,255
+endwait
+
+bg,adv/image/bg/bg0000301.jpg,0.5,255
+endwait
+
+wait,1.5
+
+bg,color_0_0_0,0.5,255
+endwait
+
+bg,adv/image/bg/bg0100201.jpg,0.5,255
+endwait
+
+msg,0,<size=32>— Cô nhi viện của chúng ta、 và thánh địa Asgard mà Ragnarok bảo vệ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,jan1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:003,jan,0,0,0,0,,,,
+imgconf,jan,jan1,30,-750,,,0,2.0,2.0,0.5
+endwait
+
+msg,0,<size=32>— Hai nơi này、 có điểm gì khác nhau không nhỉ。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+stopbgm,0.5
+spriteoff,all,0.2
+bg,color_0_0_0,1,255
+endwait
+
+msg,0,<size=32>— ………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>— …………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>— ……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playbgm,adv/sound/bgm/bgm_006.mp3,0
+endwait
+
+bg,adv/image/bg/bg5000701.jpg,1,255
+endwait
+
+spriteatlas,adv/image/character/304012/atlas/stand_a,body:003,val,0,-220,0.8,0.5,,,,
+endwait
+
+sprite,adv/image/ef/black.jpg,black,0,0,1,0,
+sprite,adv/image/ef/slash1_1.jpg,slash,-1280,720,0,0,
+endwait,
+
+anm,move,slash,0_0,0.1,1
+anm,scale,slash,1.2_1.2,0.1,0
+playse,adv/sound/se/slash_1.mp3,
+endwait,
+
+wait,0.3
+
+spriteoff,slash,0
+sprite,adv/image/ef/blood_1.jpg,blood1,0,0,1,0.1,
+sprite,adv/image/ef/blood_1.jpg,blood2,0,0,1,0.1,
+playse,adv/sound/se/crush_1.mp3,
+endwait,
+
+anm,scale,blood2,6_6,0.4,0
+anm,fade,blood2,0,0.3,0
+endwait,
+
+wait,0.5
+
+spriteoff,black,0
+spriteoff,blood1,0.3
+spriteoff,blood2,0.3
+endwait
+clickwait,,,,,,,,,,,
+
+shake,0.1,3,10,10,val
+name,<size=32>ヴァルキリー</size>,,,,,,,,,
+msg,0,<size=32>— —……Ragnarok、 bệ hạ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,move,val,0_-270,0.5,0
+spriteoff,val,0.5
+endwait
+
+playse,adv/sound/se/down_1.mp3,
+endwait
+
+name,
+msg,0,
+wait,0.5,
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:003,mid,-300,-220,0.8,0.5,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:007,arice,300,-220,0.8,0.5,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— Hừm… thật phiền phức。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:003,mid,-300,-220,0.8,0,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>— Ngay cả với Minashigo khác、 người cũng không hề nương tay nhỉ… Alice。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— Đối với tôi、 'người số một' chỉ có Jeanne thôi。Và cô ta、 chỉ đơn thuần là kẻ địch cản đường tôi…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0,,,,
+msg,0,<size=32>— Dù sao thì、 tôi cũng không ngờ Reishiki lại rút kiếm。Chẳng lẽ、 đến tận đây rồi lại còn đi tu luyện sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,mid,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,-300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>— Đối thủ chỉ có thế này、 dùng vỏ kiếm là đủ rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— Nếu người làm cái 'vũ khí phát lửa từ kiếm' thường ngày đó、 thì sẽ tiến nhanh hơn chứ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>— …………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:006,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>— …………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:006,mid,-300,-220,0.8,0.5,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>— Đúng là… hai người này còn không hợp với Minashigo hơn cả Jeanne nữa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— Hừm… so với hai người có thể giết đối thủ nếu sơ suất、 thì tôi ra tay đấm cho im lặng còn hơn…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:001,mid,-300,-220,0.8,0,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>— Đúng vậy… chiến thuật đó được đánh giá cao lắm、 Alice。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:000,mid,-300,-220,0.8,0,,,
+msg,0,<size=32>— Ngoài ra、 việc vô hiệu hóa bằng Băng giá của Jeanne cũng rất hiệu quả…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— Hả？ Anh bạn、 nếu Jeanne đáng yêu của tôi mệt thì sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:005,jan,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>— Ư、 ựu…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:006,mid,-300,-220,0.8,0.5,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>— …Dù lý luận bạo lực và vô lý、 nhưng tôi không thể phủ nhận được… Lượng ma lực cần thiết để phá hủy Mandala、 ở giai đoạn này là không thể đo lường được。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— Vì vậy、 trước khi đám phiền phức kia xuất hiện、 chúng ta hãy nhanh chóng đến chỗ Ma Vương đi！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:007,arice,300,-220,0.8,0,,,,
+msg,0,<size=32>— …Vì tiếng khóc của cô ta thật phiền、 làm tôi phát cáu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:000,mid,-300,-220,0.8,0,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>— …Đã rõ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:002,mid,-300,-220,0.8,0,,,
+msg,0,<size=32>— Alice… nếu mệt、 cô có thể cưỡi Midway nhé？ Tôi nổi tiếng là mang lại cảm giác như đang ngồi trên một con thuyền lớn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— …Hừ、 nổi tiếng ở đâu chứ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:001,mid,-300,-220,0.8,0,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>— Tất nhiên là ở thiên tài này rồi？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— Ừm… xin lỗi nhé、 nhưng tôi đã quyết định rồi、 nếu tôi mệt vì đi bộ、 thì người khuân vác đằng kia sẽ cõng tôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:005,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>— …………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:000,jan,-300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>— …Alice、 bạn thân với Papa hả？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— Ừm、 ở Sansan Garden tôi cũng bị bám dai như đỉa ấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,arice1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,0,0,0,0,,,,
+imgconf,arice,arice1,40,-950,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— Khi tôi đang quậy、 thì đừng có rời khỏi Jeanne nhé… ông già？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

@@ -1,0 +1,157 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/ef/black.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_009.mp3,0
+endwait
+
+msg,1,<size=32>Sinh nhật của Alice、 được bán ở đâu nhỉ？</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_01.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Trong bệnh viện、 mọi người đều có sinh nhật。Vậy mà chỉ có Alice là không biết sinh nhật mình là khi nào。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_02.mp3
+clickwait,,,,,,,,,,,
+
+bg,adv/image/bg/bg5001701.jpg,1,255
+msg,0,
+endwait
+
+msg,1,<size=32>Nhưng này、 dù không có sinh nhật、 tôi ở bệnh viện vẫn hạnh phúc。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_03.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Cơm thì ngon、 giường thì ngủ ngon。'Thuốc' để đánh bại bệnh tật thì ngọt、 không có một điều gì khó chịu cả。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_04.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Chỉ có việc các anh chị em biến mất mới là điều bất hạnh ở đó。Cứ ba tháng một lần lại có 'nỗi buồn' ghé thăm。。。Đã có lúc tôi rơi nước mắt trong bệnh viện。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_05.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Việc các anh chị em biến mất được gọi là 'xuất viện'。Mọi người bảo vì cơ thể đã khỏe nên không thể gặp lại chúng tôi nữa。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_06.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Đã đến một thế giới hạnh phúc hơn nơi này -- 'Vùng đất kỳ diệu' ở tận cùng phía Đông。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_07.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Ở đó、 họ nhờ biến 'hạt giống sự sống' được tạo ra trong bụng thành em bé。Những đứa trẻ đó lớn lên、 sinh con、 tạo dựng gia đình -- một lời nói dối như thế。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_08.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Tất cả。。。đều là dối trá。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_09.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Trong bệnh viện có hai nơi trẻ em không được vào。Đó là nơi vứt rác thải thực phẩm và nơi đứa trẻ xuất viện nhận hạt giống sự sống。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_10.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Phòng hạt giống bị chặn bởi cánh cửa sắt lớn chỉ người lớn mới mở được。Nhưng tôi đã trở nên mạnh mẽ sau khi được 'truyền máu'。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_11.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Những đứa trẻ ngưỡng mộ vùng đất kỳ diệu đã hứa cho tôi ba ngày đồ ăn vặt、 và cầu xin tôi mở cánh cửa đó ra、 cho chúng xem bên trong。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_12.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Số 411 mà chị gái vừa 'xuất viện' trước đây rất yêu quý。Vì đứa trẻ cứ khóc mãi đó、 tôi đã -- mở cánh cửa。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_13.mp3
+clickwait,,,,,,,,,,,
+
+bg,adv/image/ef/black.jpg,1,
+name,
+endwait
+
+msg,1,<size=32>。。。。。。Một mùi hôi thối kinh khủng。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_14.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Trong phòng hạt giống、 có các anh chị em đã xuất viện。Bụng phình to tròn、 hơi thở đã。。。không còn nữa。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_15.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Vậy mà đến khi thành xác chết rồi、 từ đôi mắt mở to vẫn trào ra nước mắt。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_16.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Từ cái bụng phình to vang lên tiếng ai đó khóc thét。Bên trong là hạt giống sự sống -- thứ sẽ trở thành hạt giống cho các anh chị em mới。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_17.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Mang hạt giống sự sống trong bụng có nghĩa là cái chết đối với chúng tôi。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_18.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Chết đi、 trôi dạt đến vùng đất kỳ diệu、 để lại đứa trẻ trong bệnh viện。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_19.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Sợ hãi việc mang hạt giống sự sống、 tôi và số 411 quyết định trốn thoát。Rời khỏi bệnh viện từng hạnh phúc、 đi tìm vùng đất kỳ diệu --</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_20.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Nhưng người đến được chỉ có mình tôi。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_21.mp3
+clickwait,,,,,,,,,,,
+
+bg,adv/image/bg/bg0000301.jpg,1,255
+msg,0,
+endwait
+
+msg,1,<size=32>-- Ở Sansan Garden、 tôi đã biết được nhiều điều。Tôi hiểu rằng mình chẳng biết gì、 và cũng đã bị lừa một cách khéo léo。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_22.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Ý nghĩa của sinh nhật。。。và cái gọi là tình yêu。。。tất cả、 tôi đều hiểu rồi。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_23.mp3
+clickwait,,,,,,,,,,,
+
+bg,adv/image/ef/black.jpg,0.5,
+name,
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,arice1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,0,0,0,0,,,,
+imgconf,arice,arice1,40,-750,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,1,<size=32>BIRTHDAY chỉ có thể cho đi。Nhưng dù không có sinh nhật、 tôi vẫn có thể cho。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_24.mp3
+clickwait,,,,,,,,,,,
+
+name,
+spriteoff,all,0.2
+endwait
+
+msg,1,<size=32>Này、 Danデライオン。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_25.mp3
+clickwait,,,,,,,,,,,
+
+msg,1,<size=32>Nếu là cậu、 tôi có thể cho cậu BIRTHDAY của tôi đấy。</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_004_1_00_26.mp3
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

@@ -1,0 +1,177 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+msg,0,
+fadeinblack,0.0
+bg,color_0_0_0,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_010.mp3,0
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_001_1_00_01.mp3,
+msg,1,<size=32>Jeanne có một 'sợi dây liên kết' với Papa mà chỉ mình Jeanne biết。Lần 'làm quen' tại bãi rác ở khu ổ chuột mười năm trước không phải là lần đầu tiên。</size>,,,,,,,,
+clickwait,,,,,,,,,,,
+
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_001_1_00_02.mp3,
+msg,1,<size=32>Mười hai năm trước—Jeanne đã gặp Ma Vương trong bộ giáp đen。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+sprite,adv/image/ef/KeyV_1.jpg,ef,0,0,1,1.0
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_001_1_00_03.mp3,
+msg,1,<size=32>Mùi sắt lạnh lẽo、 luồng nhiệt từ khói lửa chiến tranh như đốt cháy phổi。Cổ cứng đờ vì luôn cúi đầu bị siết chặt。。。bởi cánh tay của ác quỷ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_001_1_00_04.mp3,
+msg,1,<size=32>Tôi đã cố gắng biến nó thành một cơn ác mộng hết lần này đến lần khác。Mỗi lần xác nhận tình yêu của bạn bây giờ、 nó lại biến thành lời nói dối。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_001_1_00_05.mp3,
+msg,1,<size=32>Dù vậy、 'thứ đó' bám chặt trong đầu tôi vẫn không biến mất。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+sprite,adv/image/ef/KeyV_3.jpg,ef2,0,0,1,1.0
+endwait
+
+spriteoff,ef,0
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_001_1_00_06.mp3,
+msg,1,<size=32>Những gì tôi gửi gắm trong nụ cười。。。là nỗi sợ hãi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_001_1_00_07.mp3,
+msg,1,<size=32>Jeanne chưa bao giờ cảm thấy 'sợ hãi' như ngày hôm đó。Tôi chỉ có thể sống sót bằng cách nịnh bợ Ma Vương trước mặt。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.5,,
+endwait
+
+bg,adv/image/bg/bg0000104.jpg,1,255
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:002,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_001_1_00_08.mp3,
+msg,1,<size=32>Mỗi khi bạn đối xử dịu dàng với tôi。。。cảnh tượng như ác mộng ngày hôm đó lại hiện về sau mi mắt tôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_001_1_00_09.mp3,
+msg,1,<size=32>Mỗi lần nhận được 'tình yêu' từ bạn。。。giọng nói như lời sấm vang vọng trong đầu tôi、 'Giết hắn đi'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.5
+bg,color_0_0_0,1,255
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_001_1_00_10.mp3,
+msg,1,<size=32>Nhưng mà……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+bg,adv/image/bg/bg0001404.jpg,1,255
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:006,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_001_1_00_11.mp3,
+msg,1,<size=32>Mỗi lần sợ hãi bỏ chạy、 bạn lại đến đón tôi。Bạn luôn tìm thấy Jeanne đang trốn trong đống rác và ôm chầm lấy tôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.5
+bg,color_0_0_0,1,255
+endwait
+
+bg,adv/image/bg/bg0000804.jpg,1,255
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:002,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_001_1_00_12.mp3,
+msg,1,<size=32>Mỗi lần lo lắng nhốt mình trong phòng、 bạn lại biến sự dịu dàng thành hành động。Bên kia cánh cửa、 bạn đã tạo ra vô số tình yêu và trao cho Jeanne。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.5
+bg,color_0_0_0,1,255
+endwait
+
+sprite,adv/image/ef/KeyV_3.jpg,ef,0,0,1,1,
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_001_1_00_13.mp3,
+msg,1,<size=32>Jeanne không còn cách nào khác ngoài việc tan vỡ。Tôi không còn lựa chọn nào khác ngoài việc phụ thuộc vào tình yêu của bạn và biến nó thành tất cả trong đời mình。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_001_1_00_14.mp3,
+msg,1,<size=32>Tôi đã bị tình yêu của bạn làm cho tan vỡ。Biến mọi thứ thành giấc mơ、 thứ duy nhất chắc chắn trong thế giới này là Papa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_001_1_00_15.mp3,
+msg,1,<size=32>Nhưng…… 'giọng nói đó' vang vọng trong đầu tôi không ngừng lại。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_001_1_00_16.mp3,
+msg,1,<size=32>Danh tính của kẻ đó là—</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_001_1_00_17.mp3,
+msg,1,<size=32>Nếu 'sự thật mà cô ấy kể' là thật、 thì Jeanne chắc chắn sẽ。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.5
+bg,color_0_0_0,1,255
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_001_1_00_18.mp3,
+msg,1,<size=32>Phải giết Papa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

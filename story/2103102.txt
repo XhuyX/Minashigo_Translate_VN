@@ -1,0 +1,474 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg0200201.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_010.mp3,0
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,nepu1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/100301/atlas/stand_c,body:003,nepu,0,0,0,0,,,,
+imgconf,nepu,nepu1,100,-780,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Neptune</size>,,,,,,,,,,
+msg,0,<size=32>– Hử、 Kuro-chan à？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_d,body:000,dan,300,-320,0.7,0.5,,,,
+spriteatlas,adv/image/character/100301/atlas/stand_c,body:002,nepu,-300,-220,0.8,0.5,,,
+anm,tint,dan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Neptune</size>,,,,,,,,,,
+msg,0,<size=32>– Nhìn cậu thế này、 chắc cuối cùng cũng xong việc chuẩn bị lên đường rồi nhỉ。Gì thế này…… mặc bộ giáp trông cũng ra gì phết đấy chứ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,dan,255_255_255,0.0001,0
+anm,tint,nepu,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>– …………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100301/atlas/stand_c,body:000,nepu,-300,-220,0.8,0,,,
+anm,tint,dan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Neptune</size>,,,,,,,,,,
+msg,0,<size=32>– Lúc được giao coi sóc thành phố nô lệ vừa giải phóng、 cậu đã cúi đầu với tôi…… tôi nghĩ mình hiểu rõ giá trị của cái đầu đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100301/atlas/stand_c,body:001,nepu,-300,-220,0.8,0,,,
+msg,0,<size=32>– Nhìn cảnh cậu rút thanh kiếm đó ra、 tôi đã tin chắc rồi…… cậu sẽ vượt xa cả tôi và Odin…… Reishiki hạ mình cũng là đương nhiên thôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100301/atlas/stand_c,body:004,nepu,-300,-220,0.8,0,,,
+msg,0,<size=32>– – Cậu đã sẵn sàng để cho Thảm Họa và Minashigo lao vào nhau rồi chứ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100301/atlas/stand_c,body:001,nepu,-300,-220,0.8,0,,,
+msg,0,<size=32>– Phía tây lục địa sẽ không yên như trước đâu。Dù gì thì lũ ma dân sống sót trong cái áp lực chết chóc ấy đang mọc lên như nấm đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100301/atlas/stand_c,body:006,nepu,-300,-220,0.8,0,,,
+msg,0,<size=32>– Chưa chắc là Minashigo sẽ không có ai hy sinh đâu……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+shake,0.2,3,20,20,
+playse,adv/sound/se/quake_1.mp3,
+endwait
+
+anm,tint,dan,255_255_255,0.0001,0
+anm,tint,nepu,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>– …………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100301/atlas/stand_c,body:000,nepu,-300,-220,0.8,0,,,
+anm,tint,dan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Neptune</size>,,,,,,,,,,
+msg,0,<size=32>– – Chà！ Haha…… đáng sợ thật nhỉ、 Kuro-chan？ Mà cũng là thằng đàn ông tử tế…… tôi cảm nhận được cái khí thế muốn bảo vệ đàn bà của cậu đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100301/atlas/stand_c,body:002,nepu,-300,-220,0.8,0,,,
+msg,0,<size=32>– Thế nên tôi mới tin tưởng giúp cậu một tay được chứ。Tôi với Odin sẽ chặn đám viện binh ma dân lại cho……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100301/atlas/stand_c,body:000,nepu,-300,-220,0.8,0,,,
+msg,0,<size=32>– Có giành được con rồng Minashigo hay không là tùy vào mấy cậu đấy。Tôi đang trông mong đấy、 cố gắng lên nhé？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100301/atlas/stand_c,body:002,nepu,-300,-220,0.8,0,,,
+msg,0,<size=32>– Nếu con rồng mà là mỹ nữ thì nhớ cho tôi tham gia vui cùng nhé♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,dan,255_255_255,0.0001,0
+anm,tint,nepu,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>– …………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100301/atlas/stand_c,body:003,nepu,-300,-220,0.8,0,,,
+anm,tint,dan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Neptune</size>,,,,,,,,,,
+msg,0,<size=32>– Hừ、 đúng thằng đàn ông keo kiệt…… định độc chiếm hả？ Vậy thì ít nhất cũng nhặt cho tôi một thằng mỹ nam đem về đi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100301/atlas/stand_c,body:006,nepu,-300,-220,0.8,0,,,
+msg,0,<size=32>– Lũ bạn bè dưới biển chết hết cả rồi、 tôi cô đơn lắm。Hay là…… hôm nay Kuro-chan ở lại với tôi luôn nhé？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100301/atlas/stand_c,body:002,nepu,-300,-220,0.8,0,,,
+msg,0,<size=32>– Phì phì…… thế mới là đàn ông chứ♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+bg,adv/image/ef/black.jpg,1,255
+name,
+msg,0,
+endwait
+
+name,<size=32>Neptune</size>,,,,,,,,,,
+msg,0,<size=32>– Việc dẹp lũ ma dân trú ở Tháp Typhon đang chậm trễ。Để chúng không lọt ra ngoài trong chuyến du lịch sa mạc của cậu、 tôi phải ở kèm cậu đến sáng thôi……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+stopbgm,0.5
+name,
+msg,0,<size=32>– ………………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>– …………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>– ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+bg,adv/image/bg/bg0200101.jpg,1,255
+playbgm,adv/sound/bgm/bgm_004.mp3,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,-300,-220,0.8,0.5,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>– Hừm…… vì Ma Vương không còn nữa hay sao ấy mà、 cái phố này cũng đổi không khí kha khá nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>– Trong thời gian Tướng Quân dưỡng bệnh、 Neptune với mấy Minashigo đấu sĩ đã hết sức giúp phục hưng thành phố đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0,,,,
+msg,0,<size=32>– Dù vẫn còn dấu vết của sự mục nát、 nhưng nó thực sự đang hoạt động tốt như một căn cứ tiền phương chống lại Ma Vương Catastrophe rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/600101/atlas/stand_b,body:006,mid,300,-220,0.8,0.5,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>– Tuy nhiên、 dù kìm hãm được sự phát sinh của Mandala là tốt、 nhưng cái Tháp Typhon đó vẫn còn yếu tố bất an nhỉ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>– Vẫn còn lũ ma dân trú ở đó sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hii,-300,-220,0.8,0.5,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,300,-220,0.8,0.5,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>– Đó là cái tháp quy mô xuyên tầng bình lưu mà。Muốn tiêu diệt hoàn toàn thì cũng phải tốn kha khá thời gian đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:000,hii,-300,-220,0.8,0,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>– Nhưng dù ma dân có xuất hiện thế nào、 các Minashigo đến viễn chinh tiễu trừ ma dân cũng sẽ đánh bại chúng thôi！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:002,hii,-300,-220,0.8,0,,,
+msg,0,<size=32>– Chúng ta tin tưởng mọi người và lên đường đánh bại Ma Vương thôi！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:002,rei,300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>– Đúng vậy đấy…… Jeanne、 chúng ta không hề chiến đấu một mình đâu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:002,jan,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>– Ừm！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>– Hà…… đúng là hễ Hiko với Reishiki tụ lại là nóng bức quá。Trong khi sắp phải ra sa mạc rồi đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,0,-220,0.8,0,,,,
+msg,0,<size=32>– Thằng khuân vác、 lần này anh không định mặc cái giáp đó vào chứ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_d,body:000,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>– …………？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>– Không…… mặc cái giáp đen thui đó trên sa mạc thì chết như chơi đấy？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:006,jan,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:005,rei,300,-220,0.8,0.5,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>– …………！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:006,jan,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>– Đúng thật…… papa、 sẽ chết mất……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,300,-220,0.8,0.5,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>– Hả…… hả…… ý gì vậy！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>– Nghe bảo màu đen dễ tích nhiệt lắm đấy。Giữa cái nóng sa mạc、 sẽ giống như cái nồi đặt trên lửa ấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,-300,-220,0.8,0,,,,
+msg,0,<size=32>– Nhồi một ông già vào trong…… thì sẽ thành bữa tối hôm qua đấy nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:000,hii,300,-220,0.8,0,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>– Bữa tối hôm qua…… à、 gà nướng！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_d,body:000,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>– …………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:001,mid,-300,-220,0.8,0.5,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>– Tổng Thống…… lần này、 lời khuyên của Alice có vẻ đúng đấy ạ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>– Bất cẩn quá…… vụ áo giáp của Tướng Quân là điểm mù rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_d,body:000,dan,0,-320,0.7,0.5,,,,
+endwait
+
+flash,255,255,255,1,0.5,2
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:006,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>– …………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>– Được rồi、 lần này ông già chả cần phải đi trước đâu。Dù gì thì bộ áo giáp tự hào cũng chẳng mặc được mà♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>– Ngoan ngoãn đi theo sau Alice-chan đi nhé。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hii,300,-220,0.8,0.5,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:007,jan,-300,-220,0.8,0.5,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>– Ơ…… ờ、 đằng sau Jeanne có an toàn hơn không nhỉ？ Alice sẽ bảo vệ mà…… Jeanne cũng……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:002,hii,300,-220,0.8,0,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>– A！ Em cũng！ Em cũng có thể đánh bật bất kỳ mũi tên nào bay tới！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:004,mid,-300,-220,0.8,0.5,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>– Black Knight-sama、 đúng là hot boy quá nhỉ…… chiến dịch đã bắt đầu rồi đấy ạ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Cứ xem như vậy còn hơn là tự tạo áp lực không cần thiết。Cho tới ranh giới với khu vực sa mạc thì không cần phải quá thận trọng đâu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0,,,,
+msg,0,<size=32>Tình trạng của Jeanne cũng đã ổn định hơn nhiều rồi nhỉ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:001,mid,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>……Phải rồi nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+name,
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+slideinblack,0.5,left
+endwait
+
+bg,adv/image/bg/bg5000901.jpg,0,255
+endwait
+
+slideoutblack,0.5,left
+endwait
+
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+slideinblack,0.5,left
+endwait
+
+bg,adv/image/bg/bg5001401.jpg,0,255
+endwait
+
+slideoutblack,0.5,left
+endwait
+
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

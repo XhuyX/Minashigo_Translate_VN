@@ -1,0 +1,594 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg0300202.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_014.mp3,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>——Ra、 让你久等了。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:000,laa,100,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>好哟……'Tanpopo-chan'还好吗？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:000,laa,400,-220,0.8,0.5,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,-300,-220,0.8,0.5,,,,
+anm,tint,laa,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>虽然濒临死亡、 但还算稳定。不过全靠相性好的太阳神之力。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,-300,-220,0.8,0,,,,
+msg,0,<size=32>最近终于、 命令她走就能走、 命令她吃就能吃了。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,-300,-220,0.8,0,,,,
+msg,0,<size=32>但是……依然像是丧失自我的状态。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:006,laa,400,-220,0.8,0,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>灵魂缺失的状态、 什么都没变。就像人偶一样、 只是紧紧抓住生命……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,-300,-220,0.8,0,,,,
+anm,tint,laa,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>嗯……但是、 将军仅仅活着就能成为希望。也从你那里分得了不少力量……我不会忘记这份恩情。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:000,laa,400,-220,0.8,0,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>呵呵……那笔账先记在Katastrofu酱头上吧？那孩子的战神核、 神明帮忙保管着呢♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:001,laa,400,-220,0.8,0,,,
+msg,0,<size=32>不过、 Eniad Heliopolis暂时不行了。由于原始的Akai Hikari、 所有灵子都崩塌了。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:000,laa,400,-220,0.8,0,,,
+msg,0,<size=32>虽是原本就灭亡的文明……Katastrofu酱、 什么都没守住、 输得狼狈、 糟了……笑死♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:002,laa,400,-220,0.8,0,,,
+msg,0,<size=32>得快点让她复活、 让她哭得稀里哗啦才行呢？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,-300,-220,0.8,0,,,,
+anm,tint,laa,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Ra……你不想在Sansan Garden停留吗？你已经没有回去的地方了……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:001,laa,400,-220,0.8,0,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>太阳就是要巡游星辰、旅行的东西。稍微帮帮你还可以、 但不会停留在一处。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:000,laa,400,-220,0.8,0,,,
+msg,0,<size=32>而且、 现在也没有余裕担心神明吧？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:001,laa,400,-220,0.8,0,,,
+msg,0,<size=32>虽然类似太阳的力量似乎维持着Tanpopo酱的灵魂、 但也不能就这样下去吧？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,-300,-220,0.8,0,,,,
+anm,tint,laa,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>嗯……虽然击退了灾祸、 但那只是一时的……Chi Su Inoman Da La还悬在空中。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,-300,-220,0.8,0,,,,
+msg,0,<size=32>如果将军不复活的话……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:002,laa,400,-220,0.8,0,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>会寂寞到哭吗？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,-300,-220,0.8,0,,,,
+anm,tint,laa,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>别开玩笑……这关系到宇宙的存续。和那个使命相比、 我一个人的感情之类……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:000,laa,400,-220,0.8,0,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>哎呀……我还以为是在说Minashigo们的事呢？Reishiki酱、 你看起来比外表更疲惫呢……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:007,rei,-300,-220,0.8,0,,,,
+anm,tint,laa,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>……刚才说的、 忘掉吧。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:002,laa,400,-220,0.8,0,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>不要嘛♪ 要不要神明给那份少女心一点启示呢♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:001,laa,400,-220,0.8,0,,,
+msg,0,<size=32>——你保护了Indra Prasuta的Minashigo对吧？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:005,rei,-300,-220,0.8,0,,,,
+anm,tint,laa,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>魔王Yuga的领域……难道是说Alice？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:000,laa,400,-220,0.8,0,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>嗯、 那孩子会成为枯萎的Tanpopo酱复活的'钥匙'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:004,laa,400,-220,0.8,0,,,
+msg,0,<size=32>对吧——'魔王Yuga</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+name,
+msg,0,
+endwait
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,-600,-220,0.8,1.5,,,
+anm,move,yuga,0_-220,1.5,1
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>嗯、 正是如此哦。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:005,rei,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>——！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>啊、 请停止如此'无聊之事'。乐趣还在后面——我是'出于好意'来的哦。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:003,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>我们应该把力量投入到更有趣的实验中去……对、 比喻来说就是'为何'我们无法到达Alice呢……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>作为魔王的我、 由75%的恶意与25%的善意形成自我。但是、 四分之一的'德'究竟是如何的——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:002,laa,400,-220,0.8,0.5,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>啊、 这家伙的话可以先当没听见哦？因为一旦开始跑题、 就会一直说些莫名其妙的话♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,-300,-220,0.8,0,,,,
+anm,tint,laa,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Ra……这是怎么回事？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:000,laa,400,-220,0.8,0,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>谁知道呢……神明对异界战神的想法没兴趣啦。只是、 我被提出了一个为了让Tanpopo酱复活的交易。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:001,laa,400,-220,0.8,0,,,
+msg,0,<size=32>技术方面的话我听过了……可能性足够呢。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,-300,-220,0.8,0,,,,
+anm,tint,laa,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>代价会相当吧？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:000,laa,400,-220,0.8,0,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>概括来说、 就是说灾祸什么的无所谓、 只想观察Alice呢。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:004,laa,400,-220,0.8,0,,,
+msg,0,<size=32>真是个疯掉的战神……这家伙口中的善意、 不过是基于这家伙标准的独善罢了——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:001,laa,400,-220,0.8,0,,,
+msg,0,<size=32>要不要陪这家伙玩、 取决于你们哦？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>——也就是说、 由Alice这样的存在所观测的阿卡夏、 是通往梵的道路……哎呀、 讨论结束了吗？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:003,laa,100,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>诶——明明知道我没在听还一直说？Yuga酱、 头脑真转啊……疯了吗？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>嗯哼哼♪ 我的自我是由'兴趣'形成的Art man。讲话的对象、 无论是小石子还是神、 都一样哦……呼呼呼。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>来吧、 期待你们的好答复哦？只要把Alice带到我的支配领域就行了。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>你们深爱着的Black Knight君……拯救他的道路、 嗯、 嗯、 目前只有Indra Prasuta拥有。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:004,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>然后、 成长后的Alice的自我确实——！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+stopbgm,0.2
+endwait
+
+playbgm,adv/sound/bgm/bgm_011.mp3,0
+endwait
+
+mask,bg1,0,0,400,720,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,arice1,0,0,400,720,0,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_d,body:000,arice,0,0,0,0,,,,
+imgconf,arice,arice1,80,-60,,,0,0.5,0.5,0.5
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>——我去不就行了。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Alice……为什么……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:006,dora,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0.5,,,,
+anm,tint,dora,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>……真巧啊、 Reishiki。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:006,dora,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>啊、 最糟糕的时机……真是的……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:000,laa,100,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>这两个人啊……最近每天都来找、 看Tanpopo酱的灵魂有没有坠落……嗨、 Midway♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:000,mid,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Xin chào</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:001,mid,0,-220,0.8,0,,,,
+msg,0,<size=32>Sơ suất rồi nhé、 Reishiki…… bị Alice nghe thấy là chí mạng đấy。Cô tiểu bạo quân này thế nào rồi cũng mất kiểm soát thôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Ồ、 một thằng sai vặt mà cũng nói được câu đấy à？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,0,-220,0.8,0,,,,
+msg,0,<size=32>Vì có vẻ các cậu kỳ vọng nên ta đáp ứng cho xem。Ta sẽ sang chỗ Yuga để quậy cho một trận đây。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,0,-220,0.8,0,,,,
+msg,0,<size=32>Còn các cậu thì sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:001,dora,-300,-220,0.8,0.5,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Không thể mặc kệ được…… Reishiki、 phải không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0,,,,
+anm,tint,dora,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,-300,-220,0.8,0.5,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Trời trời、 Alice、 lâu rồi không gặp nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Vốn tưởng không muốn gặp mặt lần nào nữa đấy…… ‘Đồng bọn’。Số 411…… mọi người…… đều tạch cả rồi……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,-300,-220,0.8,0,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Phải、 bọn chúng là tác phẩm thất bại、 vốn dĩ không chịu nổi áp lực tử thần。Được để lại hạt giống sự sống rồi xuất viện mới là hạnh phúc lớn nhất…… – không。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,-300,-220,0.8,0,,,
+msg,0,<size=32>Không phải thế…… bọn chúng vì ‘hứng thú’ mà khao khát thế giới bên ngoài、 hẳn là đã thỏa mãn trí tò mò rồi…… à、 đáng ghen tị quá nhỉ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,-300,-220,0.8,0,,,
+msg,0,<size=32>Không nghi ngờ gì nữa、 bọn chúng hẳn đã hạnh phúc hơn nhiều so với việc chết dưới tay tôi…… Art man của bọn chúng – hừ hừ ♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:007,yuga,-300,-220,0.8,0,,,
+msg,0,<size=32>Hức…… phù…… hừ…… a、 kích động quá…… thở…… hử hử…… phù…… xin lỗi…… không bình tĩnh lại được…… khục khục。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:003,dora,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>…… cái gì đây？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:007,yuga,-300,-220,0.8,0.5,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0.5,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Từ xưa cái thằng này vẫn thế đấy…… này Đồng bọn。Byouin thì có thể giúp ta xách đồ được nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,-300,-220,0.8,0,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Vâng、 tất nhiên rồi…… muốn vậy、 Alice à、 ‘hạt giống sự sống’ mà cô đáng lẽ mang trong mình là thứ không thể thiếu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,-300,-220,0.8,0,,,
+msg,0,<size=32>Nhưng…… phụt…… cô biết rồi sao？ Xem ra cô đã hiểu chân tướng của Byouin nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:004,yuga,-300,-220,0.8,0,,,
+msg,0,<size=32>Cô đã có được rồi phải không…… ‘hạt giống sự sống’…… –</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Cậu nghĩ tôi sẽ kể chuyện ‘nụ hôn đầu’ với người nuôi dưỡng mình chắc？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,-300,-220,0.8,0,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Tôi rất muốn nghe đấy…… nhưng có vẻ khó nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,-300,-220,0.8,0,,,
+msg,0,<size=32>Thôi được…… tôi sẽ chuẩn bị sẵn、 cô cứ đến thăm vào lúc nào thích nhé？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,-300,-220,0.8,0,,,
+msg,0,<size=32>Alice…… cuối cùng cô cũng sẽ trở thành người lớn…… hừ hừ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+bg,adv/image/ef/black.jpg,1,255
+name,
+msg,0,
+endwait
+
+bg,adv/image/bg/bg5001801.jpg,0.5,255
+msg,0,<size=32>………………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+slideinblack,0.5,left
+endwait
+
+bg,adv/image/bg/bg0001201.jpg,0,255
+name,
+msg,0,
+endwait
+
+slideoutblack,0.5,left
+endwait
+
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+slideinblack,0.5,left
+endwait
+
+bg,adv/image/bg/bg0400101.jpg,0,255
+name,
+msg,0,
+endwait
+
+slideoutblack,0.5,left
+endwait
+
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

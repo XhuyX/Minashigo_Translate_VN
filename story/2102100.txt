@@ -1,0 +1,295 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+msg,1,
+fadeinblack,0.0
+bg,color_0_0_0,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_008.mp3,0
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_002_1_00_01.mp3,
+msg,1,<size=32>— Ta có người cần phải xin lỗi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,1,
+bg,adv/image/bg/bg5001204.jpg,1,255
+endwait
+
+playvoice,1,adv/sound/voice/main_002_1_00_02.mp3,
+msg,1,<size=32>Này、 bạn đã bao giờ mắc phải một sai lầm khiến bạn không thể ngủ vào ban đêm chưa？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_002_1_00_03.mp3,
+msg,1,<size=32>Giá như lúc đó。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_002_1_00_04.mp3,
+msg,1,<size=32>Nếu có một hiện tại khác thì sao</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_002_1_00_05.mp3,
+msg,1,<size=32>Bạn đã bao giờ tưởng tượng ra điều đó chưa？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,
+bg,color_0_0_0,1,255
+endwait
+
+spriteatlas,adv/image/character/600311/atlas/stand_a,body:003,hii,0,-220,0.8,0.5,,,,
+endwait
+
+playvoice,1,adv/sound/voice/main_002_1_00_06.mp3,
+msg,1,<size=32>Còn tôi thì lúc nào cũng chỉ nghĩ về những điều đó thôi。Nếu có thể quay về quá khứ。。。có người tôi muốn xin lỗi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+bg,adv/image/bg/bg5000901.jpg,1,255
+endwait
+
+playvoice,1,adv/sound/voice/main_002_1_00_07.mp3,
+msg,1,<size=32>Người mẹ đã nhặt tôi lên khi tôi bị bỏ rơi trên dòng sông băng giá。Tôi đã không thể cứu được mẹ khỏi lũ quỷ ăn thịt。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,
+bg,color_0_0_0,1,255
+endwait
+
+bg,adv/image/bg/bg0100105.jpg,1,255
+endwait
+
+playvoice,1,adv/sound/voice/main_002_1_00_08.mp3,
+msg,1,<size=32>Công chúa trong lâu đài Franfleur mà tôi từng chơi khi còn nhỏ。Tôi chỉ có thể đứng nhìn cha mẹ cô bé bị hành quyết。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,
+bg,color_0_0_0,1,255
+endwait
+
+bg,adv/image/bg/bg0200101.jpg,1,255
+endwait
+
+playvoice,1,adv/sound/voice/main_002_1_00_09.mp3,
+msg,1,<size=32>Và rất nhiều Minashigo mà tôi đã chiến đấu khi trở thành nô lệ。Tôi đã không biết số phận của những đứa trẻ thua cuộc。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,
+bg,color_0_0_0,1,255
+endwait
+
+bg,adv/image/bg/bg0300101.jpg,1,255
+endwait
+
+playvoice,1,adv/sound/voice/main_002_1_00_10.mp3,
+msg,1,<size=32>— Tiếng hét của Koukai Shokei đã kết thúc giấc mơ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_002_1_00_11.mp3,
+msg,1,<size=32>Tôi hít một hơi dài、 mũi giật giật vì mùi xà phòng trên hộp đựng xà phòng của mẹ mà tôi đang ôm。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,
+bg,color_0_0_0,1,255
+endwait
+
+bg,adv/image/bg/bg5001201.jpg,1,255
+endwait
+
+spriteatlas,adv/image/character/600301/atlas/stand_b,body:006,moba,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/600302/atlas/stand_b,body:003,mobb,300,-220,0.8,0.5,,,,
+endwait
+
+playvoice,1,adv/sound/voice/main_002_1_00_12.mp3,
+msg,1,<size=32>Minashigo bị nô dịch bởi Ma Vương Gigant Machia đã tập trung tại đấu trường của thành phố nô lệ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_002_1_00_13.mp3,
+msg,1,<size=32>Đầu tiên、 những đứa trẻ sẽ bị chia ra để bán làm người hầu cho lũ quỷ。Tất cả những đứa trẻ không thể chiến đấu ở đấu trường đều trở thành như vậy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_002_1_00_14.mp3,
+msg,1,<size=32>Những đứa trẻ chiến thắng và những đứa trẻ thua cuộc bị chia ra。Chúng tôi có nhiệm vụ chiến đấu ở đấu trường。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,giga1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:008,giga,0,0,0,0,,,,
+imgconf,giga,giga1,20,-620,,,0,2.0,2.0,0.5
+endwait
+
+playvoice,1,adv/sound/voice/main_002_1_00_15.mp3,
+msg,1,<size=32>Chỉ có một cách để được giải thoát khỏi kiếp nô lệ。Đó là tiếp tục chiến thắng、 thu hút sự chú ý của Gigant Machia và được mời đến 'Thiên đường'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+playvoice,1,adv/sound/voice/main_002_1_00_16.mp3,
+msg,1,<size=32>Đó là trở thành 'Minashigo no Yuusha' mà Ma Vương đang tìm kiếm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,
+sprite,adv/image/ef/black.jpg,black,0,0,1,0,
+sprite,adv/image/ef/spear1_3.jpg,slash,-1280,720,0,0,
+endwait,
+
+anm,move,slash,0_0,0.1,1
+anm,scale,slash,1.2_1.2,0.1,0
+playse,adv/sound/se/stab_1.mp3,
+endwait,
+
+wait,0.3
+
+endwait,,
+
+spriteoff,black,0.4
+spriteoff,slash,0.4
+endwait
+
+playvoice,1,adv/sound/voice/main_002_1_00_17.mp3,
+msg,1,<size=32>Trong các trận đấu、 chúng tôi đấu thương với nhau để làm hài lòng khán giả。Và để không bị thương thêm、 chúng tôi kết thúc trận đấu trong chớp mắt。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_002_1_00_18.mp3,
+msg,1,<size=32>Dần dần、 những Minashigo chiến đấu với tôi đã có thể thi đấu mà không làm tổn thương lẫn nhau。。。nhưng。</size>,,,,,,,,,
+clickwait
+
+msg,0,
+spriteoff,all,0.2
+bg,color_0_0_0,1,255
+endwait
+
+playvoice,1,adv/sound/voice/main_002_1_00_19.mp3,
+msg,1,<size=32>Một ngày nọ、 tôi biết rằng những đứa trẻ tôi đã đánh bại trong đấu trường đang bị biến thành trò tiêu khiển gọi là Koukai Shokei。</size>,,,,,,,,,
+clickwait
+
+msg,0,
+bg,adv/image/bg/bg0300101.jpg,1,255
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,hii1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:010,hii,0,0,0,0,,,,
+imgconf,hii,hii1,20,-980,,,0,2.0,2.0,0.5
+endwait
+
+playvoice,1,adv/sound/voice/main_002_1_00_20.mp3,
+msg,1,<size=32>Từ cửa sổ song sắt của nhà tù băng giá、 tôi nhìn xuống thành phố nhộn nhịp và chậm rãi、 chậm rãi nhìn những Minashigo đang bị giết。</size>,,,,,,,,,
+clickwait
+
+spriteoff,all,0.2,,
+endwait
+
+playvoice,1,adv/sound/voice/main_002_1_00_21.mp3,
+msg,1,<size=32>Sau đó、 theo lệnh của Ma Vương、 các trận đấu ở đấu trường trở thành cuộc tàn sát。Tôi đã phải giết vô số người trước khi họ kịp cảm thấy đau đớn。</size>,,,,,,,,,
+clickwait
+
+playvoice,1,adv/sound/voice/main_002_1_00_22.mp3,
+msg,1,<size=32>Nhanh hơn bất cứ điều gì。Nhanh hơn cả nước mắt。Nhanh hơn cả nỗi sợ hãi。Tôi đã tăng tốc độ giết chóc để trái tim mình không còn cảm thấy gì nữa。</size>,,,,,,,,,
+clickwait
+
+msg,0,
+bg,color_0_0_0,1,255
+endwait
+
+playvoice,1,adv/sound/voice/main_002_1_00_23.mp3,
+msg,1,<size=32>Và。。。tôi đã phạm sai lầm。</size>,,,,,,,,,
+clickwait
+
+playvoice,1,adv/sound/voice/main_002_1_00_24.mp3,
+msg,1,<size=32>Một sai lầm không thể tha thứ。。。</size>,,,,,,,,,
+clickwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,hiisis1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/600311/atlas/stand_a,body:006,hiisis,0,0,0,0,,,,
+imgconf,hiisis,hiisis1,-10,-780,,,0,2.0,2.0,0.5
+endwait,
+
+name,<size=32>？？？</size>,,,,,,,,,
+msg,0,<size=32>――――――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+sprite,adv/image/ef/blood_1.jpg,blood,0,-720,0,0,
+endwait,
+
+anm,move,blood,0_0,0.2,1
+anm,scale,blood,1.2_1.2,0.2,0
+playse,adv/sound/se/crush_1.mp3,
+endwait
+
+playvoice,1,adv/sound/voice/main_002_1_00_25.mp3,
+msg,1,<size=32>Ngày tôi trở thành nhà vô địch đấu trường。Cô bé tóc hồng nhỏ bé mà tôi đã đâm bằng ngọn giáo。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_002_1_00_26.mp3,
+msg,1,<size=32>Đôi mắt、 màu tóc và màu da giống hệt tôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_002_1_00_27.mp3,
+msg,1,<size=32>Đôi mắt như thể đã nhìn thấy điều không thể tin được！ Đôi môi đang cố gắng nở một nụ cười vui vẻ！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_002_1_00_28.mp3,
+msg,1,<size=32>Đó là khuôn mặt giống hệt lúc mẹ tìm thấy tôi bị lạc！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_002_1_00_29.mp3,
+msg,1,<size=32>Và có một thanh kiếm có hình dạng giống hệt ngọn giáo mà tôi đã bị bỏ rơi cùng！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+playvoice,1,adv/sound/voice/main_002_1_00_30.mp3,
+msg,1,<size=32>Cô bé。。。cô bé gái đó là。。。của tôi。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_002_1_00_31.mp3,
+msg,1,<size=32>Giá như lúc đó。。。' đã lặp đi lặp lại hàng ngàn lần。Tôi đã mơ 'Nếu có một hiện tại khác' hàng vạn lần。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,hii1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:010,hii,0,0,0,0,,,,
+imgconf,hii,hii1,20,-780,,,0,2.0,2.0,0.5
+endwait
+
+playvoice,1,adv/sound/voice/main_002_1_00_32.mp3,
+msg,1,<size=32>Tôi có người muốn nói 'Xin lỗi'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,1,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

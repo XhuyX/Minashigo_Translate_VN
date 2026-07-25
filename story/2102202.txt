@@ -1,0 +1,361 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg0200106.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_001.mp3,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0.5,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Cuối cùng cũng đến được thành phố。。。Cái gì đây、 bãi rác à？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>。。。Trông tồi tàn quá。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Vương quốc Quyền Anh Orb</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Đó là nơi mà nô lệ chiến đấu với nhau、 và người chiến thắng sẽ trở thành Hoàng đế。Một quốc gia kiêu hãnh、 nơi kẻ mạnh ăn thịt kẻ yếu và không phân biệt thân phận。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Tuy nhiên、 do bản chất cho phép mua bán nô lệ、 nơi đây đã trở thành điểm đến của tội phạm từ trước khi tai họa ập đến。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:000,mid,0,-220,0.8,0,,,,
+msg,0,<size=32>Giờ đây、 dưới sự thống trị của Ma Vương、 nơi này đã trở thành 'Thành phố Nô lệ'、 nơi Ma tộc và con người mua bán trẻ mồ côi chiến tranh、 trở thành một 'chợ đen'。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0.5,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Hii-chan。。。đã từng là nô lệ ở đây sao。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Jeanne、 cô nhớ cô gái tên Hiko đó chứ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:000,jan,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Yun。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Nếu vậy、 dù cô ấy trong ký ức có thay đổi thế nào đi nữa、 hãy giữ vững tinh thần nhé。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0.5,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Ý cô là sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Alice、 cô có nhớ từ 'Maminnohana' không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Cái mà anh nói 'linh hồn bị Ma tộc làm ô uế' ấy hả？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:000,mid,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Khi linh hồn của Minashigo bị Ma tộc làm ô uế、 Minashigo sẽ mất đi nhiều sức mạnh。Đó là điều cấm kỵ ở thế giới này。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0,,,,
+msg,0,<size=32>Rất có khả năng nhiều Minashigo bị giam giữ trong Đấu trường đã tiếp xúc với Ma tộc。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Nói cách khác、 họ đã trở thành 'đồ chơi' hay 'món ăn vặt' của Ma tộc？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0.5,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>。。。Chúng ta chỉ cần đánh bại chúng thôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Đánh bại Ma tộc đã làm ô uế Hii-chan và biến cô ấy thành Hana-yo。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:004,jan,-300,-220,0.8,0,,,,
+msg,0,<size=32>Hii-chan。。。sẽ không bao giờ thua sự tẩy não của Ma tộc đâu！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>。。。Đúng vậy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:003,mid,-300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Sức mạnh tiềm ẩn của Yusha đến đâu nhỉ。。。Hửm？ Alice？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:005,mid,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Alice。。。Cơn giận với Ma tộc sẽ làm mờ khả năng phán đoán của cô。Bây giờ Jeanne đang bị cảm xúc chi phối--</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Không phải vậy đâu、 Inuwee。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>T-tôi á？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Người phụ nữ tên 'Hiko' mà chúng ta sắp đi gặp。。。Jeanne quá tin tưởng cô ấy。。。Thật nguy hiểm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:004,mid,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>。。。Nguy hiểm nhất chẳng phải là Alice sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+stopbgm,0
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,odn1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:002,odn,0,0,0,0,,,,
+imgconf,odn,odn1,30,-650,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Không biết tình hình gì cả、 thật là vô tư--</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+playbgm,adv/sound/bgm/bgm_002.mp3,0
+endwait
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:004,odn,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:005,rei,300,-220,0.8,0.5,,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Odin、 vết thương đó--！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:006,odn,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Chết tiệt、 thời gian không còn nhiều-- Reishiki！ Ngọn giáo của ta sẽ xuyên thủng！ Tiến thẳng về phía trước！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Các ứng cử viên Yusha đang ở trong Đấu trường！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0
+endwait
+
+playse,adv/sound/se/quake_1.mp3,
+shake,0.2,5,20,20,,,,,,,,,
+flash,255,255,255,5,0.2,0,,,
+endwait
+
+sprite,adv/image/bg/bg0200106.jpg,bg,0,0,1.2,0
+endwait
+
+anm,move,bg,0_-400,1.2,0
+anm,scale,bg,2.2_2.2,1.2,0
+
+endwait
+
+sprite,adv/image/bg/bg0200106.jpg,bg2,0,-400,2.2,0
+sprite,adv/image/bg/bg0200105.jpg,bg,0,-400,2.2,2
+bg,adv/image/bg/bg0200105.jpg,0,255
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>B-bầu trời nhuộm đỏ。。。Đây là！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,bg2,0
+spriteoff,bg,0.5
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:006,mid,-300,-220,0.8,0.5,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Reishiki！ 'Akai Hikari' đã được kích hoạt！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Odin-- tôi biết ơn sự hỗ trợ của ngài！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:008,rei,300,-220,0.8,0,,,,
+msg,0,<size=32>Tướng quân！ Chúng ta phải đi nhanh lên！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:008,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>。。。！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0
+endwait
+
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+slideinblack,1,left
+endwait
+
+name,
+msg,0,
+bg,adv/image/bg/bg5001201.jpg,0,255
+endwait
+
+slideoutblack,1,left
+endwait
+
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

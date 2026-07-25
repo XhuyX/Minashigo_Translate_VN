@@ -1,0 +1,202 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+stopbgm,,,,,,,,,,,
+fadeinblack,0,,,,,,,,,,
+bg,adv/image/bg/bg0000501.jpg,0,,,,,,,,
+endwait,,,,,,,,,,,
+fadeoutblack,1.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_018.mp3,0,
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,mid1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/300101/atlas/stand_a,body:002,mid2,0,0,0,0,,,,
+imgconf,mid2,mid1,100,-560,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_008_1_00_01.mp3
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,1,<size=32>──Hãy kể một sự thật về Minashigo nào。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_008_1_00_02.mp3
+name,
+msg,1,<size=32>Nghiệp chướng của Minashigo、 ở sâu thẳm trong sinh mệnh của nó、 vượt qua cả đa vũ trụ、 mà kết nối với nhau。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_008_1_00_03.mp3
+name,
+msg,1,<size=32>Những điều tốt xấu mà bản thân ở vũ trụ khác đã làm、 đều kết nối với nhau tại vùng đất Akatsuki Getkou。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_008_1_00_04.mp3
+name,
+msg,1,<size=32>Nó trở thành 'thói quen' của sinh mệnh Minashigo、 phản ánh vào nhân cách và kết cuộc của số phận。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+endwait,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+bg,adv/image/bg/bg0600101.jpg,1,255
+endwait,,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_008_1_00_05.mp3
+name,
+msg,1,<size=32>Akatsuki Getkou chính là biển của sinh mệnh。Minashigo là ngọn sóng của nó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_008_1_00_06.mp3
+name,
+msg,1,<size=32>Vì vậy、 dù cùng là Minashigo、 tùy theo vũ trụ、 có Minashigo trở thành dũng sĩ、 cũng có kẻ yếu đuối mà mất mạng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_008_1_00_07.mp3
+name,
+msg,1,<size=32>Ở vũ trụ khác、 một ai đó trong số 'bản thân' gánh lấy nghiệp bi thương、 còn ai đó tiến bước trên nghiệp thắng lợi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_008_1_00_08.mp3
+name,
+msg,1,<size=32>Sự tập hợp đó sinh ra tồn tại kiên cường gọi là Minashigo、 và còn trở thành chất dinh dưỡng sinh ra dũng sĩ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_008_1_00_09.mp3
+name,
+msg,1,<size=32>Minashigo được tạo nên theo cách như vậy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,mid1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/300101/atlas/stand_a,body:002,mid2,0,0,0,0,,,,
+imgconf,mid2,mid1,100,-560,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_008_1_00_10.mp3
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,1,<size=32>Và…… tôi sẽ cho bạn biết một sự thật khác。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_008_1_00_11.mp3
+name,
+msg,1,<size=32>Đó là、 chân tướng của Chiến Thần——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,mid1,0,0,480,720,0.5,,,,
+sprite,adv/image/character/300101/atlas/body_c.png,mid2,0,0,0,0,,,,
+imgconf,mid2,mid1,80,-60,,,0,1.2,1.2,0.5
+endwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_008_1_00_12.mp3
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,1,<size=32>Khái niệm chiến trường…… nó là tập hợp sinh mệnh。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_008_1_00_13.mp3
+name,
+msg,1,<size=32>Vô số người chết tập hợp theo mối duyên gọi là 'nhân'、 trở thành tồn tại hợp nhất。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,mid1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:006,mid2,0,0,0,0,,,,
+imgconf,mid2,mid1,90,-900,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_008_1_00_14.mp3
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,1,<size=32>Vì thế…… tồn tại điên cuồng rất nhiều——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_008_1_00_15.mp3
+name,
+msg,1,<size=32>──Tôi là 'Kẻ quan sát'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_008_1_00_16.mp3
+name,
+msg,1,<size=32>Chiến trường nóng đến mức nước biển bốc hơi là quê hương。Nhân của nó là khối sắt── con tàu mang đến kết thúc chiến tranh、 《Indianapolis》。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_008_1_00_17.mp3
+name,
+msg,1,<size=32>Lấy Mandala làm nguyên nhân、 như nam châm hút cát sắt、 linh hồn và ký ức của kẻ đã kết thúc sự sống tụ tập……——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+endwait,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_008_1_00_18.mp3
+name,
+msg,1,<size=32>Chẳng bao lâu、 cùng với khối sắt khổng lồ…… tôi được sinh ra。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+fadeinblack,0.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+spriteoff,all,0.5,,,,,,,,,
+endwait,,,,,,,,,,,
+bgoff,1.0,,,,,,,,,,
+endwait,,,,,,,,,,,

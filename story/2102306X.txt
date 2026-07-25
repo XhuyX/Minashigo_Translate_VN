@@ -1,0 +1,650 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg0200101.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_001.mp3,0
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_002_3_05_01.mp3,
+msg,1,<size=32>Sau khi giải phóng Thành phố Nô lệ Orb khỏi tay Ma Vương、 sư phụ đã đưa tôi về vương quốc ở rìa phía Đông。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,
+bg,color_255_255_255,1,255
+endwait
+
+bg,adv/image/bg/bg0000201.jpg,2,255,,
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_002_3_05_02.mp3,
+msg,1,<size=32>Quốc gia cảng Zeta – nơi những người không thể chiến đấu sống cùng Minashigo。Đất nước ấy nằm ở phía bên kia cánh cổng ánh sáng do Midway tạo ra。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_002_3_05_03.mp3,
+msg,1,<size=32>Không khí khô lạnh của Orb tan biến、 làn gió biển hơi ẩm bám lấy thân thể rã rời của tôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_002_3_05_04.mp3,
+msg,1,<size=32>Tôi đã nghĩ、 đây là một nơi ấm áp。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_002_3_05_05.mp3,
+msg,1,<size=32>Một nơi chưa từng thấy。。。lẽ ra nơi đó phải là vùng đất được gọi là Franfluer và đất nước của loài chó、 nhưng tôi lại cảm nhận mạnh mẽ rằng đó là nơi có sư phụ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_002_3_05_06.mp3,
+msg,1,<size=32>Trên thành phố nhìn từ trên cao、 có những nụ cười của con người。Có người ngước nhìn sư phụ và nhảy cẫng lên tại chỗ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+slideinblack,1,left
+endwait
+
+name,
+msg,0,
+bg,adv/image/bg/bg0000901.jpg,0,255,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:000,hii,0,-220,0.8,0,,,
+endwait
+
+slideoutblack,1,left
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_07.mp3,
+msg,1,<size=32>Đây là thành phố của sư phụ。。。quốc gia cảng Zeta。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+slideinblack,1,left
+endwait
+
+name,
+msg,0,
+spriteoff,hii,0
+bg,adv/image/bg/bg0000301.jpg,0,255,,
+endwait
+
+slideoutblack,1,left
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_002_3_05_08.mp3,
+msg,1,<size=32>Nơi tôi sẽ sống từ hôm nay。Có gia đình、 ngôi nhà của tôi。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+stopbgm,0.5,
+name,
+msg,0,
+bg,color_0_0_0,1,255
+endwait
+
+name,
+msg,0,<size=32>………………</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+name,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+name,
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+msg,0,
+bg,adv/image/bg/bg0000101.jpg,1,255,,
+endwait
+
+playbgm,adv/sound/bgm/bgm_004.mp3,0
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_002_3_05_09.mp3,
+msg,1,<size=32>Một tuần kể từ khi tôi bắt đầu sống ở Sansan Garden。Rất nhiều Minashigo đối xử tốt với tôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_002_3_05_10.mp3,
+msg,1,<size=32>Sư phụ Reishiki nói tôi có thể trở nên mạnh mẽ hơn nữa、 mỗi ngày đều dạy tôi kiếm thuật và tâm thế võ đạo mà tôi chưa từng biết。</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_002_3_05_11.mp3,
+msg,1,<size=32>Còn sư phụ thì。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+slideinblack,1,left
+endwait
+
+name,,,
+msg,0,
+bg,adv/image/bg/bg0000701.jpg,0,255,,
+playse,adv/sound/se/door_1.mp3,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hii,0,-220,0.8,0,,,
+endwait
+
+slideoutblack,1,left
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_12.mp3,
+msg,1,<size=32>Tôi xin phép。。。vào。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+spriteoff,hii,0
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:002,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,,
+spriteoff,dan,0
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_002_3_05_13.mp3,
+msg,1,<size=32>Mỗi cuối ngày、 sư phụ đều lắng nghe câu chuyện của tôi。Ghế sofa và bàn làm việc cách nhau một chút、 khoảng cách ít ỏi ấy khiến tôi thấy cô đơn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,hii1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hii,0,0,0,0,,,,
+imgconf,hii,hii1,20,-780,,,0,2.0,2.0,0.5
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_002_3_05_14.mp3,
+msg,1,<size=32>Đã phản bội sư phụ。。。Tôi không nên nghĩ những điều như vậy、 đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hii,-300,-220,0.8,0.5,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:000,dan,300,-320,0.7,0.5,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,-300,-220,0.8,0,,,
+anm,tint,dan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_15.mp3,
+msg,1,<size=32>。。。Sư phụ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,dan1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:002,dan,0,0,0,0,,,,
+imgconf,dan,dan1,0,-1560,,,0,2.0,2.0,0.5
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_002_3_05_16.mp3,
+msg,1,<size=32>Sư phụ đứng dậy、 bước ra trước bàn làm việc、 nhìn xuống tôi đang ngồi trên ghế sofa。Vẫn ít nói như mọi khi、 chỉ im lặng chờ tôi cử động。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2,,
+endwait,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,hii1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hii,0,0,0,0,,,,
+imgconf,hii,hii1,20,-780,,,0,2.0,2.0,0.5
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_002_3_05_17.mp3,
+msg,1,<size=32>Tôi đứng dậy、 chậm rãi nuốt một hơi、 từng bước một tiến lại gần sư phụ。Và với đôi mắt cố tình nhìn đi chỗ khác、 tôi khẽ ngước lên nhìn mặt sư phụ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2,,
+endwait,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:007,hii,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_18.mp3,
+msg,1,<size=32>Ư、 ư。。。ờm。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+shake,0.7,1,10,0,hii,,
+endwait
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:005,hii,0,-220,0.8,0,,,
+name,
+playvoice,1,adv/sound/voice/main_002_3_05_19.mp3,
+msg,1,<size=32>Khoảng cách mà tôi không thể bước thêm một bước nữa。。。gần đến mức nếu đưa tay ra là có thể chạm vào。Khi tôi đứng ở đó、 sư phụ nắm lấy tay phải tôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,0,-220,0.8,0,,,
+name,
+playvoice,1,adv/sound/voice/main_002_3_05_20.mp3,
+msg,1,<size=32>Nhẹ nhàng、 như đang chạm vào thứ gì đó quý giá。。。nhưng tôi bị nắm chặt、 cảm giác như không thể nào thoát ra được。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_002_3_05_21.mp3,
+msg,1,<size=32>Lực kéo cũng yếu đến nỗi nếu đứng vững thì thậm chí còn không ngã。Nhưng tôi。。。cứ như rơi xuống vách đá、 ngã vào lòng sư phụ。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,hii1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:007,hii,0,0,0,0,,,,
+imgconf,hii,hii1,20,-780,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_22.mp3,
+msg,1,<size=32>。。。Có ổn không ạ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,hii1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hii,0,0,0,0,,,,
+imgconf,hii,hii1,20,-980,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_23.mp3,
+msg,1,<size=32>Tôi đã hạnh phúc khi được sư phụ đưa về rồi。。。lại còn được ôm như những Jeanne。。。có được không ạ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:007,hii,0,0,0,0,,,,
+imgconf,hii,hii1,20,-980,,,0,2.0,2.0,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_24.mp3,
+msg,1,<size=32>Chỉ được tha thứ thôi、 tôi đã。。。– a</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+name,
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_002_3_05_25.mp3,
+msg,1,<size=32>Chặt。。。cánh tay lớn của sư phụ ôm chặt lấy thân thể tôi。Dù không một lời nào、 tôi hiểu rằng 'quá khứ' của tôi đã được tha thứ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_26.mp3,
+msg,1,<size=32>Tôi。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_002_3_05_27.mp3,
+msg,1,<size=32>Như bám víu、 tôi vòng tay ra sau lưng sư phụ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+stopbgm,0.5
+spriteoff,all,0.2
+bg,color_0_0_0,1,255
+endwait
+
+name,
+msg,0,<size=32>………………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playbgm,adv/sound/bgm/bgm_020.mp3,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_28.mp3,
+msg,1,<size=32>Xin lỗi。。。sư phụ。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+sprite,adv/image/character/world/image/201.jpg,still1,0,0,1,1.0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_29.mp3,
+msg,1,<size=32>A、 ư。。。ư。。。sao mà、 như bị bệnh vậy、 nóng quá。。。chỗ đó。。。trở nên thế này、 lần đầu tiên đấy ạ。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_002_3_05_30.mp3,
+msg,1,<size=32>Tay sư phụ nâng mông tôi lên、 mở rộng đùi đang nóng ẩm của tôi。Thứ gì đó dính nhớp bám vào giữa hai đùi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_31.mp3,
+msg,1,<size=32>Thật kỳ lạ。。。cứ ở gần sư phụ là mồ hôi này lại chảy ra。Từ ngày sư phụ nắm tay tôi và đưa tôi về。。。mãi mãi</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_32.mp3,
+msg,1,<size=32>Mồ hôi thôi ạ。。。ư、 ư。。。ưm。。。sư、 sư phụ。。。đừng chạm。。。sẽ bẩn。。。a。。。ưm。。。sư sư、 phụ。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_002_3_05_33.mp3,
+msg,1,<size=32>Như cù lét、 giọng sư phụ rơi xuống trên vành tai tôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_34.mp3,
+msg,1,<size=32>Cái đó。。。ư。。。tôi sẽ nói。。。mà。。。đừng vuốt ve chỗ đó。。。ư、 ưm♪ ha phù。。。ưm、 phù。。。thích。。。lắm ạ。。。tôi đã。。。thích mất rồi。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_35.mp3,
+msg,1,<size=32>Dù đã ngưỡng mộ mạnh mẽ đến thế。。。vượt qua。。。tôi đã。。。thích mất rồi。。。sư phụ。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_36.mp3,
+msg,1,<size=32>Sắp tới sẽ trở thành con gái của sư phụ ở Sansan Garden。。。vậy mà tôi lại thích sư phụ đến thế。。。a、 phù。。。ưm</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_37.mp3,
+msg,1,<size=32>Được sư phụ ôm。。。có gia đình rồi。。。thế mà tôi。。。tim lại đập loạn nhịp。。。sư sư phụ ơi。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_38.mp3,
+msg,1,<size=32>Tại tôi。。。khiến sư phụ không nhịn được nữa。。。xin lỗi。Nhưng mà、 bây giờ。。。tôi không muốn rời xa。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_39.mp3,
+msg,1,<size=32>Dù có chuyện gì xảy ra。。。tôi cũng không muốn rời xa。。。sư sư phụ</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+sprite,adv/image/character/world/image/202.jpg,still2,0,0,1,0.5
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_40.mp3,
+msg,1,<size=32>Phù、 ư。。。a。。。a。。。sao、 thế。。。ư。。。nếu xin lỗi。。。ư。Dù có chuyện gì。。。cũng được。。。tôi。。。a。。。hức、 ư。。。！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_41.mp3,
+msg,1,<size=32>Ư、 a。。。a a、 a、 phù、 a。。。sư phụ、 cái này。。。đang vào。。。trong。。。a。。。lần đầu。。。bị rách。。。–</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+flash,255,255,255,1,0.3,0.3
+sprite,adv/image/character/world/image/203.jpg,still3,0,0,1,0.5
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_42.mp3,
+msg,1,<size=32>Ưm、 hyu。。。ưm ưm。。。ưm phù。。。phù。。。sư sư phụ。。。tôi。。。đã được sư phụ lấy mất。。。thứ quý giá của tôi。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_43.mp3,
+msg,1,<size=32>Nụ cười khẽ……vì em là đệ tử mà……em vui quá……Em……có thể tự hào nói rằng em là đệ tử thực thụ của sư phụ……là gia đình……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_44.mp3,
+msg,1,<size=32>Sư phụ、 đến mức không thể chịu nổi……đã trân trọng em……như vậy……a、 ưm……a、 ư……không sao、 đâu……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_45.mp3,
+msg,1,<size=32>Làm sư phụ phải nhịn rồi phải không……em vui quá nên……lỡ……giờ thì không sao rồi……những gì sư phụ muốn làm……hãy làm tất cả đi ạ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_46.mp3,
+msg,1,<size=32>Trước khi em thực sự trở thành con gái……hãy làm cho em thấy thoải mái đi……vì sư phụ、 bao nhiêu lần cũng được……chuyện gì em cũng làm mà……ư、 a……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_47.mp3,
+msg,1,<size=32>Ưm、 phư……ưm……phự……a……mông、 bị bóp chặt……em thích……cái này……cảm giác tê tê……chỗ đó、 bị tê liệt……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_48.mp3,
+msg,1,<size=32>Làm cho……của sư phụ dễ vào hơn……a、 ưm……ưm phư、 ư……há phự……phự……mạnh hơn nữa……em muốn……sư phụ ơi……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_49.mp3,
+msg,1,<size=32>Ưm a、 a、 ưm……ưm、 khụ phự……phự……ưm ư！ Phà、 ư……sâu nhất……bị đẩy lên、 bị nghiền nát……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_50.mp3,
+msg,1,<size=32>Phư hà、 a……a……a……hí ư！ ưm……kya ư……kya phự……ưm……mông nữa……bóp nữa đi……bên trong、 cử động đi……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_51.mp3,
+msg,1,<size=32>Ở chỗ sâu nhất……hãy để em cảm nhận được……sư phụ。Hãy làm cho em……yêu sư phụ hơn nữa……♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_52.mp3,
+msg,1,<size=32>Đã yêu lắm rồi……nhưng còn nữa……a、 ưm、 ưm ưm！ Phà……a……hề hề……hê、 hyu……ưm phư……ưm……phà、 a</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_53.mp3,
+msg,1,<size=32>Chỉ bị bóp thôi……bên trong cọ xát……được vuốt ve……ư……chỉ thế này thôi……đã thấy……tê tê rồi……không、 được nữa……a♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_54.mp3,
+msg,1,<size=32>Từ chỗ rách、 bên trong……dù lần đầu mà đã nóng hổi……a……toàn là cảm giác dễ chịu……thôi……dừng、 a……sao、 lại thế này……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_55.mp3,
+msg,1,<size=32>Sư phụ……a、 kya ư……ưm、 ưm、 ưm kya、 ư、 ưm ư♪ Phà、 a、 càng lúc càng phồng lên……bên trong em、 siết chặt lại♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_56.mp3,
+msg,1,<size=32>Đầy ắp sư phụ rồi♪ Bị bóp、 bị tê tê♪ Ưm、 a、 a、 a、 đầu óc quay cuồng♪ Sắp rơi mất——hí ư！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_57.mp3,
+msg,1,<size=32>Sức lực、 không……vào nữa rồi……a……sư phụ……a、 phư……ưm phư……phự……không vào nữa được……a……hí a、 a……a a a♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_58.mp3,
+msg,1,<size=32>Dễ chịu……em cũng dễ chịu nữa♪ Sắp hư mất rồi♪ Cùng nhau……cùng nhau mà……không được……kìm nén……đâu……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_59.mp3,
+msg,1,<size=32>Thế nào cũng được……tốt……tốt hết……nên……cứ thế này……ưm、 đừng xa ra……em ghét……a……ghét……a……a……á！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_60.mp3,
+msg,1,<size=32>Hí、 hya ư、 ưm phự、 phự、 a phư、 ưm ưm——a</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+flash,255,255,255,4,0.3,1.0
+sprite,adv/image/character/world/image/204.jpg,still4,0,0,1,1.0
+endwait,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_61.mp3,
+msg,1,<size=32>——A a a a a a a a a a a a a！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_62.mp3,
+msg,1,<size=32>Phư、 y a……a……a phư……ưm、 phư ư……hà phự……hà hyu、 ư……ư、 khu……sư phụ……sư phụ……bên trong、 bắn ra rồi……a</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_63.mp3,
+msg,1,<size=32>Tràn……ra……a phư……ưm、 ha ư……vẫn còn ra……dù không vào được nữa……sư phụ……đang run……đang lên đỉnh……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_64.mp3,
+msg,1,<size=32>Ra hết……em……ra hết vào em rồi……run bần bật……hết sức mình……đang ra cho em……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_65.mp3,
+msg,1,<size=32>Sư phụ yêu em đến vậy……cơ đấy……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,still1,0
+spriteoff,still2,0
+spriteoff,still3,0
+endwait
+
+spriteoff,still4,1.0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_66.mp3,
+msg,1,<size=32>……Cảm ơn sư phụ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+stopbgm,0.5,
+name,
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>………………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,
+playbgm,adv/sound/bgm/bgm_001.mp3,0
+endwait
+
+bg,adv/image/bg/bg0000701.jpg,1,255
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:007,dan,300,-320,0.7,0.5,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:007,hii,-300,-220,0.8,0.5,,,
+anm,tint,dan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_67.mp3,
+msg,1,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:007,dan,300,-320,0.7,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:007,hii,-300,-220,0.8,0,,,
+anm,tint,dan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_68.mp3,
+msg,1,<size=32>Ơ……sư phụ khỏe lại rồi ạ？ Cứ gần em là thế……phải rồi……ha ha ha</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:002,hii,-300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_69.mp3,
+msg,1,<size=32>Vậy thì、 cái đó……hãy làm bao nhiêu lần cũng được。Em là đệ tử của sư phụ mà……chỉ dành riêng cho sư phụ thôi！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+bg,color_0_0_0,1,255
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_002_3_05_70.mp3,
+msg,1,<size=32>Em cũng vui mà……hãy lại làm nhé、 sư phụ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>………………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

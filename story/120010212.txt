@@ -1,0 +1,401 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+stopbgm,,,,,,,,,,,
+fadeinblack,0,,,,,,,,,,
+bg,color_0_0_0,0,255
+endwait,,,,,,,,,,,
+fadeoutblack,1.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_020.mp3,0,
+endwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu200102_02_01.mp3
+msg,1,<size=32>——Tôi cảm thấy đó thật là một điều đẹp đẽ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+endwait
+sprite,adv/image/character/200102/image/202.jpg,still2,0,0,1,0.5
+endwait,
+name,
+playvoice,1,adv/sound/voice/adu200102_02_02.mp3
+msg,1,<size=32>Mặc nguyên chiếc váy cưới tượng trưng cho hôn nhân、 từ giờ về sau、 được người mà mình tin là 'duy nhất' mãi mãi chạm vào。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu200102_02_03.mp3
+msg,1,<size=32>Hơi thở rò rỉ từ miệng khép kín càng thêm nóng bỏng。Phần con gái phồng lên、 nói với papa 'được rồi'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu200102_02_04.mp3
+msg,1,<size=32>Tại papa hết đấyy…… Jeanne đã nói là cho vào rồi mà…… ngực…… và chỗ quan trọng…… cọ xát…… làm em kêu meo……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu200102_02_05.mp3
+msg,1,<size=32>Dùng lời nói xóa đi sự xấu hổ khi cưỡi lên trên、 trên người papa、 khéo léo cử động eo…… quấn quýt lấy thứ quan trọng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu200102_02_06.mp3
+msg,1,<size=32>Trước đây、 vì xóa đi nỗi buồn mà cố gắng hết sức…… chỉ biết tiếp nhận、 chứ không thể…… làm cho papa vui vẻ như thế này。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/200102/image/201.jpg,still1,0,0,1,0.5
+endwait,
+spriteoff,still2,0
+endwait,
+name,<size=32>Jeanne</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu200102_02_07.mp3
+msg,1,<size=32>Nè、 papa…… trong đám cưới em đã nói 'hãy suy nghĩ thêm chút nữa' vậy mà、 bây giờ、 lại muốn làm chuyện trước cả việc đó…… phải không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu200102_02_08.mp3
+msg,1,<size=32>Để trở thành quan hệ…… cha và con、 thì đó là chuyện tuyệt đối không được làm…… đúng không……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu200102_02_09.mp3
+msg,1,<size=32>Chỗ phồng lên bị cọ vào chỗ quý giá của papa một cách cứng cỏi、 cảm giác vừa sắc bén vừa ngọt ngào、 rõ ràng làm tê liệt chỗ kín。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu200102_02_10.mp3
+msg,1,<size=32>Nè…… bây giờ、 được rồi nhé…… papa……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu200102_02_11.mp3
+msg,1,<size=32>Cơ thể cả hai đều biết là sẽ không dừng lại nữa、 nhưng vẫn muốn nóng hơn、 tan chảy hơn、 nên lời nói cứ chồng chất。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu200102_02_12.mp3
+msg,1,<size=32>(Jeanne ngày xưa từng khao khát 'gia đình'、 giờ không thể được nữa。Đã từng đau đầu、 dừng lại…… tình yêu này、 phải từ bỏ thôi。)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu200102_02_13.mp3
+msg,1,<size=32>Âm thanh dính dớp、 nhịp tim ồn ào、 mùi sinh động、 nhiệt độ cơ thể cảm nhận ở chỗ không được phép。Nhớ lại vị nụ hôn vượt trên gia đình lúc nãy、 toàn bộ ngũ giác đều nhuốm màu papa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/200102/image/202.jpg,still2,0,0,1,0.5
+endwait,
+spriteoff,still1,0
+endwait,
+name,<size=32>Jeanne</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu200102_02_14.mp3
+msg,1,<size=32>Papa…… lời thề、 thêm lần nữa…… được không？ Từ giờ、 em không muốn chuyện em làm với papa trở thành 'chuyện không được phép'、 đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu200102_02_15.mp3
+msg,1,<size=32>Bạn…… có thề rằng một ngày nào đó、 sẽ yêu Jeanne không phải với tư cách con gái、 mà là vợ…… như một người đàn bà…… không？♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu200102_02_16.mp3
+msg,1,<size=32>Bị khoái cảm làm tê liệt、 bằng giọng nói ngọt ngào và cao…… thì thầm lời thề。Chỗ quý giá cứ tan chảy dần…… chảy đầy nước。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu200102_02_17.mp3
+msg,1,<size=32>Jeanne cũng…… sẽ thề rằng một ngày nào đó、 sẽ yêu papa không phải với tư cách cha、 mà là một người đàn ông…… với tư cách phụ nữ……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu200102_02_18.mp3
+msg,1,<size=32>Trong bụng…… ở nơi quý giá nhất của con gái、 từ giờ…… với papa…… ưm♡ sẽ yêu nhau…… ––♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/200102/image/205.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still2,0
+endwait,
+playvoice,1,adv/sound/voice/adu200102_02_19.mp3
+msg,1,<size=32>Phưa…… a♡ Nya…… a、 a…… ừm…… ư♡ a、 n…… vướng、 ư…… meo…… fya、 aaa♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu200102_02_20.mp3
+msg,1,<size=32>Chỗ phình to nhất đẩy chỗ từng có trinh tiết、 càng lúc càng sâu、 vừa làm Jeanne mềm nhũn、 vừa cắm vào。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/200102/image/204.jpg,still4,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+name,<size=32>Jeanne</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu200102_02_21.mp3
+msg,1,<size=32>Papa a…… yêu、 papa……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu200102_02_22.mp3
+msg,1,<size=32>Giọng nói ngọt ngào tan chảy đến nỗi làm tai nóng lên。Không phải cố ý、 giọng nói của người đang yêu…… cứ thế thoát ra♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/200102/image/203.jpg,still3,0,0,1,0.5
+endwait,
+spriteoff,still4,0
+endwait,
+name,<size=32>Jeanne</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu200102_02_23.mp3
+msg,1,<size=32>Ừm phù…… sâu nhất…… tất cả đến cuối cùng đều vào hết rồi……♡ Nơi yêu nhau hơn cả gia đình…… đây…… chạm đến…… ưm♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu200102_02_24.mp3
+msg,1,<size=32>Hê hê…… hê、 ư…… ưm…… nhiều quá、 không cử động được…… phải nâng lên…… a♡ nha、 a♡ hi nya…… a…… uuu♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/200102/image/204.jpg,still4,0,0,1,0.5
+endwait,
+spriteoff,still3,0
+endwait,
+name, 
+playvoice,1,adv/sound/voice/adu200102_02_25.mp3
+msg,1,<size=32>Như ngã nhào nâng mông lên、 bên trong chỗ quý giá、 như bị hút lấy của papa、 cảm giác như bị kéo。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu200102_02_26.mp3
+msg,1,<size=32>Dù đã tan chảy mề</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu200102_02_27.mp3
+msg,1,<size=32>おっきぃ……のぉ♡ Jeanneのいっぱいになりすぎて……ぁ♡ ぬくの、ゆっくりに……ゆっくり……きもち、ぃ♡ んにゃ、ぁ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/200102/image/205.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still4,0
+endwait,
+playvoice,1,adv/sound/voice/adu200102_02_28.mp3
+msg,1,<size=32>（もーいっかい♡ パパのが、Jeanneの中に……はいって……ぁ♡ しあわせなの、いっぱい……いっぱい……くゅ……ぁ……くゆ、ぅ♡）</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu200102_02_29.mp3
+msg,1,<size=32>ふゃ、ぁ♡ ぁ♡ あぁあぁぁ……っ♡ ん、はぁ……♡ ごめん、ねぇ……パパぁ♡ ゆっくり、で……ごめん、ね♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu200102_02_30.mp3
+msg,1,<size=32>すぐに……じゅぽじゅぽって……パパみたいに、すゆから♡ いつもみたいに……いっぱい、Jeanneのおだいじで……ゃ、ん♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu200102_02_31.mp3
+msg,1,<size=32>ん、にゃぁ♡ ぁ♡ ふにゃ、ぁ♡ ぁ♡ あっ♡ ん、ふ……すゅ♡ Jeanneが、すゅから……ねぇ……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu200102_02_32.mp3
+msg,1,<size=32>お尻を上げて、あたまの中がふわふわでいっぱいになって、 また、おだいじをパパのでいっぱいにする。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu200102_02_33.mp3
+msg,1,<size=32>愛してるでいっぱいになった心が、いちばん上手に パパを受け入れて、何度も何度も愛することを覚えていく。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/200102/image/204.jpg,still4,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+name,<size=32>Jeanne</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu200102_02_34.mp3
+msg,1,<size=32>（んっ、ん、ぅ……んっ♡ ぁ♡ できてゆっ♡ きもちいいの、とまらない♡ じょーずに、ぱちゅぱちゅ、してぅ♡）</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/200102/image/205.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still4,0
+endwait,
+playvoice,1,adv/sound/voice/adu200102_02_35.mp3
+msg,1,<size=32>パパ……パパ……んっ♡ パパっ♡ ぁ♡ あっ♡ にゃ、ぁ♡ はぁ……あっ♡ はふっ♡ んっ♡ きもちぃ♡ きもちーい？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu200102_02_36.mp3
+msg,1,<size=32>Jeanneのこと、すきっ？ およめさん、なって……いーい？ じょーずに、できてゅっ♡ できてゆの……ぱぱ♡ ねぇ、ぱぱぁ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu200102_02_37.mp3
+msg,1,<size=32>跳ねるようにお尻を振って、からだごとぴょんぴょんさせて、 Jeanneのなかで、パパをきゅぅぅって搾り上げる――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/200102/image/206.jpg,still6,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+name,<size=32>Jeanne</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu200102_02_38.mp3
+msg,1,<size=32>んにゃ――ぁ♡ ひにゃ、ぁ♡ ぁ♡ ぁ♡ ふ、ぁ♡ あぁぁっ♡ ぱぱっ♡ ふにゃ、あぁっ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu200102_02_39.mp3
+msg,1,<size=32>くにゅ、って……Jeanneの中で、パパのさきっぽが なにかを押し上げて、べつの“すごいところ”にくっついた。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu200102_02_40.mp3
+msg,1,<size=32>はにゅ、ぅ♡ ぅ♡ あぁぁっ♡ はまって、ゅ♡ んにゃぁ♡ あぁっ♡ あっ♡ すごぃ♡ すごいのっ♡ ぱぱっ♡ すごい♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu200102_02_41.mp3
+msg,1,<size=32>おだいじの固くなったところが、パパのでぷちゅりと潰れて、 よろこんで、ふるえて、だいすきがあふれ出すの。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu200102_02_42.mp3
+msg,1,<size=32>Jeanneをおよめさんにするのに、いちばんいいところ。 ここでパパに気持ちよくなってもらうために、育ったところ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu200102_02_43.mp3
+msg,1,<size=32>パパがきもちよくなったら、あかちゃんができるところ……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu200102_02_44.mp3
+msg,1,<size=32>きもちぃ♡ ぱぱ♡ ここ♡ ここがいーのっ♡ んっ、にゃぁ♡ あぁ♡ すごいとこ♡ みつけたぁ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu200102_02_45.mp3
+msg,1,<size=32>ここっ♡ ぁ♡ ここっ♡ ここぉ♡ これ♡ すきっ♡ すきすきすき♡ ぱぱ♡ ここ♡ あぁっ♡ あっ♡ あぁぁ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu200102_02_46.mp3
+msg,1,<size=32>わかゅ♡ ここ、なのぉ♡ あかちゃん♡ ここ♡ ぱぱのがくっついてゆとこが、いちばんいーの♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/200102/image/204.jpg,still4,0,0,1,0.5
+endwait,
+spriteoff,still6,0
+endwait,
+playvoice,1,adv/sound/voice/adu200102_02_47.mp3
+msg,1,<size=32>だ、めぇ♡ まだ、だめっ♡ しぁわせなのっ♡ きもちぃ♡ まってぇ♡ ぱぱ♡ まだ、まってぇ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu200102_02_48.mp3
+msg,1,<size=32>んにゃぁ♡ ぁ♡ ふにゃ、ぁ♡ ぁ♡ ふゃ、ぁ♡ あぁぁっ♡ あーっ♡ は、ひゅ……んにゅぅ♡ ぱぱ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu200102_02_49.mp3
+msg,1,<size=32>ふわふわ、とまんにゃぃ♡ にゃぁ♡ ぁ♡ ん、ぅ♡ ふにゃ、ぁ♡ ぁ♡ だしちゃったら♡ きちゃぅよぉっ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu200102_02_50.mp3
+msg,1,<size=32>ぱぱ♡ ぱぱ、すき♡ ぁいしてぅ♡ ぁぃ、してゆ……よぉ♡ あぁっ♡ あっ♡ にゃっ♡ ぁ♡ ん、ぁ、ぁ……ぁ……――♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+flash,255,255,255,4,0.3,1.0
+endwait
+sprite,adv/image/character/200102/image/209.jpg,still9,0,0,1,0.5
+endwait,
+spriteoff,still4,0
+endwait,
+playvoice,1,adv/sound/voice/adu200102_02_51.mp3
+msg,1,<size=32>啊、啊——喵啊啊啊啊啊啊啊♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/200102/image/208.jpg,still8,0,0,1,0.5
+endwait,
+spriteoff,still9,0
+endwait,
+playvoice,1,adv/sound/voice/adu200102_02_52.mp3
+msg,1,<size=32>啊……唔喵、啊……咿啊、啊……啊啊啊♡ 嗯哈♡ 哈♡ 哈♡ 嗯哈……啊……嗯呼……呼啊……啊♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/200102/image/207.jpg,still7,0,0,1,0.5
+endwait,
+spriteoff,still8,0
+endwait,
+playvoice,1,adv/sound/voice/adu200102_02_53.mp3
+msg,1,<size=32>真的……肚子里面……被爸爸的咚咚……来了♡ 幸福……满满的……变得……满满的……满满的♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu200102_02_54.mp3
+msg,1,<size=32>要成为爸爸的新娘……Jeanne的心……和身体……一起♡ 诶嘿嘿……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+bg,color_0_0_0,0,255
+endwait,,,,,,,,,,,
+spriteoff,all,1
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu200102_02_55.mp3
+msg,1,<size=32>嗯♡ 最——喜欢了♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+fadeinblack,0.5
+endwait
+name, 
+endwmsg, 
+spriteoff,all,0.5
+endwait
+bgoff,1.0
+stopbgm
+endwait

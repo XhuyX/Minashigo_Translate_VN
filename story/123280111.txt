@@ -1,0 +1,682 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+stopbgm,,,,,,,,,,,
+fadeinblack,0,,,,,,,,,,
+bg,adv/image/bg/bg0000701.jpg,0,,,,,,,,
+endwait,,,,,,,,,,,
+fadeoutblack,1.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_014.mp3,0,
+endwait,,,,,,,,,,,
+name, 
+playvoice,1,adv/sound/voice/adu232801_01_01.mp3
+msg,1,<size=32>Những điều cần biết khi sống chung nhà với người cầu nguyện cho một vị thần xa lạ。Đó là phong tục liên quan đến đạo đức、 chuyện ăn uống。。。và tình dục。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu232801_01_02.mp3
+msg,1,<size=32>Sau khi gắn kết bằng tình yêu、 mối quan hệ sẽ diễn ra như thế nào、 vào thời điểm nào。Hơn nữa、 khoái lạc được khẳng định hay phủ nhận、 có thể tránh thai hay không。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu232801_01_03.mp3
+msg,1,<size=32>Tôi biết rằng ở vùng đất Wa-koku của Nirvana、 có một phong tục tuyệt đối không được phụ nữ chủ động mời gọi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu232801_01_04.mp3
+msg,1,<size=32>Tương tự、 có những vùng đất coi việc từ chối lời mời của chồng là hành vi bị nguyền rủa、 hoặc coi hành vi thủ dâm khi vợ còn ở đó là hành vi phản bội。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,bara1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/232801/atlas/stand_b,body:004,bara2,0,0,0,0,,,,
+imgconf,bara2,bara1,-10,-820,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name,<size=32>バラ</size>,
+playvoice,1,adv/sound/voice/adu232801_01_05.mp3
+msg,1,<size=32>(Hôn nhân cận huyết bị coi là hành vi cực kỳ cấm kỵ、 nhưng trong thời kỳ khủng hoảng dân tộc thì được chấp nhận như một ngoại lệ、 và việc bảo vệ、 hỗ trợ phụ nữ tùy theo tài sản được coi là đức hạnh。。。Marukuf)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/232801/atlas/stand_b,body:005,bara2,0,0,0,0,,,,
+imgconf,bara2,bara1,-10,-820,,,0,2,2,0
+endwait,,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu232801_01_06.mp3
+msg,1,<size=32>(Về sự khác biệt tín ngưỡng do hôn nhân、 nhìn chung。。。Thật vậy。。。'Vợ nghe theo giáo lý mà người chồng đã tử trận giảng dạy'。。。)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/232801/atlas/stand_b,body:003,bara2,0,0,0,0,,,,
+imgconf,bara2,bara1,-10,-820,,,0,2,2,0
+endwait,,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu232801_01_07.mp3
+msg,1,<size=32>(Nói cách khác。。。nếu tôi muốn trở thành bạn đời của người mình yêu ở vùng đất này、 tôi cần phải tuân theo quan điểm tình dục ở đây và thực hiện điều này một cách phục tùng。)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu232801_01_08.mp3
+msg,1,<size=32>Để lời cầu nguyện của tôi không ăn cắp nhà hàng xóm、 tôi cẩn thận đọc các cuốn sách về văn hóa của Zetta、 quốc gia cảng thuộc Ủy ban Giảm Tỷ Lệ Sinh。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,bara1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/232801/atlas/stand_b,body:004,bara2,0,0,0,0,,,,
+imgconf,bara2,bara1,-10,-820,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name,<size=32>バラ</size>,
+playvoice,1,adv/sound/voice/adu232801_01_09.mp3
+msg,1,<size=32>(Về quan hệ trước hôn nhân。。。'Thủ dâm' tại Đền Thờ Thánh Nữ Đồng Trinh。'Của quý' của đàn ông？ Bộ phận sinh dục nam ư。。。？ Bằng tay phụ nữ。。。？)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/232801/atlas/stand_b,body:006,bara,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>信仰習合の徒</size>,
+msg,0,<size=32>《Hừm……》</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,bara1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/232801/atlas/stand_b,body:003,bara2,0,0,0,0,,,,
+imgconf,bara2,bara1,-20,-860,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name,<size=32>内縁の奥様</size>,
+msg,0,<size=32>《……Liếc nhìn》</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,dan1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:006,dan2,0,0,0,0,,,,
+imgconf,dan2,dan1,-30,-1080,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,bara1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/232801/atlas/stand_b,body:003,bara2,0,0,0,0,,,,
+imgconf,bara2,bara1,-610,-770,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name,<size=32>謎の手の動き</size>,
+msg,0,<size=32>《Thích。。。thích。。。》</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/232801/atlas/stand_b,body:010,bara,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>葛藤する少女</size>,
+msg,0,<size=32>《Mmm》</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,dan1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:001,dan2,0,0,0,0,,,,
+imgconf,dan2,dan1,0,-1000,,,0,1.5,1.5,0.5
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/232801/atlas/stand_b,body:006,bara,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>バラ</size>,
+playvoice,1,adv/sound/voice/adu232801_01_10.mp3
+msg,1,<size=32>Thật là khó xử。。。Theo giáo lý của vùng đất mà tôi đã cầu nguyện、 những người mộ đạo coi khoái lạc tình dục là thiêng liêng và khuyến khích điều đó cho vợ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/232801/atlas/stand_b,body:004,bara,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu232801_01_11.mp3
+msg,1,<size=32>Người vợ được chồng yêu cầu phải vui vẻ đáp ứng lời mời này、 và người chồng cưới vợ không được tìm kiếm khoái lạc thiêng liêng này từ người nào khác ngoài vợ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/232801/atlas/stand_b,body:003,bara,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu232801_01_12.mp3
+msg,1,<size=32>Nói cách khác、 tôi phải chờ đợi ngay cả khi tôi muốn làm tình。Nhưng ở vùng đất này lại có một nghi thức khác。。。Hừm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,bara1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/232801/atlas/stand_b,body:010,bara2,0,0,0,0,,,,
+imgconf,bara2,bara1,0,-660,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu232801_01_13.mp3
+msg,1,<size=32>Tôi thì không được làm tình。。。còn bạn lại được làm 'thủ dâm' dễ chịu tại Đền Thờ Thánh Nữ Đồng Trinh。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/232801/atlas/stand_b,body:010,bara,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu232801_01_14.mp3
+msg,1,<size=32>Quốc gia này、 đàn ông hơi lừa đảo。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,bara,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:003,dan,0,-320,0.7,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,dan,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/232801/atlas/stand_b,body:005,bara,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>信仰者</size>,
+msg,0,<size=32>《Hừm。。。？》</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/232801/atlas/stand_b,body:007,bara,0,-220,0.8,0,,,,
+name,<size=32>バラ</size>,
+playvoice,1,adv/sound/voice/adu232801_01_15.mp3
+msg,1,<size=32>Nếu tôi khổ sở vì dục vọng đến mức phạm tội ngoại tình、 tôi có thể được 'người đàn ông sở hữu tôi bằng tay phải' giúp đỡ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/232801/atlas/stand_b,body:009,bara,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu232801_01_16.mp3
+msg,1,<size=32>Hay là。。。ở quốc gia này、 tôi、 'người vợ'、 lẽ ra phải là người chủ động mời gọi 'bạn、 người chồng'。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,dan1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:006,dan2,0,0,0,0,,,,
+imgconf,dan2,dan1,-30,-1080,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>――…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/cotton_1.mp3
+endwait
+wait,1
+endwait,,,,,,,,,,,
+name,
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/metal_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+name,
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+endwait
+sprite,adv/image/character/232801/image/101.jpg,still1,0,0,1,0.5
+endwait,
+playbgm,/adv/sound/bgm/bgm_020.mp3,0,
+endwait,,,,,,,,,,,
+name,<size=32>バラ</size>,
+playvoice,1,adv/sound/voice/adu232801_01_17.mp3
+msg,1,<size=32>。。。Tôi đã bị cho xem 'của quý cương cứng'。Bằng tay、 cứ ấn ấn。。。Bạn tự làm vậy sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_18.mp3
+msg,1,<size=32>Đàn ông tự nhiên lại cương cứng lên。。。Tôi cứ nghĩ phụ nữ cũng vất vả lắm khi bị ướt át hay mùi hương nồng nàn。。。Thật vậy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_19.mp3
+msg,1,<size=32>Thỉnh thoảng、 'của quý' của bạn lại phồng lên、 lúc đó có phải tôi nên 'xin' là tốt không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_20.mp3
+msg,1,<size=32>Vâng。。。Lần tới、 tôi sẽ thử kéo tay áo bạn。Mời trực tiếp thì chắc。。。vẫn còn xấu hổ ạ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/232801/image/102.jpg,still2,0,0,1,0.5
+endwait,
+spriteoff,still1,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_01_21.mp3
+msg,1,<size=32>Vậy thì。。。ừm。。。Tôi có thể 'thổi kèn trombone' được không？ Ngậm vào miệng。。。Tôi muốn 'làm bạn ngân nga' cho bạn nghe ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_22.mp3
+msg,1,<size=32>Hay là。。。giống như nhạc cụ tôi giỏi nhất。。。tôi sẽ 'gảy dây' cho bạn nhé。。。Như thế này。。。Chỗ nào dễ chịu thì tôi ấn nhé ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu232801_01_23.mp3
+msg,1,<size=32>N。。。À、 ha ♡ Ngay lập tức、 một âm thanh tuyệt vời đã phát ra rồi ♡ Bạn giống như một nhạc cụ rất nhạy cảm vậy。。。Nhẹ nhàng thôi nhé ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_24.mp3
+msg,1,<size=32>Ấn vào chỗ dễ chịu nhé ♡ Eo ♡ Eo ♡ Nfu ♡ Vùng xương cùng、 nó giống như sợi dây đàn vậy。。。Thật đơn giản ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_25.mp3
+msg,1,<size=32>Cho đến khi 'xuất tinh' (happy ending) nhé ♡ Tôi sẽ chơi 'của quý' của bạn。。。Hãy tận hưởng đi ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/232801/image/104.jpg,still4,0,0,1,0.5
+endwait,
+spriteoff,still2,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_01_26.mp3
+msg,1,<size=32>N。。。Đừng nhé、 đừng nhắm mắt。。。Hãy nhìn tôi đây ♡ Bây giờ bạn là 'cha dượng' đang được tôi chơi nhạc mà。。。♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_27.mp3
+msg,1,<size=32>Bị bàn tay con gái nắm giữ dây thần kinh sinh sản。。。đang bị trêu đùa đây ♡ Nhưng。。。haa haa、 chỉ phát ra âm thanh như nhạc cụ hỏng thôi ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_28.mp3
+msg,1,<size=32>Vì chỉ trêu chọc phần đầu nên。。。bạn đang đòi hỏi điều gì đó ích kỷ sao？ Hãy chà xát mạnh vào。。。bạn muốn tôi làm cho bạn dễ chịu sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/232801/image/103.jpg,still3,0,0,1,0.5
+endwait,
+spriteoff,still4,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_01_29.mp3
+msg,1,<size=32>Nnn。。。Vẫn chưa được đâu ♡ Cứ giữ nguyên khuôn mặt đỏ bừng đó nhé ♡ Hãy để tôi trêu chọc、 và chỉnh dây cho 'của quý dượng' của bạn đi ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu232801_01_30.mp3
+msg,1,<size=32>Cho đến khi tiếng rên rỉ yếu ớt vang lên từ cổ họng。。。Cứ thế này nhé ♡ Cái đầu to tròn vo、 tôi sẽ nhào nặn nó đây ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_31.mp3
+msg,1,<size=32>Cả cây cung tuyệt vời làm cho 'âm đạo' của con gái phải rên lên、 khi bị bàn tay chơi nhạc thì cũng không phản kháng được nhỉ。。。Aaa ♡ Fufufu ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/232801/image/104.jpg,still4,0,0,1,0.5
+endwait,
+spriteoff,still3,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_01_32.mp3
+msg,1,<size=32>Nn。。。Ơ kìa ♡ Dù là một người cha tuyệt vời、 nhưng sao vậy ♡ Bạn lại nũng nịu yếu ớt với 'người vợ' mà bạn cai trị。。。A ha ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_33.mp3
+msg,1,<size=32>Không được。。。Tôi không thể nghe lời một người cha yếu ớt như vậy được ♡ Tôi sẽ không buông tha cho 'của quý' đang giật giật đáng yêu kia đâu ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_34.mp3
+msg,1,<size=32>Nếu muốn tôi nghe lời。。。Hãy ra lệnh một cách ngầu lên ♡ Bạn có thể nói 'chà xát cái của quý thích bị bắt nạt đi' không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/232801/image/103.jpg,still3,0,0,1,0.5
+endwait,
+spriteoff,still4,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_01_35.mp3
+msg,1,<size=32>A ha ♡ Giống như đứa trẻ đòi hỏi mẹ vậy。。。nhỉ ♡ 'Của quý bực bội' không chịu được sao。。。Vậy sao rồi ♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/232801/image/104.jpg,still4,0,0,1,0.5
+endwait,
+spriteoff,still3,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_01_36.mp3
+msg,1,<size=32>Cuối cùng。。。bạn đã ra lệnh rồi ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/cotton_1.mp3
+endwait
+wait,1
+endwait,,,,,,,,,,,
+sprite,adv/image/character/232801/image/107.jpg,still7,0,0,1,0.5
+endwait,
+spriteoff,still4,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_01_37.mp3
+msg,1,<size=32>Vâng。。。'Của quý' nhờn nhợn、 sắp sửa 'xuất tinh' ♡ Tôi sẽ chơi nó thật giỏi、 nên hãy ngân nga thật to nhé ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_38.mp3
+msg,1,<size=32>Bị bàn tay nắm chặt、 dính đầy 'nước'。。。Nhớt nhớt thế này。。。Chắc là có thể chà xát mạnh hơn lúc nãy cũng không sao rồi ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/232801/image/105.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still7,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_01_39.mp3
+msg,1,<size=32>— Chúm chím… Khụ khụ♡ Vâng♡ Theo nhịp làm em bé、 một hai！ Một hai！ Tần、 tần、 tần、 tần♡ Rầm♡ Rầm♡ Hừm…… Thích lắm ạ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/232801/image/106.jpg,still6,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_01_40.mp3
+msg,1,<size=32>— Còn nữa、 muốn nữa ạ？ Muốn nhanh hơn nữa ạ？ Này、 bạn♡ Là mệnh lệnh đấy♡ Không phải là xin xỏ đâu nhé♡ Không được đâu♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_41.mp3
+msg,1,<size=32>— Em sẽ không nghe lời cầu xin đâu♡ Phải ra lệnh thật ngầu vào♡ Bảo là 'chỗ đó cứng lên、 nhanh nhanh lên'♡ Phải ra lệnh thật mạnh vào♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/232801/image/105.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still6,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_01_42.mp3
+msg,1,<size=32>— Á…… Vâng♡ Em sẽ cố gắng chà xát♡ Chỗ đó ướt át♡ Vì em đã ra lệnh thật ngầu để nó cứng lên、 nên nhanh hơn nữa đi♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_43.mp3
+msg,1,<size=32>— Hừm…… Khụ khụ♡ Lúc nào anh cũng làm thế này khi xuất tinh ạ？ Nhanh như vậy、 cái đó của con gái…… có cọ xát như thế này không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/232801/image/107.jpg,still7,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_01_44.mp3
+msg,1,<size=32>— Em cũng…… Anh sẽ đè lên em、 hết lần này đến lần khác、 làm thế này♡ Chỗ đó、 sẽ cắm vào chỗ đó của em…… rồi rút ra、 đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_45.mp3
+msg,1,<size=32>— Hãy hứa với em đi♡ Hãy nói là anh sẽ làm cho đúng♡ Bởi vì、 anh đã ra lệnh cho em mà…… muốn nhanh hơn nữa♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_46.mp3
+msg,1,<size=32>— Anh đã dạy em rằng、 cái cảm giác thích nhất là thế này♡ Vì vậy、 khi làm em bé với em…… nhất định、 hãy làm thế này nhé♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/232801/image/106.jpg,still6,0,0,1,0.5
+endwait,
+spriteoff,still7,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_01_47.mp3
+msg,1,<size=32>— Ái chà…… Muốn nữa ạ？ Muốn nữa、 cứng lên nhanh hơn nữa？ Được ạ…… Em sẽ rất mong chờ đấy……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_48.mp3
+msg,1,<size=32>— Khi làm chuyện đó…… theo nhịp này…… Rầm♡ Rầm♡ Rầm♡ A ha♡ Giọng dâm đãng♡ Tiếng rên rỉ khi anh xuất tinh♡ Đáng sợ quá♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_49.mp3
+msg,1,<size=32>— Nghe những lời này bên tai…… anh sẽ tạo ra em bé♡ Bụng em sẽ căng đầy…… em sẽ nhận lấy sự xuất tinh của anh♡ Hừm♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/232801/image/107.jpg,still7,0,0,1,0.5
+endwait,
+spriteoff,still6,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_01_50.mp3
+msg,1,<size=32>— Em muốn…… cho em bé đi♡ Cho em đi♡ Cứ thế này、 vừa rên rỉ hết sức…… Tinh dịch♡ Phụt♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_51.mp3
+msg,1,<size=32>— 'Trút tinh dịch vào《Bánh kem nhân kem》'♡ Hãy lấp đầy cô gái ngọt ngào bằng kem nhé♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+flash,255,255,255,4,0.3,1.0
+endwait
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+sprite,adv/image/character/232801/image/108.jpg,still8,0,0,1,0.5
+endwait,
+spriteoff,still7,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_01_52.mp3
+msg,1,<size=32>— Hừm…… Hừm khụ khụ♡ Khụ khụ♡ Vâng♡ Em sẽ không dừng chà xát đâu♡ Cho đến khi anh bảo dừng nhé♡ Cứ thế này、 em sẽ làm cho nó cứng lên và bắn♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_53.mp3
+msg,1,<size=32>— Không được♡ Không được♡ Em vẫn chưa nghe thấy♡ Thêm nữa、 thêm nữa♡ Hãy ra lệnh thật mạnh vào đi♡ Yếu ớt quá đi thôi…… A ha♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_54.mp3
+msg,1,<size=32>— Khi anh bắn tinh dịch ra…… em sẽ không thể phát ra tiếng đúng không？ Vậy thì、 chúng ta sẽ làm cho đến khi anh trống rỗng nhé…… Bạn ơi♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/232801/image/110.jpg,still10,0,0,1,0.5
+endwait,
+spriteoff,still8,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_01_55.mp3
+msg,1,<size=32>— Án…… Sắp hết rồi sao……？ Không phải đâu、 bạn♡ Nếu bạn đã thỏa mãn rồi、 thì phải cảm ơn trước đã…… Cảm ơn nhé♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_56.mp3
+msg,1,<size=32>— Sau đó、 hãy nói là được dừng rồi…… Hãy nói một cách đàn ông、 thật dứt khoát♡ Hãy ra lệnh cho vợ bạn đi…… Nào、 xin mời♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/232801/image/109.jpg,still9,0,0,1,0.5
+endwait,
+spriteoff,still10,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_01_57.mp3
+msg,1,<size=32>— Hê…… Á、 ủa…… Á、 ừm…… Hí？ E、 em cũng…… yêu anh…… Ờm ờm……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_58.mp3
+msg,1,<size=32>— Em cảm ơn…… Á、 ủa？ Em không ngờ anh lại nói lời yêu em ở đây như vậy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_59.mp3
+msg,1,<size=32>— Theo tờ rơi của Ủy ban Đối sách Tỷ lệ Sinh thấp、 lẽ ra anh phải yêu cầu em làm dịu dương vật của anh trong miệng em như làm dịu đồ ngọt……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_60.mp3
+msg,1,<size=32>— Em sẽ được nghe lời 'Em yêu anh'…… Hừm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_01_61.mp3
+msg,1,<size=32>— ——…… Này、 bạn？ Chúng ta không làm cho nó cứng lên một lần nữa sao？ Nếu anh xuất tinh một lần nữa…… thì lại、 vừa rồi…… ừm……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+bg,color_0_0_0,0,255
+endwait,,,,,,,,,,,
+spriteoff,all,1
+endwait,,,,,,,,,,,
+
+
+name,<size=32>バラ</size>,
+playvoice,1,adv/sound/voice/adu232801_01_62.mp3
+msg,1,<size=32>— Anh sẽ nói lời 'Em yêu anh' thật dịu dàng…… đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+msg,0,<size=32>— ………………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>— …………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>— ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+
+
+fadeinblack,0.5
+endwait
+name, 
+endwmsg, 
+spriteoff,all,0.5
+endwait
+bgoff,1.0
+stopbgm
+endwait

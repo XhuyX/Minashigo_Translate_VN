@@ -1,0 +1,499 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+stopbgm,,,,,,,,,,,
+fadeinblack,0,,,,,,,,,,
+bg,adv/image/bg/bg0700104.jpg,0,,,,,,,,
+endwait,,,,,,,,,,,
+fadeoutblack,1.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_014.mp3,0,
+endwait,,,,,,,,,,,
+name, 
+playvoice,1,adv/sound/voice/adu226302_02_01.mp3
+msg,1,<size=32>Giữa đêm khuya。Tôi chờ khi mọi người trong vườn Noah Noah đã ngủ say、 rồi lẻn vào phòng anh ấy……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/door_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,dead1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/226302/atlas/stand_b,body:001,dead2,0,0,0,0,,,,
+imgconf,dead2,dead1,-20,-740,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name,<size=32>Deadking Mason</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu226302_02_02.mp3
+msg,1,<size=32>Này、 anh còn thức mà、 đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,dan1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:006,dan2,0,0,0,0,,,,
+imgconf,dan2,dan1,0,-1560,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/metal_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+playse,/adv/sound/se/landing_1.mp3
+endwait
+wait,0.3
+endwait,,,,,,,,,,,
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,dan1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:003,dan2,0,0,0,0,,,,
+imgconf,dan2,dan1,-30,-1080,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/226302/atlas/stand_b,body:010,dead,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+anm,tint,dan,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Deadking Mason</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu226302_02_03.mp3
+msg,1,<size=32>Em đến để làm tình với anh đây。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/226302/atlas/stand_b,body:001,dead,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu226302_02_04.mp3
+msg,1,<size=32>Chơi trò kết hôn thì chán rồi…… nói đúng hơn là ngay từ đầu em chẳng hứng thú、 nhưng có một thứ…… cả em và anh đều không bao giờ chán、 đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/226302/atlas/stand_b,body:000,dead,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu226302_02_05.mp3
+msg,1,<size=32>Hòa vào nhau、 tan chảy vào nhau、 cảm giác thật tuyệt。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/226302/atlas/stand_b,body:002,dead,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu226302_02_06.mp3
+msg,1,<size=32>Nên chúng ta làm tình vô nghĩa、 không liên quan gì đến trò kết hôn nhé？ Hay là anh muốn tiếp tục mấy thứ vô nghĩa đó thêm nữa……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,dead1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/226302/atlas/stand_b,body:000,dead2,0,0,0,0,,,,
+imgconf,dead2,dead1,-30,-470,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu226302_02_07.mp3
+msg,1,<size=32>Không cần hỏi em cũng biết mà。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Deadking Mason</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu226302_02_08.mp3
+msg,1,<size=32>Anh cũng thích làm tình hơn、 đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+stopbgm,0.5,,,,,,,,,,
+endwait
+name, 
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/metal_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+name,
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/cotton_1.mp3
+endwait
+wait,1
+endwait,,,,,,,,,,,
+name,
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+endwait
+sprite,adv/image/character/226302/image/201.jpg,still1,0,0,1,0.5
+endwait,
+playbgm,/adv/sound/bgm/bgm_020.mp3,0,
+endwait,,,,,,,,,,,
+name,<size=32>Deadking Mason</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu226302_02_09.mp3
+msg,1,<size=32>Cứ lặp đi lặp lại mấy chuyện chẳng ra đâu vào đâu mãi。Cách duy nhất để làm em hạnh phúc、 chỉ có một thôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_10.mp3
+msg,1,<size=32>Là anh chọn một mình em và kết thúc vũ trụ này。Nhồi nhét mấy thứ này cũng vô ích…… nhưng em cũng không ghét đâu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_11.mp3
+msg,1,<size=32>Làm tình ấy mà。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_12.mp3
+msg,1,<size=32>Phì…… nói gì thì nói、 anh cũng giống em thôi。Dù không có tình yêu、 thì làm tình cũng chẳng câu nệ gì。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_13.mp3
+msg,1,<size=32>Anh sẽ không nói 'không phải'…… đúng không？ Vậy nếu thế thì sao trên mông em lại có thứ nóng như sắp bỏng thế kia？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_14.mp3
+msg,1,<size=32>Cục cứng、 to và nóng ấy cứ đâm vào trong em…… cứ thế thì em mới sướng được。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_15.mp3
+msg,1,<size=32>À…… anh cũng tạm thấy sướng đúng không。Ừm、 nhưng mà…… chuyện đó cũng chẳng quan trọng nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_16.mp3
+msg,1,<size=32>Quan trọng là cảm giác nứng nứng của em được thỏa mãn cơ。Chuyện anh có sướng hay không không quan trọng……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_17.mp3
+msg,1,<size=32>Nên、 này…… mau quên đi chút chán chường này nhé？ Chỉ cần làm điều anh thích và điều em thích thôi ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_18.mp3
+msg,1,<size=32>Như thế thì chẳng có vấn đề gì cả đâu mà…… – a♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/226302/image/203.jpg,still3,0,0,1,0.5
+endwait,
+spriteoff,still1,0
+endwait,
+playvoice,1,adv/sound/voice/adu226302_02_19.mp3
+msg,1,<size=32>A、 y……♡ Fa、 a…… a、 a……♡ Fa、 aaa……♡ Từ phía sau、 của anh…… đến、 rồi……♡ Ư、 ưu……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_20.mp3
+msg,1,<size=32>Này…… của chúng ta、 quả nhiên là vừa vặn quá nhỉ……♡ Không liên quan gì đến trái tim…… cơ thể chúng ta、 hợp nhau nhất mà ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_21.mp3
+msg,1,<size=32>A、 phù……♡ Y、 a…… a、 a、 aaa……♡ Sắp、 một chút nữa……♡ Bên trong…… đếnnnn……♡ A、 aaaa……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+flash,255,255,255,1,0.3,0.5
+endwait
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+sprite,adv/image/character/226302/image/202.jpg,still2,0,0,1,0.5
+endwait,
+spriteoff,still3,0
+endwait,
+playvoice,1,adv/sound/voice/adu226302_02_22.mp3
+msg,1,<size=32>A、 a…… aaaaaaaaa…… – á ♡♡♡ A、 aha…… dính chặt rồi……♡ Sâu bên trong、 của anh…… ưm ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_23.mp3
+msg,1,<size=32>Quả nhiên、 sướng thật……♡ Khi của anh vào trong em…… tự nhiên nó cứ siết chặt lại……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_24.mp3
+msg,1,<size=32>Này、 thấy chưa…… biết ngay mà……♡ Sướng lắm ♡ Trong em…… đang cố gắng mút chặt của anh nè……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_25.mp3
+msg,1,<size=32>Nhưng này…… mức này thì vẫn chưa đủ đâu……♡ Làm em thỏa mãn hơn nữa đi…… – ưm、 a ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/226302/image/206.jpg,still6,0,0,1,0.5
+endwait,
+spriteoff,still2,0
+endwait,
+playvoice,1,adv/sound/voice/adu226302_02_26.mp3
+msg,1,<size=32>Y、 a…… fa、 a、 a、 a…… aaa ♡ A ♡ Á ♡ Sướng ♡ Sướng quá ♡ Hạ ♡ Fa ♡ Bị làm như thế、 sướng lắm ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_27.mp3
+msg,1,<size=32>Cứ đâm thô bạo vào sâu thế kia、 em thích ♡ Ưm ♡ Ựa ♡ Cả cái cảm giác bụng hơi tức một chút cũng thích nữa ♡ Hơ ♡ Nha ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_28.mp3
+msg,1,<size=32>Vì bị nhét từ phía sau một cách cưỡng ép ♡ Phù ♡ Ựa ♡ Cứ nhét và đâm vào sâu hoắm thế kia ♡ Sướng lắm ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_29.mp3
+msg,1,<size=32>Này、 biết ngay mà ♡ Ưm ♡ A ♡ Cứ sướng là được ♡ Tình yêu chẳng cần chút nào hết ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_30.mp3
+msg,1,<size=32>Để làm con gái vui thì thứ đó vô dụng ♡ A ♡ Fa ♡ Chỉ cần tận hưởng quan hệ thể xác là đủ rồi ♡ Nha、 a、 aaaa ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/226302/image/205.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still6,0
+endwait,
+playvoice,1,adv/sound/voice/adu226302_02_31.mp3
+msg,1,<size=32>Ưm ♡ Nhi、 a、 aaaaa ♡ Nhi aaaaa ♡ Ộc ộc ♡ Ộc ộc ♡ Bên trong、 đang bị khuấy nè ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_32.mp3
+msg,1,<size=32>Sướng ♡ Cái đó、 sướng lắm ♡ Ưm ♡ Hi uuu ♡ Bị làm thế này、 thích ♡ Trong đầu、 nó cứ tách tách ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_33.mp3
+msg,1,<size=32>Cứ để dính vào sâu bên trong rồi xoay vòng vòng ♡ Xoay vòng vòng ♡ A ♡ Fa ♡ Tan chảy mất ♡ Vì của anh、 em tan chảy ra rồi ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/226302/image/204.jpg,still4,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+playvoice,1,adv/sound/voice/adu226302_02_34.mp3
+msg,1,<size=32>Hích、 aaaaa ♡ Fa ♡ A ♡ Á ♡ Aaaa ♡ Lại、 lại thúc nữa ♡ Cứ thúc thúc ♡ A ♡ A ♡ Aa ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_35.mp3
+msg,1,<size=32>Mà còn mạnh hơn lúc nãy nữa ♡ A ♪ Phưu ♡ Hia ♡ A ♡ Anh đang càng vào sâu、 sâu hơn nữa bên trong em ♡ Ưuuuu ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_36.mp3
+msg,1,<size=32>Hạ ♡ Fa ♡ A ♡ A ♡ Mùi dục nồng nặc quá nhỉ ♡ Cái mùi như dã thú、 khi nam và nữ hòa lẫn vào nhau ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_37.mp3
+msg,1,<size=32>Cực kì、 kích thích ♡ A ♡ Fa ♡ A ♡ A ♡ Dù sao thì anh cũng đang tận hưởng mà ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_38.mp3
+msg,1,<size=32>Anh không cần tình yêu đúng không ♡ Ưm ♡ A ♡ Chỉ cần thể xác là đủ rồi ♡ Anh thừa nhận đi、 thực ra…… – a、 aaaa ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/226302/image/207.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still4,0
+endwait,
+playvoice,1,adv/sound/voice/adu226302_02_39.mp3
+msg,1,<size=32>Hia ♡ Ựmmmm ♡ Cứ thúc mạnh ♡ Còn dùng em tùy ý nữa ♡ Em bị ịch ịch thế này ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_40.mp3
+msg,1,<size=32>A ♡ Ừm ♡ Hiu ♡ Ặc ♡ A ♡ A ♡ Fua ♡ Aa ♡ Sắp、 sắp đến rồi ♡ Sướng quá、 sắp đến rồi ♡ Á ♡ Fua ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_41.mp3
+msg,1,<size=32>Anh cũng vậy ♪ A ♪ Nha ♪ Em biết anh đang lên đỉnh ♡ Sắp、 sắp bắn ra rồi nhỉ ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_42.mp3
+msg,1,<size=32>Không cần ♡ A ♡ Em không cần ♡ Lời nói ♡ Và cả tình yêu ♡ Tất cả、 không cần nữa ♡ Cứ thế đi ♡ Thật nhiều ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_43.mp3
+msg,1,<size=32>Nào、 đi đi ♡ Ewww ♡ A ♪ A ♪ Fa ♡ Có thể kết thúc rồi đấy ♡ Bắn hết vào trong em đi ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_44.mp3
+msg,1,<size=32>Nào、 mau lên ♡ A ♪ A ♪ Tất cả thứ nóng hổi ♡ Đổ hết vào ♡ A ♡ Ưmmmm ♡ A、 a、 aaaa ♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+flash,255,255,255,4,0.3,1.0
+endwait
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+sprite,adv/image/character/226302/image/208.jpg,still7,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+playvoice,1,adv/sound/voice/adu226302_02_45.mp3
+msg,1,<size=32>Nha ♡ Fuaaaaa ♡ A、 a、 aaaaa ♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_46.mp3
+msg,1,<size=32>Đến rồi♡ Đến rồi nè♡ A♡ Phà♡ A、 aaa♡ Đến tận chỗ sâu nhất rồi♡ Đang đập thình thịch nè♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_47.mp3
+msg,1,<size=32>Của bạn đang chảy vào trong♡ Haa♡ Ưm♡ Vừa sướng vừa dễ chịu quá♡ Thích♡ Thích quá♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu226302_02_48.mp3
+msg,1,<size=32>Nha、 a♡ Phà、 a♡ A、 a、 aaaaa……♡ Cho đến giọt cuối cùng…… vào trong……♡ Phà、 a、 aaa……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/226302/image/209.jpg,still8,0,0,1,0.5
+endwait,
+spriteoff,still7,0
+endwait,
+playvoice,1,adv/sound/voice/adu226302_02_49.mp3
+msg,1,<size=32>Hà……♡ Hà……♡ Hà……♡ Lâu quá……♡ Cứ tưởng cái nóng ấy sẽ ra mãi không ngừng……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_50.mp3
+msg,1,<size=32>Ra nhiều như điên ấy…… lấp đầy bên trong em、 tràn ra ngoài、 em cảm nhận được cái nóng đang lan tỏa…… thật ngốc nghếch、 nhưng em thích♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_51.mp3
+msg,1,<size=32>A…… haa♡ Anh phản ứng với từ 'thích' hả？ Thật thảm hại…… a…… em không muốn chết sao？♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/226302/image/210.jpg,still9,0,0,1,0.5
+endwait,
+spriteoff,still8,0
+endwait,
+playvoice,1,adv/sound/voice/adu226302_02_52.mp3
+msg,1,<size=32>Ưm、 a…… ——Ưm♡ Ưuuu♡ A♡ Aaa……♡ Rút ra khi vẫn còn to…… a…… á…… phù……♡ Ưm phù♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_53.mp3
+msg,1,<size=32>Cứ như đang trốn chạy vậy…… ưm phù♡ Hề hề hề♡ Này、 anh…… cho em nhìn mặt anh một chút được không……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_54.mp3
+msg,1,<size=32>Bây giờ…… anh đang có vẻ mặt gì ấy、 em…… nhất định muốn nhìn thấy……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu226302_02_55.mp3
+msg,1,<size=32>Dù anh đau đớn hay đang cười、 thế nào cũng được…… bởi vì</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+bg,color_0_0_0,0,255
+endwait,,,,,,,,,,,
+spriteoff,all,1
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Deadking Mason</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu226302_02_56.mp3
+msg,1,<size=32>Vì em chỉ nghĩ 'hãy chết đi' (hãy thành của em) thôi♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+msg,0,<size=32>………………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+
+
+fadeinblack,0.5
+endwait
+name, 
+endwmsg, 
+spriteoff,all,0.5
+endwait
+bgoff,1.0
+stopbgm
+endwait

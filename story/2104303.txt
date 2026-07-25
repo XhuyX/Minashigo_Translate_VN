@@ -1,0 +1,322 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg5001702.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_014.mp3,0
+endwait
+
+sprite,adv/image/ef/black.jpg,black,0,0,1,0,
+sprite,adv/image/ef/spear1_2.jpg,sla,-1280,720,0,0,
+endwait,
+
+anm,move,sla,0_0,0.1,1
+anm,scale,sla,1.2_1.2,0.1,0
+playse,adv/sound/se/stab_1.mp3,
+endwait
+
+wait,0.3
+
+spriteoff,black,0
+spriteoff,sla,0.3
+endwait
+
+spriteatlas,adv/image/character/200301/atlas/stand_a,body:006,hii,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600501/atlas/stand_a,body:006,mob,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>…ghét…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+sprite,adv/image/ef/black.jpg,black,0,0,1,0,
+sprite,adv/image/ef/blood_1.jpg,blood,-1280,720,0,0,
+endwait,
+
+anm,move,blood,0_0,0.2,1
+anm,scale,blood,1.2_1.2,0.2,0
+playse,adv/sound/se/blood_1.mp3,
+endwait
+
+wait,0.3
+
+spriteoff,black,0
+spriteoff,blood,0.5
+endwait
+
+spriteoff,mob,0.5
+shake,0.2,5,20,20,
+playse,adv/sound/se/down_1.mp3,
+endwait
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hii,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>…xin lỗi、 em…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Tôi… là một thằng ngốc… nên… em ơi… xin lỗi…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:004,hii,0,-220,0.8,0,,,
+msg,0,<size=32>Em nói đúng… tôi đã áp đặt hạnh phúc của mình lên em。Chắc chắn ai cũng sẽ thấy khó chịu… em tức giận là đương nhiên…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hii,0,-220,0.8,0,,,
+msg,0,<size=32>Đáng lẽ em… nên sống hạnh phúc theo cách của riêng em…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600501/atlas/stand_a,body:006,mob,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>…Tim、 bị lệch rồi nhỉ… cơn đau、 sẽ kéo dài… thêm nữa…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_a,body:001,mob,0,-220,0.8,0,,,,
+msg,0,<size=32>Hiko đúng là… đồ ngốc。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_a,body:004,mob,0,-220,0.8,0,,,,
+msg,0,<size=32>Chưa bao giờ thấy 'Alice' tái sinh sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:004,dora,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,300,-220,0.8,0.5,,,
+anm,tint,dora,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>À…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:004,dora,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Ra vậy、 hóa ra mày chết kiểu đó không xong。Thế nào、 còn muốn giết nhau tiếp không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600501/atlas/stand_a,body:001,mob,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>…Không、 thực ra tôi đã chết rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_a,body:006,mob,0,-220,0.8,0,,,,
+msg,0,<size=32>Này、 Hiko này… vì cậu ngốc nên để Số 999 dạy cho nhé？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_a,body:004,mob,0,-220,0.8,0,,,,
+msg,0,<size=32>Gur đã nói dối đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Hả…？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600501/atlas/stand_a,body:001,mob,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Gur làm gì đó vì các cậu、 thì chỉ có một nửa、 một nửa… 'hai mươi lăm phần trăm' là thiện ý thôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Phần còn lại… toàn là… 'ác tâm'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_a,body:006,mob,0,-220,0.8,0,,,,
+msg,0,<size=32>Hiko này… để Alice một mình、 có ổn không…？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:005,hii,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Sao… lại… Alice！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+playse,adv/sound/se/step_1.mp3,
+endwait
+
+spriteatlas,adv/image/character/600501/atlas/stand_a,body:006,mob,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Phụt phụt… đồ ngốc… quá…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:004,dora,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Này、 chuyện này không thể đùa được đâu。Ma vương Yuga、 thực sự đã nói dối sao…？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:001,mob,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>…Những cái tiện lợi、 tôi nghĩ tất cả đều là dối trá。Ở đây、 màu sắc、 mùi hương、 âm thanh、 tất cả… đều là giả dối。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,mob,0,-220,0.8,0,,,,
+msg,0,<size=32>Này、 chỗ của Hiko、 có phải là nơi tiện lợi như thế không？ Tôi… chẳng biết… nơi không có dối trá… ấy là đâu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:001,mob,0,-220,0.8,0,,,,
+msg,0,<size=32>Gur này… không chỉ Alice、 mà còn muốn cả 'Shiva' nữa。So sánh Shiva với Alice、 rồi thấy muốn có Alice hơn…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,mob,0,-220,0.8,0,,,,
+msg,0,<size=32>Vì thế… nên đi nhanh thì hơn đấy… Số 999 cũng ngủ đây、 như cái người đen đen kia… không hồi phục… là không xong…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Nào、 nhanh lên、 Hiko này、 đúng là rất mạnh mẽ、 nhưng mà… vì ngốc quá… nếu một mình thì sẽ chết mất… ha ha。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:003,mob,0,-220,0.8,0,,,,
+msg,0,<size=32>Chết thì、 không thích、 đâu…——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,mob,0.2
+shake,0.2,5,20,20,
+playse,adv/sound/se/down_1.mp3,
+endwait
+
+msg,0,<size=32>——————</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:004,dora,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>…Chậc。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:001,dora,0,-220,0.8,0,,,,
+msg,0,<size=32>Ừ、 đúng là thằng ngốc như cô nói。Sao chúng ta lại tin thiện ý của Ma vương Yuga chứ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:004,dora,0,-220,0.8,0,,,,
+msg,0,<size=32>Nơi này là chỗ Ma vương Yuga tẩy não Minashigo！ Màu sắc không gian、 mùi hương、 âm thanh… tất cả đều có thể làm chúng ta phát điên！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:006,dora,0,-220,0.8,0,,,,
+msg,0,<size=32>Nếu có công nghệ tạo ra dịch bệnh、 thì việc phát tán thuốc kích thích tẩy não cũng chẳng khó khăn gì nhỉ…——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:006,dora,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:005,mid,-300,-220,0.8,0.5,,,,
+anm,tint,dora,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Draco！ Reishiki và Hiko đang đi trước rồi！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:006,dora,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Không thể bỏ Shogun và Jeanne lại được chứ！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:003,mid,-300,-220,0.8,0,,,,
+anm,tint,dora,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Nhưng mà——！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,dora1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:000,dora,0,0,0,0,,,,
+imgconf,dora,dora1,130,-1000,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>…………Shogun？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+bg,color_0_0_0,1,255
+name,
+msg,0,
+endwait
+
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

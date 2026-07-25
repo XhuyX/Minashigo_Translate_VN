@@ -1,0 +1,451 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg5001501.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_027.mp3,0
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,cata1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/300401/atlas/stand_b,body:006,cata,0,0,0,0,,,,
+imgconf,cata,cata1,-70,-625,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Su</size>,,,,,,,,,,
+msg,0,<size=32>──Áaaaaa a a a a a a！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+slideinblack,0.5,left
+endwait
+
+name,
+msg,0,
+spriteoff,all,0
+bg,adv/image/bg/bg0300102.jpg,0,255
+endwait
+
+slideoutblack,0.5,left
+endwait
+
+spriteatlas,adv/image/character/600301/atlas/stand_b,body:006,mob1,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/600301/atlas/stand_b,body:005,mob2,-300,-220,0.8,0.5,,,
+anm,tint,mob1,150_150_150,0.0001,0
+endwait
+
+name,<size=32>囚人</size>,,,,,,,,,
+msg,0,<size=32>……Cái、 Cái gì！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600301/atlas/stand_b,body:006,mob1,300,-220,0.8,0,,,,
+anm,tint,mob2,150_150_150,0.0001,0
+endwait
+
+name,<size=32>囚人</size>,,,,,,,,,
+msg,0,<size=32>Ma vương Katastrof đang gào thét……hôm nay cũng vậy、 lại nữa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600301/atlas/stand_b,body:006,mob2,-300,-220,0.8,0,,,
+anm,tint,mob1,150_150_150,0.0001,0
+endwait
+
+name,<size=32>囚人</size>,,,,,,,,,
+msg,0,<size=32>Tiếng gào thét của Ma vương……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600301/atlas/stand_b,body:006,mob1,300,-220,0.8,0,,,,
+anm,tint,mob2,150_150_150,0.0001,0
+endwait
+
+name,<size=32>囚人</size>,,,,,,,,,
+msg,0,<size=32>Ừ……chắc là bị Draco-sama nói ‘từ cấm kỵ’ rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600301/atlas/stand_b,body:003,mob2,-300,-220,0.8,0,,,
+anm,tint,mob1,150_150_150,0.0001,0
+endwait
+
+name,<size=32>囚人</size>,,,,,,,,,
+msg,0,<size=32>……Từ cấm kỵ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600301/atlas/stand_b,body:004,mob1,300,-220,0.8,0,,,,
+anm,tint,mob2,150_150_150,0.0001,0
+endwait
+
+name,<size=32>囚人</size>,,,,,,,,,
+msg,0,<size=32>Đó là sáu chữ không được nói trước mặt Katastrof。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600301/atlas/stand_b,body:006,mob2,-300,-220,0.8,0,,,
+anm,tint,mob1,150_150_150,0.0001,0
+endwait
+
+name,<size=32>囚人</size>,,,,,,,,,
+msg,0,<size=32>……Sao lại không được nói？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600301/atlas/stand_b,body:003,mob1,300,-220,0.8,0,,,,
+anm,tint,mob2,150_150_150,0.0001,0
+endwait
+
+name,<size=32>囚人</size>,,,,,,,,,
+msg,0,<size=32>Chuyện đó……chỉ có Draco-sama và Katastrof mới biết thôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600301/atlas/stand_b,body:001,mob1,300,-220,0.8,0,,,,
+msg,0,<size=32>Mọi người chỉ biết rằng từ đó tuyệt đối không được nói trước mặt Katastrof。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600301/atlas/stand_b,body:006,mob1,300,-220,0.8,0,,,,
+msg,0,<size=32>Nếu nói ra sẽ bị giết mất。Vì thế tuyệt đối dù là đùa cũng không được nói ra đâu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600301/atlas/stand_b,body:006,mob2,-300,-220,0.8,0,,,
+anm,tint,mob1,150_150_150,0.0001,0
+endwait
+
+name,<size=32>囚人</size>,,,,,,,,,
+msg,0,<size=32>……Là từ gì？ Nếu không biết mà lỡ nói ra sẽ bị giết mất。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600301/atlas/stand_b,body:000,mob1,300,-220,0.8,0,,,,
+anm,tint,mob2,150_150_150,0.0001,0
+endwait
+
+name,<size=32>囚人</size>,,,,,,,,,
+msg,0,<size=32>Tôi viết lên cát、 tuyệt đối đừng nói thành lời nhé？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+name,
+endwait
+
+msg,0,<size=32>Nhựa</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Cát có viết chữ nhanh chóng bị xáo trộn và quét vào góc nhà tù。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+bg,adv/image/ef/black.jpg,1,255
+stopbgm,0.5
+name,
+msg,0,
+endwait
+
+msg,0,<size=32>………………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,
+bg,adv/image/bg/bg5001401.jpg,1,255
+endwait
+
+playbgm,adv/sound/bgm/bgm_024.mp3,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Vẫn như mọi khi、 bước qua một bước là nhiệt độ đột ngột thay đổi nhỉ。Katastrof này、 rốt cuộc thích cát đến mức nào vậy？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,0,-220,0.8,0.,,,,
+msg,0,<size=32>Cát、 rác、 cát……sắt vụn……nóng thì nóng、 chói thì chói……tệ nhất rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,0,-220,0.8,0,,,,
+msg,0,<size=32>Cái tên Draco ấy、 mạnh đến nỗi tai họa cũng sợ phải không？ Không thể một mình tự ý thoát ra rồi đi bộ tới đây được sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hii,-300,-220,0.8,0.5,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0.5,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Môi trường khắc nghiệt này hóa thành nhà tù tự nhiên ngăn cản tù nhân trốn thoát。Một Minashigo bị giam cầm mất sức mạnh mà muốn băng qua thì chắc là khó nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,-300,-220,0.8,0,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Vốn dĩ、 nếu có thể thoát ra thì việc bị bắt giữ là lạ đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:001,mid,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0.5,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Thôi thì cũng đúng đấy nhưng mà……nóng thế này thì tinh thần xuống lắm。Không khí khô queo、 gió cát thì khó chịu、 hơn hết là đi lại khó khăn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Áp suất tử thần xung quanh ở mức siêu thấp。Là khu vực mà người thường nội tạng bay ra ngoài đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:001,mid,-300,-220,0.8,0,,,,
+msg,0,<size=32>Và vấn đề không chỉ có áp suất tử thần và nhiệt độ。Nơi này dường như còn vấn đề nghiêm trọng hơn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Đừng úp mở nữa nói đi……bây giờ tôi không thể tử tế như thường đâu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:000,mid,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Vâng、 Alice……Cát này có chứa ‘chất có hại’。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,arice,0
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,300,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Chất có hại……chẳng lẽ là làm hỏng bụng hả？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:001,mid,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>……Là chất chưa biết được sinh ra ở dị giới。Vì nhỏ mịn nên chỉ hít thở là đã xâm nhập vào cơ thể chúng ta rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Vì hít bụi ô nhiễm……nếu người thường thì lập tức gây bệnh phổi、 vài ngày là chết。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,hii,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:005,arice,300,-220,0.8,0.5,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Ch、 chờ chút……cái đó không ổn phải không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:000,mid,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Câu trả lời là không。Vì chúng ta là Chiến Thần và Minashigo có tác dụng thanh lọc、 nên có thể nói là may mắn trong bất hạnh……không có vấn đề lớn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Tác dụng thanh lọc của Minashigo là sao？ Chiến Thần không phải con người nên hiểu、 nhưng Minashigo sao lại bình thường？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hii,-300,-220,0.8,0.5,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,300,-220,0.8,0.5,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Có lẽ nên gọi là ‘tài năng của cỏ dại’ nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hii,-300,-220,0.8,0,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Cỏ dại……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Mọc ở bất cứ nơi đâu、 bị giẫm đạp vẫn hồi sinh。Với khả năng thích ứng với môi trường、 trở thành cỏ dại。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0,,,,
+msg,0,<size=32>Minashigo cũng vậy、 chủ nhân của linh hồn anh hùng sinh ra trong mọi môi trường、 mang bi kịch bị chà đạp、 trở thành tồn tại gọi là Minashigo。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:008,rei,300,-220,0.8,0,,,,
+msg,0,<size=32>Linh hồn được mài sắc như thanh kiếm、 năng lực thân thể vượt quá giới hạn của con người。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hii,-300,-220,0.8,0,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Chúng ta mạnh lên tương ứng với nỗi buồn mang trên vai nhỉ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Ừ……và tác dụng thanh lọc của Minashigo cũng là một trong những khả năng thích ứng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0,,,,
+msg,0,<size=32>Linh hồn anh hùng thích ứng với độc để xua tan nỗi buồn。Và luôn luôn thanh lọc đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:000,mid,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0.5,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Ồ……tôi tưởng nhờ huấn luyện mà cơ thể kháng độc tốt、 nhưng Jeanne và mọi người cũng có sức mạnh như vậy à……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:001,mid,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Tuy nhiên、 bất cứ điều gì cũng có giới hạn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:003,mid,-300,-220,0.8,0,,,,
+msg,0,<size=32>Nhiều Minashigo có làn da đến dao gỉ cũng không xước nổi……nhưng trước lưỡi dao của Chiến Thần thì nó cũng sẽ bị cắt đứt。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Lại nữ</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>人を鉄の女みたいに……JeanneもHikoも、 触るともちもちしてて気持ちいわよ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>弾性を保持したまま進化しているのですよ。 肉が鋼鉄のような硬度に達したら、内臓が動かなくなりますよ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>ふーん……まあ、ミナシゴがどれだけ凄いかはよくわかったわ</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:005,mid,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Alice……Midwayは警告しているのです。 砂漠の中心部に近づくほど、有毒物質の濃度が高くなっていますよ</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Cảm giác ngột ngạt này、 hóa ra sẽ còn mạnh mẽ hơn nữa đây。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:010,mid,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Midway là thiên tài nên chẳng sao、 nhưng những người như Alice phải chuẩn bị tinh thần cho việc huấn luyện Su tương xứng đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Cái thái độ làm người ta khó chịu thế nhỉ？ Midway。。。mày mà nói quá ba chữ là không yên với tao đâu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:009,mid,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+shake,0.2,5,10,10,mid,
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+bg,adv/image/ef/black.jpg,1,255
+name,
+msg,0,
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Tuân lệnh。。。vậy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

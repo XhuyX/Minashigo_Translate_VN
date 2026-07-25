@@ -1,0 +1,388 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg0300101.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_001.mp3,0
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,hii1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,0,0,0,0,,,,
+imgconf,hii,hii1,20,-780,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Haa。。。đói bụng quá。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2,,
+name,
+endwait
+
+msg,0,<size=32>Đã ba mươi phút rồi chẳng ăn gì cả。。。Chết mất、 kiểu này。。。Aa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Muốn ăn cơm nắm quá。。。Mặn mà、 ăn vào là khỏe ngay。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Không nhớ nổi đã ăn khi nào và ở đâu、 nhưng chính lúc này đây、 có lẽ tôi mới nhớ lại được。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Nhưng bây giờ thì、 kể cả món tôi ghét cũng được。。。Hot dog、 gà rán。。。Chuối khỉ cũng được。。。Có thứ gì để ăn thì –</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,daf1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:002,daf,0,0,0,0,,,,
+imgconf,daf,daf1,50,-830,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Của cậu đây。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:000,daf,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:005,hii,-400,-220,0.8,0.5,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Á ư！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,-400,-220,0.8,0,,,,
+msg,0,<size=32>。。。Hả？ B、 bánh mì？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:002,daf,300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Phụt cười、 không ăn à？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hii,-400,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>C-cái đó、 còn cô thì。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:000,daf,300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Tôi cũng giống cậu thôi。。。Một nô lệ bị con người lừa gạt、 bị Gigant Machia mua lại。。。Tên là Da Fune。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,-400,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Da Fune。。。-chan？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:002,daf,300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Đám nô lệ quanh đây đều đã được cậu giải phóng cả、 nhưng tôi muốn nói lời cảm ơn nên đã quay lại đấy。。。Nhà vô địch。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:005,hii,-400,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Cô biết tôi à。。。À không、 quan trọng hơn là！ Mọi người、 đã chạy thoát được rồi sao！？ Thế còn cô tại sao lại –！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:004,daf,300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Suỵt。。。Ăn cái đó đi、 rồi trấn tĩnh lại đã。Mấy đứa từng là nô lệ、 đều vô sự hết。。。Chỉ có chúng ta trong nhà tù thôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:000,hii,-400,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>V-vậy à。。。Tốt quá。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:006,daf,300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Nhưng。。。nếu không có cậu、 thì không thể bảo vệ mọi người khỏi Gigant Machia。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:001,daf,300,-220,0.8,0,,,,
+msg,0,<size=32>Vậy nên、 tôi đã quay lại để giúp cậu。Với tư cách ứng cử viên Minashigo no Yuusha、 cậu là người mà Machia đã ám ảnh –</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hii,-400,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Minashigo no Yuusha。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:000,daf,300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Ừ。。。Và được nhìn thấy tận mắt thế này、 tôi cũng đã tin chắc。。。Cậu、 có tố chất của Minashigo no Yuusha。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hii,-400,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>– Không thể đâu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:003,daf,300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>。。。Hả？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hii,-400,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Anh hùng ấy à。。。là người mang đến hy vọng cho mọi người phải không？ Là người mà mọi người đều bảo là tuyệt vời、 đúng chứ。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:007,hii,-400,-220,0.8,0,,,,
+msg,0,<size=32>Nếu biết tôi là nhà vô địch、 thì cô đã từng nghe rồi chứ？ Tôi đã、 'giết chết em gái mình'。。。Tôi không thể nào thành anh hùng được đâu。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:001,daf,300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>。。。Hiko không làm gì sai cả。Vì ở đây、 nếu không giết đối phương、 thì mình sẽ bị giết mất。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:003,daf,300,-220,0.8,0,,,,
+msg,0,<size=32>Xin cậu、 đừng tự trách mình nữa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hii,-400,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Không được đâu、 chuyện đó。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Tôi có người muốn xin lỗi。。。đó là em gái mình。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Không biết tên、 cũng chưa từng ở bên nhau。Nhưng dù vậy、 tôi biết em ấy giống tôi。。。Đứa bé đó –</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:006,daf,300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>。。。Có lỗi là、 Machia đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:004,daf,300,-220,0.8,0,,,,
+msg,0,<size=32>Nó biết em ấy là 'sinh vật giống' cậu、 rồi dàn xếp trận đấu giữa nhà vô địch và cô gái ấy。。。！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,-400,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Hả。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:006,daf,300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Máu và bất hạnh đổ ra trên chiến trường sẽ dẫn dắt Minashigo trở thành tồn tại mạnh mẽ hơn。Nhưng nếu trái tim tan vỡ và nhiễm phải sự ô uế。。。thì sức mạnh ấy sẽ tổn hại rất lớn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Ma vương、 đang cố bắt Minashigo chịu bất hạnh để khiến chúng 'tuyệt vọng'。Nhưng cậu、 đã trở thành anh hùng với nỗi buồn và lòng thù hận mãnh liệt ấy làm sức mạnh。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:001,daf,300,-220,0.8,0,,,,
+msg,0,<size=32>Trên đời này không có sự ngẫu nhiên。。。Mọi việc、 đều mang một ý nghĩa lớn lao。Có lẽ cậu có người phải xin lỗi、 nhưng mà –</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:002,daf,300,-220,0.8,0,,,,
+msg,0,<size=32>– Vị anh hùng tên là cậu、 là do 'em gái cậu nuôi dưỡng'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:005,hii,-400,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Là。。。đứa bé đó đã nuôi tôi。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:000,daf,300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>。。。Cuối cùng cũng chịu ngước mặt lên rồi nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hii,-400,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>。。。Ừ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:006,daf,300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Hãy nhớ điều này。。。Cậu có căn cứ để đạt đến cảnh giới Yuusha。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:001,daf,300,-220,0.8,0,,,,
+msg,0,<size=32>Người sở hữu 'chủng anh hùng' quý hiếm trong bộ tộc thiểu số huyền ảo 'Ookamuzumi'。Dòng máu ấy、 được cho là mang trong mình sức mạnh của 'thần linh' từ thế giới khác。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:002,daf,300,-220,0.8,0,,,,
+msg,0,<size=32>Sở hữu linh hồn của anh hùng trong các anh hùng、 một tồn tại có tố chất mạnh nhất thế giới này。Đó chính là cậu。。。Hiko Godbirth đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,-400,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Sao mà。。。Da Fune-chan lại biết những chuyện đó。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:001,daf,300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Là để tìm kiếm Minashigo no Yuusha、 và giúp đỡ trên con đường ấy。Suốt mười năm、 tôi đã sống chỉ vì điều đó thôi。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:000,daf,300,-220,0.8,0,,,,
+msg,0,<size=32>Hãy đứng lên đi。。。Nhà vô địch。Hẳn cậu có 'người muốn xin lỗi' đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:004,hii,-400,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>。。。Gigant Machia。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:004,daf,300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Ma vương Gigant Machia đã làm tổn thương mọi người。Hiko、 cậu hãy đánh bại nó đi。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:006,daf,300,-220,0.8,0,,,,
+msg,0,<size=32>Nhưng、 đừng để lòng thù hận nhấn chìm。。。Hãy làm sáng lên linh hồn cao quý đó。。。Và trở thành Yuusha nhé。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,-400,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Da Fune-chan。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:001,daf,300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Sắp tới、 một Minashigo có sức mạnh lớn sẽ đến giúp。Nên、 nhiệm vụ của tôi đến đây là hết。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:002,daf,300,-220,0.8,0,,,,
+msg,0,<size=32>Black Knight của Minashigo…… nàng thánh nữ được ca tụng của Vương quốc Hoa、 Jeanne Deadking Mason、 sẽ phá vỡ chiếc lồng này――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:005,hii,-400,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>――Jeanne ư？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+bg,color_0_0_0,1,255
+endwait
+
+msg,0,<size=32>………………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

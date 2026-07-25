@@ -1,0 +1,601 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+stopbgm,,,,,,,,,,,
+fadeinblack,0,,,,,,,,,,
+bg,adv/image/bg/bg0600402.jpg,0,255
+endwait,,,,,,,,,,,
+fadeoutblack,1.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_001.mp3,0,
+endwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Ma vương……biến mất……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:006,joka,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Không……Chiến tranh Ngàn giới và dị giới của tôi、 đã hòa tan vào Akatsuki Gekkou này như một giấc mơ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:003,joka,0,-220,0.8,0,,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Cùng với Armageddon giám sát、 những cái bóng đó、 dù ở đâu cũng nhìn chúng ta nhỉ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:000,joka,0,-220,0.8,0,,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Nhưng、 chúng ta đã kiếm được một chút thời gian。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:002,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Cảm ơn chị、 Joka-san……đã cứu em。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hiko,0,-220,0.8,0,,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Nhưng、 ngay cả chị Joka cũng đến Akatsuki Gekkou、 thực sự ổn sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:006,joka,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Tôi không có tư cách để đối diện với bản thân……Can thiệp sẽ tiêu hao lượng sức mạnh khổng lồ khiến tôi không thể động đậy một thời gian。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:004,joka,0,-220,0.8,0,,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Nhưng、 đây là tình huống khẩn cấp……Hơn nữa、 tổ của Chiến tranh Ngàn giới vốn dĩ là dị giới của tôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:001,joka,0,-220,0.8,0,,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Nhờ xuất hiện trước mọi người thông qua sức mạnh của 'Giấc mơ'、 bây giờ tôi mới chịu đựng được。Tôi không thể vung ra sức mạnh quá lớn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>……Em không hiểu lắm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:003,joka,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Tôi biến một phần sức mạnh thành phân thân、 duy trì bên cạnh Hiko-kun đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Sức mạnh ở trạng thái này chỉ bằng khoảng một phần ba ban đầu。Chỉ có sức mạnh đủ để kiềm chế Chiến tranh Ngàn giới、 một tồn tại tương tự。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:007,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Ra、 vậy……thế thì、 việc chữa trị cho Số 999-chan……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:006,joka,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>……Tôi không ngờ đứa bé này lại đi đến tận Akatsuki Gekkou。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,999go2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:007,999go1,0,0,0,0,,,,
+imgconf,999go1,999go2,0,-730,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:001,joka,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Có vẻ mất máu quá nhiều nên ngất đi。Di vật cấm kỵ……vũ khí mang lời nguyền mạnh mẽ、 đã cản trở sự tái sinh。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:004,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Làm ơn、 Số 999-chan……！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,999go2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:009,999go1,0,0,0,0,,,,
+imgconf,999go1,999go2,0,-930,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>——……Tôi nghĩ、 không được đâu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:006,999go1,0,0,0,0,,,,
+imgconf,999go1,999go2,0,-730,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Tử thần vượt không gian……Guru、 là tồn tại gặt hái những Minashigo có tư cách anh hùng、 người ta nói thế……Vết thương này、 làm tổn thương đến linh hồn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:006,joka,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Chiến thần có tài năng săn Minashigo……vết thương do con quỷ đó gây ra、 với tôi bây giờ không thể chữa trị、 cũng không thể đưa cô ấy ra khỏi nơi này。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Sao lại……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:003,joka,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Có một cách để câu thêm một chút thời gian。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:005,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Phải làm sao！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:005,joka,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Hãy bình tĩnh……nếu mất máu、 thì truyền máu。Dù vậy、 với vết thương này cũng chỉ kéo dài sự sống một chút thôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Máu của em……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hiko,300,-220,0.8,0.5,,,
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:001,joka,-300,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Đây là chiến trường……truyền máu sẽ dùng nhiều máu của bạn。Trước trận quyết chiến với quỷ、 bạn phải chuẩn bị tinh thần cho nguy hiểm tương ứng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:004,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Em sẽ làm……ngay từ đầu không có lựa chọn nào khác ngoài làm。Chỉ cần máu của em có thể dùng được là tốt rồi……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:000,joka,-300,-220,0.8,0,,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>……Tôi là Thần binh đã tu luyện mọi thuật。Về phẫu thuật và sự tương thích máu của Số 999-san cũng không có gì lo lắng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:002,joka,-300,-220,0.8,0,,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Bản sao của dòng Yuusha này、 giống như Alice-san、 đã được truyền máu của Hiko-kun và tương thích。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Máu của em……cho Số 999-chan……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:001,joka,-300,-220,0.8,0,,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Trước đây、 Gigant Machia và Yuga từng có quan hệ hợp tác、 những Minashigo xuất sắc ở đấu trường đã được đưa vào bệnh viện。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:004,joka,-300,-220,0.8,0,,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Trong quá trình đó、 Yuga đã có được 'Máu Ookamuzumi' của cô。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Nhóm máu mang tư cách anh hùng đó được gọi là 'Chủng anh hùng'、 đã 'hoàn thành' Alice-san và Số 999-san。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Vậy thì……em và Số 999-chan、 cùng Alice、 là……chị em của em sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:002,joka,-300,-220,0.8,0,,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Nếu coi máu là gia đình、 thì cũng có cách nhìn như vậy。Và、 trái tim của nhau、 bây giờ cũng có thể gọi là gia đình nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,999go2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:005,999go1,0,0,0,0,,,,
+imgconf,999go1,999go2,0,-930,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>…………！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hiko,300,-220,0.8,0.5,,,
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:004,joka,-300,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Không có thời gian……tôi sẽ bắt đầu phẫu thuật ngay——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Sống nhé……Số 999-chan……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,hiko2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:000,hiko1,0,0,0,0,,,,
+imgconf,hiko1,hiko2,20,-780,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Em sẽ……lại chia máu cho em ấy、 nếu em ấy không chê máu của em、 thì bao nhiêu cũng được……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:002,hiko1,0,0,0,0,,,,
+imgconf,hiko1,hiko2,20,-980,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Em và em ấy、 thì ra là chị em đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Vì vậy……——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+bg,color_0_0_0,1,255
+endwait,
+
+playse,adv/sound/se/heart_1.mp3,
+endwait,,,,,
+
+wait,0.3
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,999go2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:006,999go1,0,0,0,0,,,,
+imgconf,999go1,999go2,0,-730,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>——……đồ ngốc。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+name,
+msg,0,<size=32>………………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+bg,adv/image/bg/bg0600402.jpg,1.0,255
+endwait,,,,,
+
+playbgm,adv/sound/bgm/bgm_004.mp3,0
+endwait,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:006,joka,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>——Tình trạng của Số 999-san đã ổn định。Phần còn lại phụ thuộc vào việc nhanh chóng kết thúc cuộc chiến như thế nào。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:004,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Vâng……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:004,hiko,300,-220,0.8,0.5,,,
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:004,joka,-300,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Để vận chuyển đến cơ sở của Yuga、 chỉ còn cách hoàn thành thử thách anh hùng。Và、 đánh bại Chiến thần đã gây ra vết thương đó cho cô ấy、 trừ khử oán niệm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>——……Ogre。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,hiko2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:010,hiko1,0,0,0,0,,,,
+imgconf,hiko1,hiko2,20,-780,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Em……sẽ 'giết lần nữa' đứa bé đó sao……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hiko,300,-220,0.8,0.5,,,
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:003,joka,-300,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>……Có phải chị đã nhìn thấy thứ gì đó trong 'Chiến tranh Tiên giới' không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:006,joka,-300,-220,0.8,0,,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Đó đúng là một bi kịch đủ sức làm xáo động tâm trí mà……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:004,joka,-300,-220,0.8,0,,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Nhưng hãy chuẩn bị tinh thần…… Nếu không thể đánh bại Tử thần、 thì cả chị lẫn Số 999 đều khó lòng giữ được mạng sống。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,hiko2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:009,hiko1,0,0,0,0,,,,
+imgconf,hiko1,hiko2,20,-780,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>……ッ</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:009,hiko,300,-220,0.8,0.5,,,
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:001,joka,-300,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Từ bây giờ、 tôi sẽ thu hẹp kết giới đã giăng khắp khu vực này、 để chỉ bảo vệ riêng Số 999。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Vậy ra trước giờ Ma dân không xuất hiện là nhờ kết giới đó à？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:000,joka,-300,-220,0.8,0,,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Với phạm vi rộng thì nó chỉ có thể câu kéo thời gian、 nhưng nếu chỉ bảo vệ Số 999 thì sẽ trụ được vài giờ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:001,joka,-300,-220,0.8,0,,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Và ngay gần đây hẳn có người sở hữu Tư cách cuối cùng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:004,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Là Suカイ…… nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:004,joka,-300,-220,0.8,0,,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Đúng vậy…… Nếu chị có được Tư cách Dũng sĩ、 thì Akatsuki Gekkou sẽ dẫn chị xuống tầng sâu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:004,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Ogre đã nói là sẽ đợi ở Akatsuki Gekkou。Chắc chắn mọi chuyện sẽ kết thúc ở đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:001,joka,-300,-220,0.8,0,,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>……Dù là lời sáo rỗng、 nhưng xin hãy giữ vận may chiến trận。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:002,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Vâng！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,hiko2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:004,hiko1,0,0,0,0,,,,
+imgconf,hiko1,hiko2,20,-980,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+//【ヒーコ】//04_目元CT
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Em đi đây……Suカイ！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+playse,adv/sound/se/step_1.mp3,
+endwait,,,,,
+
+name,
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+fadeinblack,0.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+spriteoff,all,0.5,,,,,,,,,
+endwait,,,,,,,,,,,
+bgoff,1.0,,,,,,,,,,
+endwait,,,,,,,,,,,

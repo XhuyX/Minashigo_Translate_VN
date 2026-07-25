@@ -1,0 +1,223 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg0100102.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_018.mp3,0
+endwait
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:006,mid,-300,-220,0.8,0.5,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0.5,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Jeanne thế nào rồi？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:006,mid,-300,-220,0.8,0,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Vẫn ổn ạ。Có lẽ cô ấy chỉ đang kiệt sức sau khi tiêu hao quá nhiều ma lực thôi ạ。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Vậy sao。。。Vậy thì hãy để cô ấy nghỉ ngơi thêm chút nữa。Luôn cảnh giác với lũ yêu ma xâm nhập nhé。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:000,mid,-300,-220,0.8,0,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Rõ ạ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+spriteoff,mid,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,-300,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Này、 cái 'Ánh sáng đỏ' mà Ma Vương dùng lúc nãy ấy。Đó là 'Mạn Đà La' mà Jeanne phải phá hủy sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Ừm。。。Alice cũng là một ứng cử viên Anh Hùng。。。nên biết điều đó là phải。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+bg,color_0_0_0,1,255
+playbgm,adv/sound/bgm/bgm_009.mp3,0
+endwait
+
+bg,adv/image/bg/bg5000306.jpg,1,255
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Mạn Đà La của Chú Tâm' — đó là dấu ấn của Luyện Ngục、 không rõ nó ra đời từ khi nào。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Khi thứ đó hiện hữu trên bầu trời、 'Chiến trường Thất bại' từ dị giới sẽ giáng xuống。Những linh hồn yếu đuối sẽ mục ruỗng、 biến dạng trong 'Mạn Đà La của Chú Tâm' — trở thành yêu ma。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Yêu ma sẽ phun trào từ vô số 'Thế giới Ảo ảnh' lan tỏa khắp vũ trụ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Nếu không phá hủy 'Mạn Đà La của Chú Tâm'、 quân địch sẽ tăng lên vô hạn、 và tương lai của Niết Bàn sẽ bị cướp đoạt bởi cư dân Luyện Ngục。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+bg,color_0_0_0,0.5,255
+endwait
+
+bg,adv/image/bg/bg0100102.jpg,1,255
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:005,arice,-300,-220,0.8,0.5,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Thì ra yêu ma là từ cái dấu ấn đó mà chui ra。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Jeanne được công nhận là Thánh Nữ、 là vì nỗi sợ 'Mạn Đà La của Chú Tâm' đã khắc sâu vào tâm trí mọi người。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:006,arice,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Cô ấy đã gánh vác。。。sự kỳ vọng đó。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>……！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:006,arice,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Cô ấy đã sợ hãi、 đã trải qua những chuyện buồn。。。trở nên cô độc。。。Vậy mà cuối cùng cũng đến được San San Viên này。。。—</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Jeanne đã phải đến tận nơi này、 nơi chứa đựng bao nỗi buồn、 vì mọi người。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Sức mạnh 'Thánh Ngôn' của Jeanne là không thể thiếu để đánh bại tai họa。Dù ta mang tình yêu thương của người mẹ、 nhưng không thể bỏ qua bổn phận của người bảo vệ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0,,,,
+msg,0,<size=32>Con bé phải đứng lên。。。Những đứa trẻ mồ côi。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Nếu đã có vẻ mặt như vậy、 thì hãy nói là sẽ cùng nhau cố gắng đi chứ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Hãy khen ngợi Jeanne nhiều hơn vì cô ấy đang cố gắng。Hãy cổ vũ và ở bên cạnh cô ấy đi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:006,arice,-300,-220,0.8,0,,,,
+msg,0,<size=32>Cùng nhau chiến đấu — đó chẳng phải là gia đình sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:002,rei,300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>— Ừm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,300,-220,0.8,0,,,,
+msg,0,<size=32>Ta không nên mang tình cảm của người làm cha mẹ cho định mệnh mà con bé phải vượt qua、 chỉ xem con bé như quân bài cuối cùng cho một tương lai hạn hẹp。。。Ta đã rút lui —</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,300,-220,0.8,0,,,,
+msg,0,<size=32>Có lẽ ta đã xa rời bản chất con người quá nhiều。Chỉ đơn thuần đẩy con bé ra xa thì chẳng khác nào không làm gì cả。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Con không có ý nói điều đó đâu。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,-300,-220,0.8,0,,,,
+msg,0,<size=32>Jeanne gọi Reishiki 'Mẹ' đấy。Vì vậy、 khi mẹ có vẻ mặt như vậy、 hãy ở bên cạnh con bé đi chứ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:002,rei,300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>。。。Ừm、 chúng ta đi đến chỗ con bé thôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+bg,color_0_0_0,1,255
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>— Cho đến khi con bé ngẩng đầu lên lần nữa、 thanh kiếm của ta sẽ là Thiên Nham Thần Đạo、 che chở cho con bé khỏi mọi điềm gở。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

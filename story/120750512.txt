@@ -1,0 +1,475 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+stopbgm,,,,,,,,,,,
+fadeinblack,0,,,,,,,,,,
+bg,adv/image/bg/bg0000705.jpg,0,,,,,,,,
+endwait,,,,,,,,,,,
+fadeoutblack,1.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_038.mp3,0,
+endwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu207505_02_01.mp3
+msg,1,<size=32>—Bộ não bị luộc chín trong bồn tắm nóng、 như thể đang cố trốn tránh thực tại、 trở nên buông xuôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu207505_02_02.mp3
+msg,1,<size=32>—Kết hôn với Kuro-kun yêu dấu và có thể cùng nhau trải qua đêm tối thật là hạnh phúc ♡ Em ước gì khoảng thời gian này sẽ kéo dài mãi mãi mãi ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu207505_02_03.mp3
+msg,1,<size=32>—Với tư cách là một người vợ、 em đã phục vụ Kuro-kun và làm cho anh ấy cảm thấy thật thoải mái。Anh ấy đã vui vẻ、 thậm chí còn cảm ơn em nữa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu207505_02_04.mp3
+msg,1,<size=32>—Không chỉ vậy、 em còn đòi hỏi được cho vào trong、 và anh ấy đương nhiên đã gật đầu đồng ý…… Quả nhiên、 Kuro-kun thật dịu dàng ♡ Người chồng lý tưởng ♡ Em yêu anh ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/207505/atlas/stand_b,body:007,tou,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Toutaku</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu207505_02_05.mp3
+msg,1,<size=32>—Này、 Kuro-kun…… Em、 em thật vui vì đã trở thành vợ của Kuro-kun……♡ Em đã mắng anh rất nhiều…… nhưng tất cả những lời đó đều là dối trá……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/207505/atlas/stand_b,body:002,tou,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu207505_02_06.mp3
+msg,1,<size=32>—Em hoàn toàn không nghĩ anh là một thằng khốn…… Bởi vì nếu nghĩ vậy、 em đã không muốn có con của anh……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/207505/atlas/stand_b,body:009,tou,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu207505_02_07.mp3
+msg,1,<size=32>—Bây giờ cũng vậy…… Em đang tưởng tượng Kuro-kun sẽ đổ tinh dịch vào người mình、 và tử cung của em đang co thắt dữ dội……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/207505/atlas/stand_b,body:002,tou,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu207505_02_08.mp3
+msg,1,<size=32>—Em muốn anh sớm cho dương vật tuyệt vời của chồng vào trong…… Em chỉ toàn nghĩ đến những chuyện đó thôi……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/207505/atlas/stand_b,body:007,tou,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu207505_02_09.mp3
+msg,1,<size=32>—Vì vậy、 Kuro-kun…… Em có thể xin anh được không……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Toutaku</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu207505_02_10.mp3
+msg,1,<size=32>—Hãy yêu thương thật nhiều người vợ yêu anh……♡ Hehe……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+stopbgm,0.5,,,,,,,,,,
+endwait
+name,
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+endwait
+sprite,adv/image/character/207505/image/201.jpg,still1,0,0,1,0.5
+endwait,
+playbgm,/adv/sound/bgm/bgm_020.mp3,0,
+endwait,,,,,,,,,,,
+name,<size=32>Toutaku</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu207505_02_11.mp3
+msg,1,<size=32>À、 ừm……♡ Anh này、 Kuro-kun……♡ Anh cứ sờ ngực em mãi thôi……♡ Aaaan……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_12.mp3
+msg,1,<size=32>Anh cứ mải mê、 xoa xoa、 xoa xoa…… Nn……♡ Anh thích ngực em đến vậy sao……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_13.mp3
+msg,1,<size=32>……Hehe……Vậy sao……♡ Anh thích nó……♡ Em rất vui khi Kuro-kun có cảm giác đó với em……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_14.mp3
+msg,1,<size=32>Em cũng vậy……Nn、 haa……♡ Em rất thích được Kuro-kun xoa ngực……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_15.mp3
+msg,1,<size=32>Nhưng mà này……A、 ừm……♡ Âm hộ của em……đang rất ngứa……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_16.mp3
+msg,1,<size=32>Vì vậy、 anh ơi……♡ Ha、 nn……♡ Làm ơn đi、 Kuro-kun……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_17.mp3
+msg,1,<size=32>Em muốn anh lấp đầy âm hộ của em……bằng anh、 người em yêu……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/207505/image/203.jpg,still3,0,0,1,0.5
+endwait,
+spriteoff,still1,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_02_18.mp3
+msg,1,<size=32>Á、 ừm……♡ Ha、 fu……♡ A、 aaa……♡ Sắp ra rồi……♡ A、 fa……♡ Em sắp ra rồi、 Kuro-kun……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_19.mp3
+msg,1,<size=32>Dương vật to lớn và đẹp trai của chồng……♡ Nn、 fuu……♡ Nó đang xâm nhập sâu vào trong người vợ……♡ Aa……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/202.jpg,still2,0,0,1,0.5
+endwait,
+spriteoff,still3,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_02_20.mp3
+msg,1,<size=32>Cứ thế、 ôm chặt lấy……♡ Nn……♡ Lấp đầy nó đi、 Kuro-kun……♡ Đến tận cùng、 tất cả……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_21.mp3
+msg,1,<size=32>Bằng người chồng yêu dấu…… A、 fu……♡ Hãy lấp đầy cơ thể em đi……♡ Nn、 a……♡ Fu、 a、 aaa……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+flash,255,255,255,1,0.3,0.5
+endwait
+playse,/adv/sound/se/heart_1.mp3
+endwait
+sprite,adv/image/character/207505/image/203.jpg,still3,0,0,1,0.5
+endwait,
+spriteoff,still2,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_02_22.mp3
+msg,1,<size=32>Nya、 a、 a……っ、 ku、 nnnn……♡ A、 nah……♡ Ha……♡ Ha……♡ Ha……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/202.jpg,still2,0,0,1,0.5
+endwait,
+spriteoff,still3,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_02_23.mp3
+msg,1,<size=32>E、 ehe……♡ Ehehe……♡ Tử cung của em、 đã bị anh mút……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_24.mp3
+msg,1,<size=32>Dương vật của Kuro-kun đang lấp đầy kín mít bên trong em……♡ Em thật sự thích cảm giác này……♡ A、 kuuuun♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/203.jpg,still3,0,0,1,0.5
+endwait,
+spriteoff,still2,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_02_25.mp3
+msg,1,<size=32>A、 fa♡ Hi a♡ Nya♡ A、 nn、 kyuuuu♡ Bìa bìa、 a♡ Cọ xát、 cọ xát đi♡ Nn uuuuu♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_26.mp3
+msg,1,<size=32>Fu a、 hi u♡ A、 nn u♡ A、 fa♡ Hi a、 aa♡ Ngực、 nhào nặn đi♡ A♡ Vừa đẩy vừa xoa ngực……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_27.mp3
+msg,1,<size=32>Ngực và âm hộ♡ A fu♡ Hi a♡ Cả hai cùng được làm cho sung sướng……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_28.mp3
+msg,1,<size=32>Fu a♡ Hi uuuuu♡ A♡ Nn ku♡ Fu a、 a♡ Hi uuuuu♡ Đang đẩy……♡ A♡ Dương vật、 vào phòng em bé rồi♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_29.mp3
+msg,1,<size=32>Nó bị đẩy xuống và nhấc lên♡ Ha hyu♡ Hi a♡ Đúng rồi、 em cảm thấy nó lắm、 Kuro-kun♡ A fu♡ Hi nya♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_30.mp3
+msg,1,<size=32>Cảm giác sung sướng dâng lên thật nhanh♡ Ha♡ Nya♡ Thêm nữa、 em♡ A♡ Em phát điên rồi♡ Kyuuuuu♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/205.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still3,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_02_31.mp3
+msg,1,<size=32>Ha hyu♡ I uuuuuu♡ A♡ Fu a♡ Hi aaaaaa♡ Gu、 guri guri♡ Âm hộ của em đang bị khuấy đảo♡ Aaa♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_32.mp3
+msg,1,<size=32>Ngực cũng đang chuyển động theo♡ Ha hyu♡ I u♡ Đang bị nhào nặn mạnh♡ Nắm chặt lại đi♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_33.mp3
+msg,1,<size=32>Cả hai đều ổn♡ A♡ Hi a♡ Thật là sung sướng♡ Bị Kuro-kun trêu chọc và bị anh đẩy vào♡ Em sung sướng lắm♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_34.mp3
+msg,1,<size=32>Vì vậy、 hãy làm thêm nữa đi♡ Ha hyu♡ E u♡ Âm hộ và ngực、 thêm nữa đi♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_35.mp3
+msg,1,<size=32>Theo cách Kuro-kun thích♡ Nya♡ Hi hyu♡ Hãy làm người vợ này phát điên lên đi♡ Aaa♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/204.jpg,still4,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_02_36.mp3
+msg,1,<size=32>Nya♡ Fu aaa♡ A♡ Hi a♡ A hi♡ A♡ Aaa♡ Ku、 Kuro-kun、 tuyệt quá♡ A♡ Tận sâu bên trong、 đang rung động dữ dội♡ Hi uuuu♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_37.mp3
+msg,1,<size=32>Tử cung đang rung động♡ Ha fu♡ I u♡ Dương vật quá mãnh liệt♡ Trứng của em bé đang thức giấc rồi♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_38.mp3
+msg,1,<size=32>Nếu anh xuất vào trong em lúc này、 em chắc chắn sẽ có thai♡ Nya♡ Hi hyu♡ Em biết mà、 em biết♡ Bản năng của người vợ nói với em như vậy đó♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_39.mp3
+msg,1,<size=32>Nhưng mà、 em hoàn toàn ổn♡ Ha fu♡ I a♡ Nếu là con của Kuro-kun、 em muốn sinh bao nhiêu cũng được♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_40.mp3
+msg,1,<size=32>Bởi vì em yêu anh♡ A♡ Em yêu anh♡ Em yêu anh♡ Đó cũng là nghĩa vụ của người vợ、 Kuro-kun♡ Fu aaa♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/205.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still4,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_02_41.mp3
+msg,1,<size=32>I a♡ Kyuuuuun♡ A♡ Fu a♡ A♡ Aaa♡ Ku、 Kuro-kun、 anh nhanh hơn rồi♡ Anh đang cố gắng hết sức♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_42.mp3
+msg,1,<size=32>Nn、 kuuuuu♡ Ngực、 mạnh bạo lên đi♡ Mạnh quá♡ A♡ Em sẽ vỡ mất、 Kuro-kun♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_43.mp3
+msg,1,<size=32>A hyu♡ Hi u♡ A♡ Nya♡ A hi♡ A♡ Aaa♡ Thô bạo、 nhào nặn đi♡ Zuko zuko♡ He u♡ I u♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_44.mp3
+msg,1,<size=32>Cái này、 quá tuyệt♡ A♡ Nya♡ Đầu óc em trống rỗng rồi♡ Sung sướng đến mức phát điên lên được♡ Nyaaaa♡ Aaa♡ Aaa♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/204.jpg,still4,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_02_45.mp3
+msg,1,<size=32>Fu hya♡ He uuuu♡ A♡ Nya♡ A♡ Aaa♡ Ku、 sắp ra rồi♡ A♡ Nya♡ Sắp ra rồi♡ Hi a♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_46.mp3
+msg,1,<size=32>Ngực và âm hộ của người vợ♡ Fu hya♡ He u♡ Được yêu thương thật nhiều、 a♡ Em sẽ sung sướng nhất♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_47.mp3
+msg,1,<size=32>Nya♡ Hi a♡ Fu a♡ A♡ Nyaaaa♡ Kuuuuu♡ Ku、 Kuro-kun、 anh cũng sắp ra phải không？ A♡ Anh sắp ra rồi、 đúng không？ Phải không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_48.mp3
+msg,1,<size=32>Chỗ đó、 tinh dịch♡ A♡ Nó đang dâng lên♡ Vì là người chồng con yêu quý、 con biết mà♡ Ưm♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_49.mp3
+msg,1,<size=32>Được rồi、 vào đi♡ Phạ♡ Hêu♡ Tất cả vào trong♡ Hãy để con dâu mang thai tinh dịch、 ra hết đi nào♡ Aaaa♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_50.mp3
+msg,1,<size=32>A♡ Hiuuuuu♡ A♡ Nà♡ Faaaaaa♡ Gon gon♡ Gochu gochu♡ Âm hộ、 siết chặt♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_51.mp3
+msg,1,<size=32>Hia♡ Iu♡ A♡ Nà♡ A♡ A♡ Heuuuu♡ G-gen ka♡ Kuro-kun、 con――n a♡ Aaaaaaaa♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+flash,255,255,255,4,0.3,1.0
+endwait
+playse,/adv/sound/se/heart_1.mp3
+endwait
+sprite,adv/image/character/207505/image/206.jpg,still6,0,0,1,0.5
+endwait,
+spriteoff,still4,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_02_52.mp3
+msg,1,<size=32>Fyaaaaaaaaaaaaaaaa♡♡♡ Nà、 a♡ Aaaaa♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu207505_02_53.mp3
+msg,1,<size=32>Hự、 hyuuuu……♡ Hấc、 hna……♡ Hấc、 haa……♡ T-trong này、 đang đầy lên……♡ Nguồn gốc của em bé……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_54.mp3
+msg,1,<size=32>Âm hộ của con dâu……♡ A、 pha……♡ Đang bị làm căng phồng bởi tinh dịch mang thai……♡ Ưm、 a……♡ Ưm ưm……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/207505/image/207.jpg,still7,0,0,1,0.5
+endwait,
+spriteoff,still6,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_02_55.mp3
+msg,1,<size=32>Hự……――Phuuuu……♡ Hấc、 phu ha……♡ Haa……♡ Đã、 đã ra rất nhiều……♡ Phù……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_56.mp3
+msg,1,<size=32>Tinh dịch để sinh sản……♡ Ưm……phù……♡ Để mang thai con dâu……♡ Aaa……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/207505/image/208.jpg,still8,0,0,1,0.5
+endwait,
+spriteoff,still7,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_02_57.mp3
+msg,1,<size=32>Phự、 ừm ưm……♡ A、 ừm……♡ Haaaa……♡ E、 ehehehe……hehe……♡ Con vui quá……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_58.mp3
+msg,1,<size=32>Nhiều đến mức không chứa hết được……♡ Haa……♡ Phù……♡ Nhận được rất nhiều、 tinh dịch……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_59.mp3
+msg,1,<size=32>Bởi vì、 đây là minh chứng cho việc con được chồng yêu quý…… Là thứ để tạo nên 'tương lai' với người con yêu♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_02_60.mp3
+msg,1,<size=32>Ước gì con của Kuro-kun……đã hình thành♡ Nếu chưa có……chúng ta hãy làm thật nhiều cho đến khi có nhé♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+bg,color_0_0_0,0,255
+endwait,,,,,,,,,,,
+spriteoff,all,1
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Toutaku</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu207505_02_61.mp3
+msg,1,<size=32>Con yêu Kuro-kun lắm……♡ Từ giờ về sau、 mãi mãi……mãi mãi……――♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+
+
+fadeinblack,0.5
+endwait
+name, 
+endwmsg, 
+spriteoff,all,0.5
+endwait
+bgoff,1.0
+stopbgm
+endwait

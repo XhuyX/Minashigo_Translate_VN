@@ -1,0 +1,689 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg5000602.jpg,0.255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_007.mp3,0
+endwait
+
+sprite,adv/image/character/world/image/001_cut2.jpg,mobcut1,0,0,1,0.5,,,
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_01.mp3,
+msg,1,<size=32>Mảnh vải bị xé toạc。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,mobcut1,0.5,
+endwait
+
+sprite,adv/image/character/world/image/001_cut1.jpg,mobcut2,0,0,1,0.5,,,
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_02.mp3,
+msg,1,<size=32>Trong đôi mắt nhuốm đầy tuyệt vọng của cô ấy、 tôi thấy những giọt lệ。Khối thịt khổng lồ đang rỉ ra thứ mồ hôi đục ngầu phía sâu bên trong。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,mobcut2,0.5,
+endwait
+
+spriteatlas,adv/image/character/303501/atlas/stand_a,body:000,hana,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>ハナゾク</size>,,,,,,,,,
+msg,0,<size=32>Hi、 a……aa、 a、 aaa……hi、 i</size>,,,,,,,,,
+playse,adv/sound/se/hanazoku.mp3,
+clickwait,,,,,,,,,,,
+
+anm,tint,hana,150_150_150,0.0001,0
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_03.mp3,
+msg,1,<size=32>--Từ miệng của con quái vật như voi、 những tiếng rên ngây ngất thoát ra。Một lượng lớn nước bọt đổ xuống như thác nước nhầy nhụa、 làm bẩn số 411。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_04.mp3,
+msg,1,<size=32>Khối thịt nhô lên hiện ra giữa hai chân yếu ớt của cô ấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,arice1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:006,arice,0,0,0,0,,,,
+imgconf,arice,arice1,40,-950,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_05.mp3,
+msg,1,<size=32>Không thể nào……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_06.mp3,
+msg,1,<size=32>Nè、 dừng lại đi……nếu làm 'chuyện đó' thì số 411 sẽ hỏng mất……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+shake,0.2,3,0,10,
+flash,130,30,30,2,0.2,0.5,
+playse,adv/sound/se/bone_1.mp3,
+wait,0.5,
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_07.mp3,
+msg,1,<size=32>Cố vươn tay、 xương vai đang bị giữ chặt đã trật khớp。Dù có cố gắng cất tiếng、 cổ đã bị siết chặt từ lúc nào。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+bg,adv/image/ef/blood_1.jpg,0.2,255
+playse,adv/sound/se/crush_1.mp3,
+endwait
+
+name,<size=32>４１１号</size>,,,,,,,,,
+msg,0,<size=32>――――――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_08.mp3,
+msg,1,<size=32>Tiếng thét của đứa bé ấy không thành lời、 nghe như âm thanh nôn mửa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+bg,color_0_0_0,0.5,255
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_09.mp3,
+msg,1,<size=32>Tiếng thịt xé toạc、 tiếng nội tạng bị nghiền nát lấn át đi giọng nói nhỏ bé ấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_10.mp3,
+msg,1,<size=32>Giết mày</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+flash,255,30,30,1,0.2,0.4,
+playse,adv/sound/se/repair_1.mp3,
+wait,0.3,
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_11.mp3,
+msg,1,<size=32>Đáp lại lời oán hận、 thịt rách nuốt máu、 xương trật khớp nối lại。Dù vậy、 cũng chỉ tiến thêm được một đầu ngón chân。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_12.mp3,
+msg,1,<size=32>Giết mày……vì tao sẽ giết mày……--</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_13.mp3,
+msg,1,<size=32>--Hãy làm với tao</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,me1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/303401/atlas/stand_a,body:000,me,0,0,0,0,,,,
+imgconf,me,me1,150,-400,,,0,2.0,2.0,0.5
+endwait
+
+name,
+msg,0,<size=32>…………。</size>,,,,,,,,,
+playse,adv/sound/se/mezoku.mp3,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,zetu1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/303601/atlas/stand_a,body:000,zetu,0,0,0,0,,,,
+imgconf,zetu,zetu1,0,-670,,,0,2.0,2.0,0.5
+endwait
+
+name,
+msg,0,<size=32>…。。。。</size>,,,,,,,,,
+playse,adv/sound/se/zetsuzoku.mp3,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+playse,adv/sound/se/izoku.mp3,
+spriteatlas,adv/image/character/303902/atlas/stand_a,body:000,izo,0,-220,0.8,0.5,,,,
+endwait
+
+wait,1.5,
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_14.mp3,
+msg,1,<size=32>Một mùi hôi thối nồng nặc。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+stopbgm,0.5,
+endwait
+
+playbgm,adv/sound/bgm/bgm_019.mp3,0
+sprite,adv/image/character/world/image/001.jpg,still1,0,0,1,1.0
+endwait,
+
+wait,1.0,
+
+sprite,adv/image/character/world/image/002.jpg,still2,0,0,1,0.1
+sprite,adv/image/ef/noise_t.png,noise,0,0,1,0.1
+playse,adv/sound/se/noise_1.mp3
+endwait
+
+spriteoff,noise,0.5
+endwait,,,,,,,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_15.mp3,
+msg,1,<size=32>i、 gi--a……go、 e……a……he……e……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_16.mp3,
+msg,1,<size=32>Có thứ gì đó xuyên thủng đầu tôi。Thứ gì từ tai lọt vào tan ra rồi chảy ra từ mũi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+sprite,adv/image/character/world/image/003.jpg,still3,0,0,1,0.5
+endwait,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_17.mp3,
+msg,1,<size=32>fu、 e、 a、 a、 a……a……a……i、 hi♪ nii♪ i♪ o、 no♪ o、 hee--♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_18.mp3,
+msg,1,<size=32>Từ sâu trong mũi、 thứ đắng chảy vào miệng。Thứ đắng ấy、 nếu ở đầu lưỡi lại có vị ngọt--</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_19.mp3,
+msg,1,<size=32>Sướng quá……？ A……ngọt……？ A、 sướng quá……sướng quá……a……n、 igh、 i♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_20.mp3,
+msg,1,<size=32>Muốn thứ ngọt hơn nữa、 tôi thè lưỡi ra。Hơi thở từ bụng dâng lên、 tôi phun nó ra cùng tiếng kêu kỳ quặc。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_21.mp3,
+msg,1,<size=32>Từ tai trái、 thứ lúc lắc chui vào、 sướng quá。Tiếng nước vang vọng trong đầu、 âm vật tôi ngứa ngáy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_22.mp3,
+msg,1,<size=32>u、 e……e、 gyu、 u、 nhi♪ igu、 u♪ fu♪ nfu♪ fu、 kuuuu♪ hi、 ku……♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_23.mp3,
+msg,1,<size=32>Nước tiểu rỉ ra。Bắn thành từng tia。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_24.mp3,
+msg,1,<size=32>Có、 thứ gì、 a……đang、 vào、 trong……a♪ Cùng một thứ、 đang vào……bốn trăm、 mười、 một---♪</size>,,,,,,,,,
+clickwait
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_25.mp3,
+msg,1,<size=32>Bị khuấy động trong đầu từ tai、 cảm giác thật tuyệt。Cảm giác sướng của 'ai đó trước mắt' kết nối vào trong đầu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_26.mp3,
+msg,1,<size=32>Con cặc đang cắm vào lồn trước mặt' chỉ bằng cảm giác、 đã kết nối vào 'trong não của tôi'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,,,,,,,,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_27.mp3,
+msg,1,<size=32>n、 i、 hi、 i、 a……aa♪ a♪ a♪ fa、 a、 aaaa♪ ojin、 po……hi、 giu♪</size>,,,,,,,,,
+clickwait
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_28.mp3,
+msg,1,<size=32>Con cặc cắm sâu vào khối thịt trước mặt。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_29.mp3,
+msg,1,<size=32>Có thứ gì đó trong đầu bị nghiền nát、 gốc đùi giật nảy。Trong đầu、 một vụ nổ sướng như đau đầu đang diễn ra。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,,,,,,,,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_30.mp3,
+msg,1,<size=32>a♪ a♪ a♪ a♪ i、 a、 aaaaa♪ ii♪ Nữa、 nghiền đi、 i♪ Con cặc、 i♪</size>,,,,,,,,,
+clickwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_31.mp3,
+msg,1,<size=32>Đang kết nối……uu♪ Đó♪ Ở đó、 của ai đó♪ Thịt♪ Con cặc♪ A♪ Trở nên、 giống nhau♪</size>,,,,,,,,,
+clickwait
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_32.mp3,
+msg,1,<size=32>Gochun gochun、 âm thanh như sắp chết vang lên từ phía trước。Khối thịt trước mặt bị phá hủy、 nảy lên、 làm con cặc sướng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_33.mp3,
+msg,1,<size=32>Trong tôi、 trong đầu、 sâu trong tai、 nơi suy nghĩ、 thứ lúc lắc、 con cặc……sức mạnh của ngài con cặc、 nhồi vào trong đầu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_34.mp3,
+msg,1,<size=32>Hơi thở ngừng lại、 một thứ sướng tê dại thấm dần。Vào thứ gì đó quan trọng của tôi……--a♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,,,,,,,,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_35.mp3,
+msg,1,<size=32>Ojinpo♪ n、 ge、 e……fuku、 u、 a、 a、 a、 jinpo♪ gimoji♪ hi、 nu……kimoji、 noo♪ gimoji♪</size>,,,,,,,,,
+clickwait
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_36.mp3,
+msg,1,<size=32>Ngài ma dân đang hãm hiếp' bằng con cặc to、 đang 'khen ngợi khối thịt trước mặt' với những tiếng 'buhi buhi'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_37.mp3,
+msg,1,<size=32>Với thế xuyên thủng bụng、 'ngài ma dân đang cố gắng hết mình'。'Đang làm thịt của hana yome hạnh phúc'……'Tiếp theo là lượt tôi'♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_38.mp3,
+msg,1,<size=32>Mong nó chết sớm'♪ 'Vì tiếp theo là tôi'♪ 'Cuối cùng cũng thành nô lệ của ngài con cặc rồi'♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_39.mp3,
+msg,1,<size=32>Không biết khối thịt trước mắt thế nào……nhưng cơ thể tôi không bị xé。Dù với con cặc đó cũng không xé được……vậy nên、 hãy cắm vào tôi……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,,,,,,,,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_40.mp3,
+msg,1,<size=32>Ohinpo……♪ gohyu、 gohyuu……nuuu♪ o n、 a……yabureu……n♪ hi、 a、 aaa♪</size>,,,,,,,,,
+clickwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_41.mp3,
+msg,1,<size=32>Nữaaa……hãm hiếm tôii……cái thịt đó……hãm hiếm、 đii♪ Tôi……lồn của、 tôi……dùng nó、 mau lên……♪</size>,,,,,,,,,
+clickwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_42.mp3,
+msg,1,<size=32>Từ tai thì、 không đủ♪ Chỉ có não thôi、 không đủ♪ Con cặc thật sự、 muốn♪ Chỉ nhìn thôi、 không chịu nổi♪</size>,,,,,,,,,
+clickwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_43.mp3,
+msg,1,<size=32>Tinh dịch？ Tinh dịch♪ Của ngài ma dân、 tinh dịch♪ Bằng lồn、 ực ực、 uống♪ Làm chuyện sướng、 uống♪</size>,,,,,,,,,
+clickwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_44.mp3,
+msg,1,<size=32>Làm đi♪ Trở thành dâu♪ Alice、 làm♪ Ngài con cặc♪ Con cặc thật sự、 muốn♪</size>,,,,,,,,,
+clickwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_45.mp3,
+msg,1,<size=32>Thằng đó'♪ 'Hãm hiếp chết nó'♪ 'Cắm vào Alice'♪ 'Con cặc của ngài ma dân'♪ 'Cho Alice đi'♪</size>,,,,,,,,,
+clickwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_46.mp3,
+msg,1,<size=32>Arisu mo hametee' ♪ 'Mamiin-sama no akachan、 kura yai' ♪ N'a ♪ A' ♪ A' ♪ Aa'a' ♪ Iku' ♪ I、 hya——a' ♪</size>,,,,,,,,,
+clickwait
+
+name,
+msg,0,
+flash,255,255,255,4,0.3,1.0
+sprite,adv/image/character/world/image/004.jpg,still4,0,0,1,1.0
+endwait,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_47.mp3,
+msg,1,<size=32>——Aaa aaaaaa aaa' aaa' aaa'！！</size>,,,,,,,,,
+clickwait
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_48.mp3,
+msg,1,<size=32>Con cặc bị nhét vào、 đập vỡ tung cánh cửa phòng trẻ con mà xông vào。Ruột từ bên trong lồn bị đẩy ngược lên、 suýt nữa thì phun hết ra ngoài miệng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_49.mp3,
+msg,1,<size=32>Bụng của 'đứa bé đó' phát ra âm thanh bốp bốp。Cái màng mỏng còn sót lại bên trong、 tất cả đều bị cạo sạch đi hết。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,,,,,,,,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_50.mp3,
+msg,1,<size=32>Hi、 a……a……n hi……hi……n、 i……hi……so、 ko'o ♪ Ma la、 haittekuru……♪ Ochimpodziru、 dopudopu、 iteru ♪</size>,,,,,,,,,
+clickwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_51.mp3,
+msg,1,<size=32>Tràn ra、 roài……Vào trong Arisu、 hãy đến nào……Cái tràn ra ấy、 hãy đưa vào cho Arisu……đii……n'、 n'u'u' ♪</size>,,,,,,,,,
+clickwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_52.mp3,
+msg,1,<size=32>Fu、 haa……aa……Arahi no、 ban……Arisu no、 ban……Mau đi mà……con cặc……hãy đưa vào……đii……n、 haa……</size>,,,,,,,,,
+clickwait
+
+name,
+msg,0,
+sprite,adv/image/character/world/image/005.jpg,still5,0,0,1,0.5
+endwait
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_53.mp3,
+msg,1,<size=32>Cuối cùng ta cũng nhận ra、 ta sinh ra là vì con cặc này。</size>,,,,,,,,,
+clickwait
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_54.mp3,
+msg,1,<size=32>Ta phải phục tùng thứ gì đó đang ở trong bụng ta。</size>,,,,,,,,,
+clickwait
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_55.mp3,
+msg,1,<size=32>Ta phải trở thành cái gọi là Cô Dâu của vị Ma Dân này。' 'Nếu không trở thành Cô Dâu của vị Ma Dân này、 ta sẽ không thể hạnh phúc。</size>,,,,,,,,,
+clickwait
+
+spriteoff,still1,0
+spriteoff,still2,0
+spriteoff,still3,0
+spriteoff,still4,0
+endwait,,,,,
+
+name,
+msg,0,
+spriteoff,all,1.0
+endwait,,,,,
+
+bg,color_0_0_0,0,255
+endwait
+
+playse,adv/sound/se/down_1.mp3
+name,<size=32>４１１号</size>,,,,,,,,,
+msg,0,<size=32>——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_56.mp3,
+msg,1,<size=32>Vị Ma Dân ném đi miếng thịt đã dùng xong。Cái lồn sưng tấy、 đỏ ửng lên、 vẩy tinh dịch ra xung quanh。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_57.mp3,
+msg,1,<size=32>Một mùi thật kinh khủng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,,,,,,,,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_58.mp3,
+msg,1,<size=32>Ma Dân、 i-sama' ♪ 'Xin hãy biến Arisu thành Cô Dâu của người……♪' 'Xin hãy dùng con cặc không phải ảo giác、 tha hồ mà cưỡng hiếp Arisu thật nhiều vào' ♪</size>,,,,,,,,,
+clickwait
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_59.mp3,
+msg,1,<size=32>Đáng lẽ ra、 phải giết chết thứ gì đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,,,,,,,,,,,,
+
+name,
+playvoice,1,adv/sound/voice/main_000_1_02_60.mp3,
+msg,1,<size=32>Vẫn còn……chưa giết được……thế mà——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,,,,,,,,,,,,
+
+name,
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,,,,,,,,,,,,
+
+name,
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,,,,,,,,,,,,
+
+name,
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,,,,,,,,,,,,
+
+name,
+msg,0,
+bg,adv/image/bg/bg5000602.jpg,1.255
+stopbgm,0
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,mid1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:003,mid,0,0,0,0,,,,
+imgconf,mid,mid1,0,-1000,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>？？？</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_61.mp3,
+msg,1,<size=32>——Thật ô uế</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,bg,0.2
+spriteoff,mid,0.2
+spriteatlas,adv/image/character/303902/atlas/stand_a,body:000,izo,0,-220,0.8,0.2,,,,
+endwait
+
+slideinblack,0.1,left,
+endwait,
+
+sprite,adv/image/ef/spear_1.jpg,spear,0,0,1,0,
+playse,adv/sound/se/stab_1.mp3,
+anm,scale,spear,-1_1,0,0,
+endwait,
+
+slideoutblack,0.2,left,
+endwait,
+
+slideinblack,0.15,left,
+endwait,
+
+spriteoff,spear,0
+endwait,
+
+fadeoutblack,0.15,
+sprite,adv/image/ef/blood_2.jpg,blood1,0,0,1.2,0.15
+sprite,adv/image/ef/blood_2.jpg,blood2,0,0,1.2,0.15
+endwait,
+
+playse,adv/sound/se/crush_1.mp3,
+anm,scale,blood2,2_2,0.8,0
+anm,fade,blood2,0,0.8,0
+endwait,
+
+spriteoff,blood1,0.5,
+endwait,
+
+shake,0.1,3,10,10,izo
+playse,adv/sound/se/izoku.mp3,
+name,<size=32>魔民</size>,,,,,,,,,
+msg,0,<size=32>Gí、 ạ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+name,<size=32>魔民</size>,,,,,,,,,
+msg,0,<size=32>——Á！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,arice1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:006,arice,0,0,0,0,,,,
+imgconf,arice,arice1,40,-950,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_62.mp3,
+msg,1,<size=32>A……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_63.mp3,
+msg,1,<size=32>Ai……thần、 linh……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+stopbgm,0.5
+endwait
+
+spriteatlas,adv/image/character/300101/atlas/stand_a,body:002,mid,0,-220,0.8,0.5,,,
+endwait
+
+playbgm,adv/sound/bgm/bgm_008.mp3,0
+name,<size=32>？？？</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_64.mp3,
+msg,1,<size=32>Tôi thừa nhận mình là thiên tài như thần thánh。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_65.mp3,
+msg,1,<size=32>Mày……đã làm、 gì thế……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/300101/atlas/stand_a,body:004,mid,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>？？？</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_66.mp3,
+msg,1,<size=32>Vừa rồi là Yzoku – lũ Ma Dân chuyên cho con người thấy ảo giác để nuốt nỗi sợ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300101/atlas/stand_a,body:001,mid,0,-220,0.8,0,,,
+name,<size=32>？？？</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_67.mp3,
+msg,1,<size=32>Minashigo là người sở hữu linh hồn anh hùng。Nhưng chính vì thuần khiết cao thượng、 nên khi bị Ma Dân cưỡng hiếp、 linh hồn sẽ bị ô uế。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>？？？</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_68.mp3,
+msg,1,<size=32>Linh hồn ô uế sẽ trở thành nô lệ phục tùng Ma Dân 'Mamin no Hanayome'。Cho đến khi Ma Dân chủ nhân chết đi、 chúng sẽ bị đối xử như 'đồ chơi' hoặc 'đồ ăn vặt'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300101/atlas/stand_a,body:004,mid,0,-220,0.8,0,,,
+name,<size=32>？？？</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_69.mp3,
+msg,1,<size=32>Nhưng……với thuộc hạ của thiên tài、 đồng thời là 'Ma Vương' Midway、 thì mại dâm công khai lẫn bạo hành tù binh、 tất cả đều bị quân kỳ nghiêm cấm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:005,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_70.mp3,
+msg,1,<size=32>Ma vương、 hả……？ Mày là——！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/300101/atlas/stand_a,body:001,mid,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>？？？</size>,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_71.mp3,
+msg,1,<size=32>Tôi là một trong tám vị Ma Vương phục vụ dưới trướng Tai Ka-sama。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300101/atlas/stand_a,body:000,mid,0,-220,0.8,0,,,
+name,<size=32>Midway</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_000_1_02_72.mp3,
+msg,1,<size=32>Là thiên tài 'Midway'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

@@ -1,0 +1,867 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+stopbgm,,,,,,,,,,,
+fadeinblack,0,,,,,,,,,,
+bg,adv/image/bg/bg5000303.jpg,0,,,,,,,,
+endwait,,,,,,,,,,,
+fadeoutblack,1.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_075.mp3,0,
+endwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu702801_01_01.mp3
+msg,1,<size=32>Trong chuyến đi an ủi lần này、 các nữ thần đã quan sát được niềm hạnh phúc và niềm vui của con người thông qua tôi、 và tôi đã nhận được rất nhiều lời khuyên。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu702801_01_02.mp3
+msg,1,<size=32>Nhờ đó、 tôi có thể nhìn nhận bản thân một cách khách quan、 và tôi nhận ra rằng mình thiếu hụt trầm trọng 'cảm xúc'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu702801_01_03.mp3
+msg,1,<size=32>Điều đó cũng được Nyx-sama chỉ ra、 và cô ấy còn dạy cho tôi một bài học để khắc phục khuyết điểm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu702801_01_04.mp3
+msg,1,<size=32>Và hôm nay。Tôi sẽ thử nghiệm thành quả của mình cho đến nay。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu702801_01_05.mp3
+msg,1,<size=32>Một lời tỏ tình lãng mạn、 khác với những gì tôi đã làm trước đây。。。Tôi định thử nó với Black Knight-sama。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+stopbgm,0.5,,,,,,,,,,
+endwait
+bg,color_0_0_0,1,255
+endwait
+bg,adv/image/bg/bg5003303.jpg,1,255
+endwait
+playbgm,/adv/sound/bgm/bgm_065.mp3,0,
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:000,gali,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Galileo</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu702801_01_06.mp3
+msg,1,<size=32>。。。Gió đẹp quá nhỉ、 Black Knight-sama？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,gali,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:002,dan,0,-320,0.7,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>。。。。。。。。。。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,dan,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:002,gali,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Galileo</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu702801_01_07.mp3
+msg,1,<size=32>Chỉ nghe thấy tiếng sóng lặng lẽ thôi。。。Thỉnh thoảng như thế này cũng tốt nhỉ。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,gali,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:007,dan,0,-320,0.7,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>。。。gật đầu</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:002,dan,0,-320,0.7,0,,,,
+msg,0,<size=32>。。。。。。。。。。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,dan,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:001,gali,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Galileo</size>,,,,,,,,,,
+msg,0,<size=32>。。。。。。。。。。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:004,gali,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu702801_01_08.mp3
+msg,1,<size=32>。。。Được rồi、 khởi đầu tốt đẹp。Nyx-sama và Amor-sama đều nói rằng con tàu ban đêm với bầu trời đầy sao、 làn gió đêm dễ chịu và sự im lặng、 tất cả đều siêu lãng mạn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:003,gali,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu702801_01_09.mp3
+msg,1,<size=32>Tiếp theo chỉ là đọc bài thơ tình tôi đã viết cho khoảnh khắc này thôi。。。Thực ra tôi ước mình có thể ứng tác như Nyx-sama。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:006,gali,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu702801_01_10.mp3
+msg,1,<size=32>Tiếc là tôi chưa có kỹ năng đó。Nhưng tôi đã dành thời gian suy nghĩ、 nên tôi nghĩ mình đã làm được một bài thơ khá hay。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:004,gali,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu702801_01_11.mp3
+msg,1,<size=32>Tôi vụng về、 không giỏi truyền đạt cảm xúc của mình。。。Dù vậy、 tôi nghĩ mình biết khi nào cần phải can đảm。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:007,gali,0,-220,0.8,0,,,,
+msg,0,<size=32>。。。。。。。。。。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:007,gali,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu702801_01_12.mp3
+msg,1,<size=32>。。。Ừm、 ờ。。。Black Knight-sama？ Xin lỗi nhưng。。。bây giờ có chút thời gian cho tôi không。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,gali,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:006,dan,0,-320,0.7,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>。。。。。。。。。。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,dan,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:007,gali,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Galileo</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu702801_01_13.mp3
+msg,1,<size=32>Ừm。。。Thực ra là này？ Tối nay tôi có điều nhất định muốn nói với Black Knight-sama、 nên mới nhờ anh đi cùng như thế này。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:001,gali,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu702801_01_14.mp3
+msg,1,<size=32>Một lần nữa、 tôi muốn Black Knight-sama biết cảm xúc của tôi。。。Tôi đã viết một bài thơ gửi gắm tình cảm này。Anh có thể nghe tôi đọc không。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,gali,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:007,dan,0,-320,0.7,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>。。。。。。。。。。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,dan,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:002,gali,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Galileo</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu702801_01_15.mp3
+msg,1,<size=32>。。。Ừm。。。Cảm ơn、 Black Knight-sama。Vậy、 tôi sẽ đọc ngay đây。。。hắng giọng</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/cotton_1.mp3
+endwait
+wait,1
+endwait,,,,,,,,,,,
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,gali1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:001,gali2,0,0,0,0,,,,
+imgconf,gali2,gali1,-60,-710,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name,<size=32>Galileo</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu702801_01_16.mp3
+msg,1,<size=32>Giờ đây、 nơi đây là một đêm dịu dàng。Dù có ẩn mình trong màn đêm mun、 nhờ sự dịu dàng của màn đêm、 tình yêu của sao Kim vẫn đổ xuống chúng ta。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:000,gali2,0,0,0,0,,,,
+imgconf,gali2,gali1,-60,-710,,,0,2,2,0
+endwait,,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu702801_01_17.mp3
+msg,1,<size=32>Giờ đây、 lan tỏa trong tim là ánh sáng của những vì sao。Ánh sáng ấy là sự lấp lánh của tình yêu。Nếu có thể、 em ước được trở thành ngôi sao hoan lạc của anh、 em cầu nguyện。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+sprite,adv/image/ef/noise_1.png,noise_1,0,0,1,0.2
+endwait
+playse,/adv/sound/se/noise_1.mp3
+endwait,,,,,,,,,,,
+spriteoff,noise_1,0.1
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,dan1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:003,dan2,0,0,0,0,,,,
+imgconf,dan2,dan1,-30,-1080,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>。。。！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:005,gali,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Galileo</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu702801_01_18.mp3
+msg,1,<size=32>。。。？ Black Knight-sama、 có chuyện gì vậy？ Anh trông có vẻ lạ。。。- kya！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+
+
+shake,0.2,4,15,15
+endwait,,,,,,,,,,,
+
+
+name,<size=32>突然の熱い抱擁</size>,
+msg,0,<size=32>Ôm chầm lấy！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:010,gali,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Galileo</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu702801_01_19.mp3
+msg,1,<size=32>Hức、 Black Knight-sama này。。。Đột nhiên như vậy。。。Anh cảm động vì bài thơ em làm đến vậy sao。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,dan1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:001,dan2,0,0,0,0,,,,
+imgconf,dan2,dan1,0,-1360,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name,<size=32>金星ノ導き</size>,
+msg,0,<size=32>。。。。。。。。。。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/holly_1.mp3
+endwait
+wait,1
+endwait,,,,,,,,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:008,dan2,0,0,0,0,,,,
+imgconf,dan2,dan1,0,-1360,,,0,2,2,0
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/metal_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:005,gali,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Galileo</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu702801_01_20.mp3
+msg,1,<size=32>A、 này。。。？ Có vẻ không phải cảm động、 mà là phấn khích。。。？ Có hơi khác với phản ứng em tưởng tượng。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:007,gali,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu702801_01_21.mp3
+msg,1,<size=32>Nhưng。。。Em cảm nhận được。Từ cánh tay đang ôm chặt em、 cảm giác muốn có em đang thực sự chảy vào em。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:002,gali,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu702801_01_22.mp3
+msg,1,<size=32>Dĩ nhiên。。。Em không ngại đâu、 Black Knight-sama。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Galileo</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu702801_01_23.mp3
+msg,1,<size=32>Dưới ánh sao lấp lánh này、 hãy yêu em thật nhiều nhé。。。？ Mãnh liệt、 mạnh mẽ。。。Và thật lãng mạn。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+msg,0,<size=32>。。。。。。。。。。。。。。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>。。。。。。。。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+stopbgm,0.5,,,,,,,,,,
+endwait
+name,
+msg,0,<size=32>。。。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+endwait
+sprite,adv/image/character/702801/image/101.jpg,still1,0,0,1,0.5
+endwait,
+playbgm,/adv/sound/bgm/bgm_020.mp3,0,
+endwait,,,,,,,,,,,
+name,<size=32>Galileo</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu702801_01_24.mp3
+msg,1,<size=32>Hì hì。。。Của quý của Black Knight-sama。。。Đúng là to quá nhỉ。。。♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_25.mp3
+msg,1,<size=32>Cứng hơn、 nóng hơn mọi khi。。。Anh phấn khích vì em đến thế sao。。。♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_26.mp3
+msg,1,<size=32>Vui quá。。。♡ Em hạnh phúc。。。♡ Được người mình yêu nhất nghĩ đến như thế này。。。♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_27.mp3
+msg,1,<size=32>Ưm。。。♡ Đầu cặc chạm vào cửa vào rồi。。。♡ Đã muốn đâm vào đến nỗi không chịu nổi rồi hả。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_28.mp3
+msg,1,<size=32>Vậy thì。。。Được thôi。。。♡ Hãy giao phối với em theo ý anh đi。。。♡ Nhé、 Black Knight-sama。。。♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+flash,255,255,255,1,0.3,0.5
+endwait
+playse,/adv/sound/se/heart_1.mp3
+endwait
+sprite,adv/image/character/702801/image/103.jpg,still3,0,0,1,0.5
+endwait,
+spriteoff,still1,0
+endwait,
+playvoice,1,adv/sound/voice/adu702801_01_29.mp3
+msg,1,<size=32>A、 ưa♡ A、 a、 hưu u u u u。。。♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_30.mp3
+msg,1,<size=32>M、 một hơi、 vào rồi♡ Cặc、 vào chỗ sâu nhất♡ Bị cưỡng ép đâm vào rồi。。。A a♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/702801/image/105.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still3,0
+endwait,
+playvoice,1,adv/sound/voice/adu702801_01_31.mp3
+msg,1,<size=32>Ưa、 hia a a a♡ Pha、 iu♡ A、 a♡ A-♡ Hức、 Black Knight-sama♡ A♡ Tự nhiên、 mạnh quá♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_32.mp3
+msg,1,<size=32>Cặc cọ xát、 trong sâu♡ Pha hyu♡ Hyu♡ Tử cung、 bị đâm lên♡ Nha♡ A♡ Ưm m m m♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/702801/image/102.jpg,still2,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+playvoice,1,adv/sound/voice/adu702801_01_33.mp3
+msg,1,<size=32>V、 vậy à♡ A♡ Pha♡ Ra、 vậy sao♡ Hức♡ Iu♡ A♡ Nha♡ A♡ A♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_34.mp3
+msg,1,<size=32>Hơn cả em tưởng tượng♡ Pha♡ Hyu♡ Black Knight-sama phấn khích vì em và muốn em đến thế♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_35.mp3
+msg,1,<size=32>Nên anh mới mạnh mẽ đến thế♡ Nha♡ Hyu♡ Đâm vào lồn em bằng cặc♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_36.mp3
+msg,1,<size=32>Vui、 quá♡ A♡ Nha♡ Vui đến nỗi tử cung thắt lại♡ Lồn cũng siết chặt♡ Không muốn rời cặc ra tí nào♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_37.mp3
+msg,1,<size=32>Nữa đi a♡ Mạnh hơn nữa đi、 Black Knight-sama♡ Hãy làm cái lồn của em theo ý ngài、 đâm thọc nó đi♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_38.mp3
+msg,1,<size=32>Cả suy nghĩ lẫn hưng phấn của Black Knight-sama、 tất cả♡ Ứa♡ Hiu♡ Hãy đập hết vào cái lồn của em đi♡ Aaaa♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/702801/image/103.jpg,still3,0,0,1,0.5
+endwait,
+spriteoff,still2,0
+endwait,
+playvoice,1,adv/sound/voice/adu702801_01_39.mp3
+msg,1,<size=32>Ứa♡ Hiuuuu♡ A♡ Fa♡ A、 a♡ Hiaaaa♡ Tuyệt、 quá♡ A♡ Cái lồn、 bị cọ xát hết sức rồi♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_40.mp3
+msg,1,<size=32>Mạnh quá、 ahyu、 iu♡ Các nếp nhăn sắp bị cọ rách mất♡ Dữ dội đến thế♡ Cái cặc của Black Knight-sama♡ Kuuuu♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_41.mp3
+msg,1,<size=32>Hau♡ Kun♡ Aa♡ Hiau♡ A♡ Naaa♡ Aa♡ Lưng、 đang chạy lên♡ Cục khoái cảm♡ Với tốc độ điên cuồng♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_42.mp3
+msg,1,<size=32>Mỗi lần bị cái cặc cọ xát♡ A♡ Hia♡ Sướng、 lại càng tăng thế♡ A、 aa♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/702801/image/104.jpg,still4,0,0,1,0.5
+endwait,
+spriteoff,still3,0
+endwait,
+playvoice,1,adv/sound/voice/adu702801_01_43.mp3
+msg,1,<size=32>Hia、 nnnu♡ A、 nha♡ A、 aa♡ Nuuu♡ Lần này、 a♡ Đang từ từ rút ra♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_44.mp3
+msg,1,<size=32>Các nếp nhăn、 sắp bị lôi ra ngoài mất♡ Afu♡ Nkku♡ Cọ sột soạt、 đến từng ngóc ngách♡ Cùng với chất nhờn♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_45.mp3
+msg,1,<size=32>Kuu、 nuuu♡ Nnnu♡ Rút ra♡ A♡ Sắp tuột ra mất♡ Cái cặc、 cứ thế này thì – aa♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/702801/image/105.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still4,0
+endwait,
+playvoice,1,adv/sound/voice/adu702801_01_46.mp3
+msg,1,<size=32>– Nkkuuuu♡ A♡ Fuha♡ Naaaaa♡ Ấn mạnh một cái♡ Cái cặc đã kéo ra rồi lại vào sâu♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_47.mp3
+msg,1,<size=32>A、 iu♡ Hahyu♡ A♡ Hian♡ N♡ Nnnnu♡ Đầu óc、 đang nổ lách tách♡ Vì cú đâm quá mạnh♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/702801/image/104.jpg,still4,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+playvoice,1,adv/sound/voice/adu702801_01_48.mp3
+msg,1,<size=32>A、 kuuuuu♡ Hia♡ Hiuuuu♡ A、 na♡ Aa♡ Lại、 lại mạnh nữa♡ Cái cặc、 đâm thọc♡ A♡ Hiaa♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_49.mp3
+msg,1,<size=32>(Đâm một phát thật mạnh vào、 rồi từ đó lặp lại、 tới♡ Chỗ em đang đầu óc nổ lách tách、 không bỏ sót♡♡♡)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_50.mp3
+msg,1,<size=32>(Hoàn toàn lơ là mất rồi♡ Chỉ mải tận hưởng cảm giác cái cặc cào vào các nếp nhăn của lồn thôi♡♡♡)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_51.mp3
+msg,1,<size=32>(Đã bị tấn công vào chỗ đó♡ Nhờ thế cái lồn、 thành ra khủng khiếp lắm♡ Bị đâm vào chỗ không phòng bị、 càng phản ứng mạnh hơn – aa♡)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/702801/image/105.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still4,0
+endwait,
+playvoice,1,adv/sound/voice/adu702801_01_52.mp3
+msg,1,<size=32>Nha♡ Hiaaaa♡ Nku♡ Uun♡ Nu♡ Black Knight-sama♡ A♡ Cái cặc、 đang xoay vòng vòng♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_53.mp3
+msg,1,<size=32>Cửa tử cung、 dính chặt luôn♡ Ahyu♡ Heu♡ Đang khuấy bên trong♡ Hết sức、 không nương tay♡ Fuaa♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_54.mp3
+msg,1,<size=32>Nha♡ Nuuuu♡ Nnnu♡ Cái đó、 mạnh quá♡ Lách tách、 đầu óc♡ Suốt、 lại nhấp nháy trắng♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_55.mp3
+msg,1,<size=32>Kỳ quặc、 a♡ Hia♡ Black Knight-sama、 cái đó thì em♡ Nữa、 kỳ quặc hơn nữa đi♡ Hahyu♡ Heu♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_56.mp3
+msg,1,<size=32>Không hiểu gì nữa♡ A♡ Càng lúc càng không hiểu♡ Ngoài sướng ra thì chẳng còn gì♡ A♡ A♡ Fuaaaa♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/702801/image/104.jpg,still4,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+playvoice,1,adv/sound/voice/adu702801_01_57.mp3
+msg,1,<size=32>Hiuuuuu♡ A♡ Fa♡ Hea♡ A♡ Aa♡ Cái cặc mạnh nhất từ trước tới giờ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_58.mp3
+msg,1,<size=32>Đen、 a♡ Black Knight-sama♡ Ahyu♡ Heu♡ Em、 em kỳ quặc♡ Hya♡ Trở nên kỳ quặc mất rồi♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_59.mp3
+msg,1,<size=32>Bằng cái cặc、 đâm thọc、 xoay vòng♡ Ahi♡ Nku♡ Bị làm đủ thứ♡ Rồi、 với cái đó♡ Fuhyaaa♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/702801/image/105.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still4,0
+endwait,
+playvoice,1,adv/sound/voice/adu702801_01_60.mp3
+msg,1,<size=32>Hyafuun♡ A♡ Hiyaa♡ Fa♡ A♡ Hahii♡ Không、 không thể♡ Cặc、 nữa♡ Naa♡ Aaa♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_61.mp3
+msg,1,<size=32>Tu、 tuyệt♡ Ahyu♡ Heu♡ Cặc thật sự♡ Em、 em♡ Sắp♡ Cái này không nổi♡ Sắp tới♡ Uun♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_62.mp3
+msg,1,<size=32>Hahyu、 fa♡ Haafu、 nhi♡ Heu♡ Au♡ A、 aa♡ Lồn、 co bóp♡ Lên đỉnh、 em lên đỉnh♡ A♡ Hehi♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/702801/image/103.jpg,still3,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+playvoice,1,adv/sound/voice/adu702801_01_63.mp3
+msg,1,<size=32>Kết nối ở sâu♡ Hahyu♡ Nhi♡ Bằng cái cặc của người yêu dấu、 đạt cực khoái♡ A♡ Nha♡ Aa♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_64.mp3
+msg,1,<size=32>Hea♡ Iuuuu♡ A♡ Nha♡ Nn♡ Hiuuuu♡ Cặc、 căng to hơn nữa♡ Sắp、 sắp ra rồi♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_65.mp3
+msg,1,<size=32>Fuhya、 heuuuu♡ Ahi、 hia♡ Na♡ A♡ Aaa♡ Black Knight-sama♡ Em、 hết♡ A、 a – kuuuuuu♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+flash,255,255,255,4,0.3,1.0
+endwait
+playse,/adv/sound/se/heart_1.mp3
+endwait
+sprite,adv/image/character/702801/image/106.jpg,still6,0,0,1,0.5
+endwait,
+spriteoff,still3,0
+endwait,
+playvoice,1,adv/sound/voice/adu702801_01_66.mp3
+msg,1,<size=32>Fua、 a、 a… – aaaaaaaaaaaaaaaa♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu702801_01_67.mp3
+msg,1,<size=32>(Đang chảy vào♡ Tinh trùng vào tử cung♡ Hạt giống nóng hổi của người yêu dấu、 mạnh mẽ♡)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_68.mp3
+msg,1,<size=32>(Đang tích tụ dần một lúc♡ A♡ Nnnu♡ Biển tinh trùng đang được tạo ra trong tử cung em♡)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/702801/image/107.jpg,still7,0,0,1,0.5
+endwait,
+spriteoff,still6,0
+endwait,
+playvoice,1,adv/sound/voice/adu702801_01_69.mp3
+msg,1,<size=32>Nha、 kuuuu…♡ Ha、 fuha…♡ Ha…♡ Ha…♡ A、 nóng… trong bụng、 lan ra…♡ Nuuu…♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_70.mp3
+msg,1,<size=32>Cảm giác này… n、 ha、 aa…♡ Em thích lắm…♡ Vì có thể thực sự cảm nhận được là mình được yêu thương…♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/702801/image/109.jpg,still9,0,0,1,0.5
+endwait,
+spriteoff,still7,0
+endwait,
+playvoice,1,adv/sound/voice/adu702801_01_71.mp3
+msg,1,<size=32>A、 n、 nuuuu… – ♡ A、 aa…♡ Ha…♡ Black Knight-sama…♡ Tinh trùng… tràn ra…♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_72.mp3
+msg,1,<size=32>Chảy xuống đùi…♡ N、 ha…♡ Phần không chứa hết trong tử cung…♡ Fu…♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/702801/image/108.jpg,still8,0,0,1,0.5
+endwait,
+spriteoff,still9,0
+endwait,
+playvoice,1,adv/sound/voice/adu702801_01_73.mp3
+msg,1,<size=32>Vậy ra… ngài đã sướng đến thế trong cái lồn của em sao…♡ Ra vậy… fu fu…♡ Vui quá…♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_74.mp3
+msg,1,<size=32>Ơ… a、 ơ…？ Cái cặc vẫn chưa nhỏ tí nào nhỉ…？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_75.mp3
+msg,1,<size=32>Đã ra nhiều thế kia mà… a、 ơ？ Lại、 đầu đang ở lồn…？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu702801_01_76.mp3
+msg,1,<size=32>Chờ、 chờ đã、 Black Knight-sama… em vừa mới lên đỉnh xong… hãy cho em nghỉ một chút… – a、 kuuuu♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+bg,color_0_0_0,0,255
+endwait,,,,,,,,,,,
+spriteoff,all,1
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Galileo</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu702801_01_77.mp3
+msg,1,<size=32>S、 sâu♡ Lại sâu nữa♡ A、 hia♡ A、 aa♡ Ch、 chờ♡ Em kỳ quặc mất、 Black Knight-sama♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+stopbgm,0.5,,,,,,,,,,
+endwait
+name,
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/bird_1.mp3
+endwait
+wait,1
+endwait,,,,,,,,,,,
+name,
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+endwait
+bg,adv/image/bg/bg5003303.jpg,1,255
+endwait
+playbgm,/adv/sound/bgm/bgm_065.mp3,0,
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:005,gali,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Galileo</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu702801_01_78.mp3
+msg,1,<size=32>… A… Sao Mai… Sắp hửng đông rồi nhỉ、 Black Knight-sama…？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:009,gali,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu702801_01_79.mp3
+msg,1,<size=32>Mà này… tối nay Black Knight-sama mạnh hơn mọi khi… lại còn đòi hỏi hết lần này đến lần khác…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:010,gali,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu702801_01_80.mp3
+msg,1,<size=32>Cái thế kia、 không thể giải thích chỉ bằng việc ngài xúc động trước thơ của em được… Rốt cuộc có chuyện gì vậy？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,gali,0.2
+endwait,,,,,,,,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:006,dan,0,-320,0.7,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+
+name, 
+playvoice,1,adv/sound/voice/adu702801_01_81.mp3
+msg,1,<size=32>Khi tôi hỏi vậy、 Black Knight-sama đã giải thích cặn kẽ cho tôi。Hình như bài thơ của tôi đã trở thành 'thần chú của Sao Mai và bóng đêm'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu702801_01_82.mp3
+msg,1,<size=32>Nguyên nhân là vì tôi đã dựa vào bài thơ của Nyx-sama để tham khảo、 và vì có mối liên hệ sâu sắc với Amor-sama – Sao Mai… kết quả của nhiều thứ chồng chất。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:003,gali,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Galileo</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu702801_01_83.mp3
+msg,1,<size=32>Ra là vậy…… Thế nên cả Black Knight-sama lẫn con thú động dục kia đều tái mặt hết rồi nhỉ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:006,gali,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu702801_01_84.mp3
+msg,1,<size=32>Câu thần chú 'Sao Kim và Bóng Đêm'…… Vì là Black Knight-sama nên chỉ bị ảnh hưởng tới mức đó thôi、 nhưng nếu em đem khoe với mấy người bạn khác thì……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:008,gali,0,-220,0.8,0,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:009,gali,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu702801_01_85.mp3
+msg,1,<size=32>……Ừm…… Chuyện đó có vẻ nên dẹp đi thì hơn。Chắc chắn sẽ thành chuyện lớn、 rõ mồn một như ban ngày。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:004,gali,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu702801_01_86.mp3
+msg,1,<size=32>Quả nhiên、 lãng mạn đúng là khó thật…… Nhưng nếu muốn trưởng thành hơn nữa、 thì bỏ cuộc ở đây là không được đâu nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/702801/atlas/stand_b,body:002,gali,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu702801_01_87.mp3
+msg,1,<size=32>Hãy chờ em nhé、 Black Knight-sama？ Nhất định ngày nào đó em sẽ mang đến một lời tỏ tình lãng mạn chẳng gây ảnh hưởng gì cho anh……――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+
+
+fadeinblack,0.5
+endwait
+name, 
+endwmsg, 
+spriteoff,all,0.5
+endwait
+bgoff,1.0
+stopbgm
+endwait

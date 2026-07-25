@@ -1,0 +1,565 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg0001105.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_010.mp3,0
+endwait
+
+msg,0,<size=32>Ngày đánh bại Ma vương Ragnarok ấy、 em và 'Jeanne' đã bị hoán đổi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Cái gọi là Chisuino Mandara không chỉ là một cánh cổng đơn thuần。Nó chỉ có ý nghĩa thực sự khi Tai họa chạm vào。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Danh hiệu Chiến thần mang một ý nghĩa quan trọng。Jigen Sensou Saika – hắn ta đúng nghĩa là vượt qua không gian。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Em đã bị Tai họa đẩy xuống Niết bàn đa chiều。Nơi mà…… anh không tồn tại、 và bị thống trị bởi một 'Tai họa khác'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+slideinblack,0.5,left
+endwait
+
+bg,adv/image/bg/bg5000306.jpg,0,255
+name,
+msg,0,
+endwait
+
+slideoutblack,0.5,left
+endwait
+
+msg,0,<size=32>Trên núi xác chết、 có rất nhiều Minashigo quen thuộc。Có Hiko của vũ trụ khác、 và cả Alice…… xác chết của em cũng ở đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Trải qua năm tháng dài đằng đẵng、 em đã thoát khỏi vũ trụ đó。Đã lao vào Chisuino Mandara lơ lửng trên bầu trời vô số lần。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Mối liên hệ với vũ trụ có Danデ tồn tại、 chỉ còn lại cánh tay của Alice。Đứa bé ấy…… dù chỉ còn một cánh tay、 vẫn tiếp tục bảo vệ em。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Có nhiều cuộc gặp gỡ、 chiến tranh và chia ly。Chính vì thế、 em đã biết đến 'hầu hết' Niết bàn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Em đã trưởng thành。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+bg,adv/image/ef/black.jpg,0.5,255
+name,
+msg,0,
+endwait
+
+msg,0,<size=32>Vượt qua hàng tỷ khả năng、 em đến để giúp anh đây này…… Danデライオン。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+stopbgm,0.2
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,
+bg,adv/image/bg/bg5001501.jpg,1,255
+endwait
+
+playbgm,adv/sound/bgm/bgm_004.mp3,0
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:005,jan,0,-220,0.8,0.5,,,,
+endwait,,
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>――Ba！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,
+name,
+spriteoff,all,0
+endwait
+
+flash,255,255,255,1,0.5,2
+endwait
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:005,dora,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:007,dan,300,-320,0.7,0.5,,,,
+anm,tint,dora,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:005,dora,-300,-220,0.8,0,,,,
+anm,tint,dan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Ối……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,dan,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:006,jan,300,-220,0.8,0.5,,,,
+anm,tint,dora,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Đi đâu thế hả！？ Có sao không！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:004,dora,-300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Trời ơi、 đúng là lũ trẻ phiền phức…… Tướng quân cũng phải ngán ngẩm đấy？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,jan,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:007,arice,300,-220,0.8,0.5,,,,
+anm,tint,dora,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Cô…… biến mất một hồi lâu、 mà nói được có thế thôi à？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:006,dora,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>À、 Alice…… giận…… hả？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0,,,,
+anm,tint,dora,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Không phải có điều nên nói trước sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:006,dora,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Xin lỗi……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0,,,,
+anm,tint,dora,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Được rồi…… tôi sẽ nghe cô giải thích</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:001,dora,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>……Nhà tù này có rất nhiều bẫy。Tôi đã lợi dụng chúng để thu thập vũ khí chiến đấu với Ma vương Katasutorofu</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0,,,,
+anm,tint,dora,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Hừm…… giấu đồ trong bẫy、 cũng hay đấy。Vậy、 mấy cái vũ khí đó ở đâu？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+name,
+msg,0,
+endwait
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:005,dora,0,-220,0.8,0.5,,,,
+endwait
+
+flash,255,255,255,1,0.5,2
+spriteatlas,adv/image/character/200401/atlas/stand_a,body:005,dora,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Hự…… này……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:005,hii,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Uwa！ Cô lấy đâu ra đống hành lý to thế！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200401/atlas/stand_a,body:000,dora,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Tôi đã cất nó đấy。Trong số di vật từ thế giới khác rơi xuống、 đây là vũ khí mượn từ nền văn minh không thua kém công nghệ của Thần binh Ra</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_a,body:001,dora,0,-220,0.8,0,,,
+msg,0,<size=32>Nơi tôi ở trước khi bị Tai họa bắt、 chiến trường không gian khác đang giáng xuống。Gom góp công nghệ của những di vật đó、 tạo ra vũ khí này</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hii,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>……Có vẻ mạnh nhỉ</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200401/atlas/stand_a,body:002,dora,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Mạnh lắm…… cứ việc kỳ vọng nhiều đi</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_a,body:004,dora,0,-220,0.8,0,,,,
+msg,0,<size=32>Thực ra tôi định cầm nó làm phục binh cho Tướng quân。Nhưng…… hình như Tướng quân đã giẫm phải bẫy bay sang tầng khác rồi</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_a,body:006,dora,0,-220,0.8,0,,,,
+msg,0,<size=32>Vội vàng đi thu lại、 nhưng tốn mất thời gian</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Ba……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Làm cái trò gì vậy hả、 lão già……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hii,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Cái bẫy mà sư phụ còn không nhìn ra…… phải cẩn thận mới được……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:006,dan,0,-320,0.7,0.5,,,,
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:000,jan,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Ơ…… Dra-chan đưa ba đến rồi、 có cần hợp lưu với mẹ Reishiki không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200401/atlas/stand_a,body:001,dora,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Vậy là tốt rồi…… Tôi đã nắm được vị trí bẫy。Mọi người、 đi theo đúng chỗ tôi đã bước nhé？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Khuân đồ、 cô không được loạng choạng đấy？ Hãy đừng rời khỏi Alice-chan</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:005,jan,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hii,300,-220,0.8,0.5,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>À、 gian quá……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:005,jan,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Alice giỏi ghê hén……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200401/atlas/stand_a,body:002,dora,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>……Phù phù</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+bg,adv/image/ef/black.jpg,1,255
+stopbgm,0.5
+name,
+msg,0,
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Cảm ơn vì đã chiều theo câu chuyện nhé…… Tướng quân</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Bây giờ mà nói với mọi người e là sẽ gây hỗn loạn không cần thiết……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,
+bg,adv/image/bg/bg0300102.jpg,0,255
+endwait
+
+playbgm,adv/sound/bgm/bgm_024.mp3,0
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:005,dan,0,-320,0.7,0.5,,,,
+endwait,
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:008,rei,300,-220,0.8,0.5,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>――Tướng quân、 người vẫn bình an vô sự</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Có vẻ như việc thu hồi mục tiêu đầu tiên đã thành công rồi nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:001,dora,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Midway……và Reishiki、 đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:001,dora,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,300,-220,0.8,0.5,,,,
+anm,tint,dora,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:006,dora,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>…………có chuyện gì thế？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,300,-220,0.8,0,,,,
+anm,tint,dora,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Không……không có gì。Bạn chính là Minashigo của lời tiên tri……Draco Sheik、 phải không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:001,dora,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Ừ、 đúng vậy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:000,dora,-300,-220,0.8,0,,,,
+msg,0,<size=32>Vậy thì……có vẻ đã giải quyết được quân cờ của Tai Họa rồi nhỉ。Con chim và con khỉ đó chắc hẳn rất khó xử phải không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,rei,0
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:005,mid,300,-220,0.8,0.5,,,,
+anm,tint,dora,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Hử……ngài biết rõ thân phận của cỗ máy không rõ chủng loại đó sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:002,dora,-300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Hì hì、 ta biết tất cả mọi thứ。Nhiều hơn nhiều so với cái 'thiên tài' như em biết đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:010,mid,300,-220,0.8,0,,,,
+anm,tint,dora,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Hừ hừ hừ！ Lại nhìn thấu được rằng Midway này là thiên tài sao！ Reishiki、 cái Minashigo này……không thể khinh thường được——！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,dora,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,-300,-220,0.8,0.5,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Midway、 đừng có phấn khích vì mấy lời xã giao。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:004,mid,300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>……vâng ạ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,mid,0
+endwait
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:002,dora,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,-300,-220,0.8,0,,,,
+anm,tint,dora,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Draco……tôi có rất nhiều điều muốn hỏi bạn。Nhưng chuyện đó đợi sau khi tiêu diệt Ma Vương Catastrophe đã——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Giờ thì、 liệu có thể cho tôi biết những gì bạn biết về Ma Vương không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:001,dora,300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>——Chuyện về Catastrophe không quan trọng đến thế đâu。Thất bại của hắn đã được định đoạt ngay từ khi ta có mặt ở đây rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Việc giải phóng Ra cũng sắp diễn ra……điều quan trọng là sau đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:004,dora,300,-220,0.8,0,,,,
+msg,0,<size=32>Từ giờ trở đi、 chắc chắn 'Tai Họa' đang theo dõi。Chúng ta phải chuẩn bị cho 'thứ gì đó' sau khi tiêu diệt Catastrophe。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:005,rei,-300,-220,0.8,0,,,,
+anm,tint,dora,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>————！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:001,dora,300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Ta đã tiến hành chuẩn bị hết mức có thể。Dù vậy、 tương lai phía trước vẫn bất định。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:004,dora,300,-220,0.8,0,,,,
+msg,0,<size=32>Trước tiên hãy tiến lên thôi——Ma Vương Catastrophe đang chờ ở đó đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

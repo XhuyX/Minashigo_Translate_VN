@@ -1,0 +1,293 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/ef/black.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_025.mp3,0
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,yuga1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,0,0,0,0,,,,
+imgconf,yuga,yuga1,130,-1010,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Ồ…… anh tưởng em sẽ về muộn hơn cơ đấy……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+name,
+msg,0,
+endwait
+
+bg,adv/image/bg/bg5001701.jpg,1,255
+endwait
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Em có thể cho anh biết lựa chọn của em không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Cứu cả hai đi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:003,yuga,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>…………Hửm-m？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:004,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Phiền phức thật đấy……Alice、 em đâu còn là trẻ con nữa nhỉ？ Khi người lớn bảo 'hãy chọn'、 em phải tuân theo mới đúng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:006,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Bạo lực hay cơn thịnh nộ、 đều là những Art tuyệt vời của em cả。Nhưng……tiếc thay、 chỉ có thế thôi thì không thể khiến sự việc đi theo ý mình đâu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Gánh lấy bất hạnh、 chìm đắm trong đau thương、 hãy trở thành người lớn đi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Và rồi、 em sẽ vươn tới Brahman – kẻ giẫm nát mọi điều phi lý！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,-300,-220,0.8,0.5,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0.5,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Nói chung là、 cô có thể bắt đầu chuẩn bị được không？ Làm y hệt như lúc tạo Số 998 ấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:005,yuga,-300,-220,0.8,0,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>…………Ồ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Vốn dĩ、 dùng cái thứ gọi là Kuroーン ấy、 cô cũng có thể nhân bản thêm Jeanne ra được đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:007,arice,300,-220,0.8,0,,,,
+msg,0,<size=32>Dùng thứ ma thuật quái đản đó biến tôi thành hai người đi！ Cùng với cái 'hạt giống sự sống' trong người tôi nữa……！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,-300,-220,0.8,0,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>–Khụ khụ khụ khụ khụ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,-300,-220,0.8,0,,,
+msg,0,<size=32>Híc、 khụ hư……hư……ư hử♪ Hư hư hư hư hư hâuu♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Có gì mà cười……định bảo là không làm được hả？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:007,yuga,-300,-220,0.8,0,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Không đâu……vô cùng……thú vị đấy……♪ Còn gì……thí nghiệm nào。。。táo bạo、 tuyệt vời và vui sướng đến thế nữa chứ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,-300,-220,0.8,0,,,
+msg,0,<size=32>A、 thực sự ổn chứ……ổn thật đấy chứ？ Bởi vì、 dù sao thì đây cũng là thứ em đã chọn lựa mà♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,-300,-220,0.8,0,,,
+msg,0,<size=32>A、 Alice……với em – kẻ ngạo mạn、 bất kính、 hiện thân của ích kỷ、 anh sẽ 'vì điều tốt đẹp'……cho em một lời khuyên nhé♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>……Gì đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,-300,-220,0.8,0,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Khi tạo ra Số 999、 sinh thể gốc chính là Số 998。Từ cô ta、 Kuroーン mang tên Số 999 đã ra đời đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Nào、 vấn đề đặt ra ở đây là……Số 998 và Số 999 đã phân tách ra sao……em nhất định phải biết điều đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,-300,-220,0.8,0,,,
+msg,0,<size=32>Gợi ý là、 Số 998 cũng sở hữu khả năng tái sinh đối với tổn thương giống như em……dù có cánh tay bị xé toạc cũng sẽ mọc lại đấy nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:004,dora,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>……Nghĩa là、 đã tạo ra con thằn lằn thứ hai từ cái đuôi của con thằn lằn thứ nhất à。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,-300,-220,0.8,0.5,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Ồ……người trả lời xuất hiện từ hướng khác rồi kìa……đúng rồi đấy♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Một cánh tay thì tôi cho cô đấy……dù gì cũng là cơ thể sắp chết thôi、 cứ lấy thoải mái đi chẳng phải được sao。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,-300,-220,0.8,0,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Một nửa cơ thể' đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:005,arice,300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>……Hả？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,-300,-220,0.8,0,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Từ đỉnh đầu đến hạ bộ、 xẻ dọc làm hai。Để hạt giống sự sống cũng được tách làm đôi một cách đẹp đẽ……nhé？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:007,yuga,-300,-220,0.8,0,,,
+msg,0,<size=32>Sự ra đời của một 'thực thể đồng vị' hoàn hảo hơn、 cao cấp hơn……a、 đây là lần thử nghiệm đầu tiên……nhưng、 cũng được thôi……anh sẽ làm cho em xem！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,-300,-220,0.8,0,,,
+msg,0,<size=32>Dĩ nhiên rồi、 Brahman……à、 nói dễ hiểu thì là 'Idea và Eidos'。Cần phải cắt đứt cả hai thứ này cùng một lúc đấy nhỉ……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,-300,-220,0.8,0,,,
+msg,0,<size=32>Tinh thần và thể xác sẽ hứng chịu một nỗi sợ hãi và thống khổ ngang nhau。Cái tôi được mở rộng chỉ tri giác được cảm giác đau đớn、 thời gian sẽ kéo dài gấp 360 lần。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,-300,-220,0.8,0,,,
+msg,0,<size=32>Ngay cả với anh、 cắt đứt hoàn toàn cũng là một ca phẫu thuật cần sự thận trọng tột độ。Nhưng……anh hứa sẽ hoàn tất thủ tục trong vòng 360 giây。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Nghĩa là……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,-300,-220,0.8,0,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Tinh thần của em sẽ nhận lấy nỗi đau của sự cắt xẻ trên mọi phần của cơ thể、 cùng với áp lực nặng nề từ cảm giác mất mát không thể tri giác。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Thời gian thực tế、 ồ……chỉ vỏn vẹn 36 tiếng thôi……Một ngày rưỡi、 chỉ cần chịu đựng nỗi thống khổ đến mỗi giây mỗi phút đều mong muốn cái chết là được。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,-300,-220,0.8,0,,,
+msg,0,<size=32>Khoảng 130 nghìn lần xung động tự sát……chẳng phải là một khổ hạnh tuyệt vời sao？ Khi hoàn tất ca phẫu thuật này、 tinh thần của em chắc chắn sẽ vượt qua nhân loại！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,-300,-220,0.8,0,,,
+msg,0,<size=32>…………Em muốn thử không、 Alice？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Được thôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+bg,adv/image/ef/black.jpg,1,255
+name,
+msg,0,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Sau khi phẫu thuật xong、 tao sẽ giết chết mày！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

@@ -1,0 +1,299 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg0400201.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_025.mp3,0
+endwait
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,mob,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>？？？</size>,,,,,,,,,
+msg,0,<size=32>Guru、 số 998 tự ý xuất viện rồi……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,mob,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0.5,,,
+anm,tint,mob,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>À…… không sao đâu、 Số 999。Vì đứa bé đó đã được ‘nuôi dưỡng để trở nên như vậy’ mà。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:001,mob,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Guru à？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,300,-220,0.8,0,,,
+anm,tint,mob,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Alice – à、 không gọi là ‘số 1’ thì chị không hiểu sao？ Số 1、 thể thành công、 đang hướng về bệnh viện này đấy…… Hề hề hề。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,
+msg,0,<size=32>Số 998 là Dũng sĩ Minashigo được điều chỉnh để chịu được áp lực tử vong của ‘Akatsuki Gekkou’…… dù vậy chị vẫn lo lắng cho người chị em sinh đôi sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:005,mob,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Không</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:001,mob,-300,-220,0.8,0,,,,
+msg,0,<size=32>Hơn nữa、 số 1…… Alice là đứa bé như thế nào？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,300,-220,0.8,0,,,
+anm,tint,mob,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Để xem nào…… Cô ấy là hóa thân của cơn thịnh nộ không thể kiểm soát。Niềm đam mê mãnh liệt không thể dập tắt ấy chính là ‘Shiva’ mà tôi yêu quý。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,
+msg,0,<size=32>Tôi đã đặt mua đặc biệt đấy…… một Akasha tuyệt vời cách biệt với các bạn…… và con đường dẫn đến Brahman。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,300,-220,0.8,0,,,
+msg,0,<size=32>A、 Alice…… Art Man của chị cuối cùng cũng đã trưởng thành đến mức mang trong mình hạt giống sự sống rồi nhỉ…… Hahaha。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:004,mob,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Này、 Guru…… giết thể thành công thì được nhận tên、 thật sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,
+anm,tint,mob,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Ừ、 đúng vậy…… nhớ kỹ nhỉ？ Nếu là tố chất vượt qua Alice thì cũng có thể trở thành Alice。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,300,-220,0.8,0,,,
+msg,0,<size=32>Số 999 cũng muốn ‘Alice’ à？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,mob,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>………… Ừm</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:001,mob,-300,-220,0.8,0,,,,
+msg,0,<size=32>Em cũng có thể ra ngoài không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,
+anm,tint,mob,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Không、 không cần đâu。Vì sau khi công việc của số 998 kết thúc、 đến lượt chị mà？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,mob,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Công việc？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,300,-220,0.8,0,,,
+anm,tint,mob,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Làm ‘nguồn lây nhiễm’ đấy…… Bựt、 khụ khụ、 ừ、 ừ、 chỉ là trò vui nhỏ thôi…… – Nào。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,
+msg,0,<size=32>Alice、 Alice、 Alice…… chị sẽ trưởng thành qua sự lựa chọn。Bị đặt trước hai ‘Kama’、 chị sẽ ôm ấp mạnh mẽ sự ngưỡng mộ và dục vọng yêu đương。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,300,-220,0.8,0,,,
+msg,0,<size=32>A、 Alice mê lầm…… chị phải trở thành người lớn！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Số 999、 chị có hiểu không？ Tấm lòng cha mẹ cao cả này…… sự phấn khích của lòng tốt nhỏ nhoi vui mừng trước sự trưởng thành của đứa con……！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:005,mob,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Không、 không hiểu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:005,yuga,300,-220,0.8,0,,,
+anm,tint,mob,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>………… Vậy sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,mob,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Ừ、 Số 999 không hiểu đâu？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:003,yuga,300,-220,0.8,0,,,
+anm,tint,mob,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Vậy sao…… phiền nhỉ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,300,-220,0.8,0,,,
+msg,0,<size=32>Thôi thì、 được rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:001,mob,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Thế thì、 số 998 trở thành nguồn lây nhiễm sẽ ra sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,
+anm,tint,mob,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Hề hề、 lo lắng sao……？ Ừ、 ừ、 được thôi…… thỏa mãn sự tò mò là hành vi tuyệt vời。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:001,mob,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Không hẳn là lo lắng、 nhưng vì Guru có vẻ muốn nói nên em hỏi nhé？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,300,-220,0.8,0,,,
+anm,tint,mob,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Ngoan quá nhỉ…… Phải、 tôi đã tiến hành thí nghiệm tuyệt vời trên số 998♪ Một căn bệnh dịch ăn mòn tất cả trừ một loại máu nhất định – ‘Kali Avatara’。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,
+msg,0,<size=32>Đã tiêm thứ này vào số 998 đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,mob,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>A…… số 998、 sẽ chết nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,300,-220,0.8,0,,,
+anm,tint,mob,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Không、 vì các bạn đã được truyền ‘một loại máu nhất định’。Nếu có thể chiến thắng Alice và trở thành Alice thì sẽ sống sót。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:004,yuga,300,-220,0.8,0,,,
+msg,0,<size=32>Và nếu thua、 sẽ rải rắc bệnh dịch cùng với máu。Những Minashigo hứng máu của cô ấy…… sẽ chết trong vòng 24 tiếng……！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:001,mob,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Hừm…… Nếu muốn giết Minashigo thì không cần dùng số 998 cũng được mà。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,300,-220,0.8,0,,,
+anm,tint,mob,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Không không、 lần này quá trình mới là quan trọng。Vì mục đích của tôi không phải là tiêu diệt Black Knight và các bạn ấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,300,-220,0.8,0,,,
+msg,0,<size=32>Sự ‘tò mò’ của tôi giờ chỉ hướng đến sự trưởng thành của Alice thôi♪ Kể từ ngày Alice ra đời、 còn hơn cả Ngài Tai Họa – thú vị hơn nhiều。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:007,yuga,300,-220,0.8,0,,,
+msg,0,<size=32>A、 Alice…… chị chỉ là cái vỏ ‘Hư Không (Akasha)’ của Dũng sĩ Minashigo nhân tạo…… Phải、 cho đến mười năm trước thôi……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Từ khi nào nhỉ…… tôi đã nhìn chị chồng lên hình ảnh Thần binh Shiva。‘Niềm đam mê mãnh liệt’ mà chị mang trên vai đã cướp đi gần như toàn bộ sự hứng thú của tôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,300,-220,0.8,0,,,
+msg,0,<size=32>Vì chị、 ngay cả ‘Yuga của Universe muốn giết Ngài Tai Họa’ cũng có thể tồn tại…… sự tò mò đến mức ấy…… Hề hề hề hề。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600501/atlas/stand_b,body:006,mob,-300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+bg,adv/image/ef/black.jpg,1,255
+name,
+msg,0,
+endwait
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Tốt nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

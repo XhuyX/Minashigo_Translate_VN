@@ -1,0 +1,432 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+stopbgm,,,,,,,,,,,
+fadeinblack,0,,,,,,,,,,
+bg,adv/image/bg/bg0000705.jpg,0,,,,,,,,
+endwait,,,,,,,,,,,
+fadeoutblack,1.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_038.mp3,0,
+endwait,,,,,,,,,,,
+name, 
+playvoice,1,adv/sound/voice/adu224506_02_01.mp3
+msg,1,<size=32>お父様と共に行った“おちっち我慢調教”は、 結果だけを言えば失敗に終わってしまいました。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu224506_02_02.mp3
+msg,1,<size=32>ですが、ミカは落胆などという無意味なことはしません。 この経験を糧に、お勉強を続けていけばいいだけですから。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu224506_02_03.mp3
+msg,1,<size=32>それよりも今、大事なことは……――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/224506/atlas/stand_b,body:006,micha,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Michael</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu224506_02_04.mp3
+msg,1,<size=32>お父様……ミカがお漏らししたせいで、おちんちん苦しそうです♡ イきおしっこ、ぴゅうぴゅうするの見て……女の快楽を、目にして……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/224506/atlas/stand_b,body:005,micha,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu224506_02_05.mp3
+msg,1,<size=32>そうなってしまったのは……ミカの調教を優先して、 自分の快楽を我慢してくれていたせい……ですよね？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/224506/atlas/stand_b,body:001,micha,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu224506_02_06.mp3
+msg,1,<size=32>思えば、お父様はミカの“お漏らし癖”の 責任を、きちんと取ろうとしてくださいました……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/224506/atlas/stand_b,body:007,micha,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu224506_02_07.mp3
+msg,1,<size=32>今度は……ミカが、お父様を苦しめた責任を……いえ、 “誘惑した責任”を、取らなければいけませんよね……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Michael</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu224506_02_08.mp3
+msg,1,<size=32>こっちのお勉強は、人間よりもいっぱいしてます♡ お父様のおちんちんがしたいこと……知ってますから……ぁ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/down_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+name, 
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+stopbgm,0.5,,,,,,,,,,
+endwait
+name,
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+endwait
+sprite,adv/image/character/224506/image/201.jpg,still1,0,0,1,0.5
+endwait,
+playbgm,/adv/sound/bgm/bgm_020.mp3,0,
+endwait,,,,,,,,,,,
+name,<size=32>Michael</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu224506_02_09.mp3
+msg,1,<size=32>きゃ……♡ お父様は、ミカの身体をこのようにして、 乱暴にお使いになりたかったのですね……んふ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_10.mp3
+msg,1,<size=32>お父様の指、痕がつきそうなくらい、力強いです……♡ ぐっと捕まれると、ミカを求めている気持ち、伝わってきます♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/224506/image/202.jpg,still2,0,0,1,0.5
+endwait,
+spriteoff,still1,0
+endwait,
+playvoice,1,adv/sound/voice/adu224506_02_11.mp3
+msg,1,<size=32>ん、ぁ……ふぁ……♡ お尻、ふにふにって……♡ んふぅ……ぅ♡ じんわり、きもちいいのぉ……ひゃぅ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_12.mp3
+msg,1,<size=32>これまで、ミカのお尻には、そこまでイタズラをしてこなかったのに…… あ、ん……何故、突然目覚めてしまったのでしょうか……んぅぅ……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_13.mp3
+msg,1,<size=32>もちろん、ミカは全然構いませんよ……胸でも、おまんこでも…… どこであろうと、お父様に歓んでいただけるのは嬉しいことですから♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_14.mp3
+msg,1,<size=32>ミカは先ほど……お父様に気持ちよくしていただきましたから、 次はお父様が満足なさるまで、ミカがお付き合いいたします♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+name, 
+playvoice,1,adv/sound/voice/adu224506_02_15.mp3
+msg,1,<size=32>――ミカの言葉が情欲に火を点けたのか、 お尻を揉むお父様の手の動きが、少し大きくなりました。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu224506_02_16.mp3
+msg,1,<size=32>両脇からお尻の肉を寄せると、おまんこの入口がぐっと絞められ、 徐々にもどかしさが募っていきます。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/224506/image/201.jpg,still1,0,0,1,0.5
+endwait,
+spriteoff,still2,0
+endwait,
+name,<size=32>Michael</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu224506_02_17.mp3
+msg,1,<size=32>ん、ぁ……お父様が、おまんこごと、くにくにするから……♡ 聞こえますか……？ えっちな音、鳴っています……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_18.mp3
+msg,1,<size=32>ぴちゃぴちゃっていうの……おしっこじゃ、ないんですよ……♡ お父様を悦ばせるための、んぁ、ん……おつゆ、です……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu224506_02_19.mp3
+msg,1,<size=32>お父様はお尻を揉む動きだけでおまんこからおつゆを溢れさせながら、 この先へ進むためのお願いをミカにしてくださいます。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Michael</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu224506_02_20.mp3
+msg,1,<size=32>――……もちろんです♡ ミカも、お父様に挿れてほしいです♡ ミカのお尻もおまんこも、好きにしてください……お父様♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+flash,255,255,255,1,0.3,0.5
+endwait
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+sprite,adv/image/character/224506/image/203.jpg,still3,0,0,1,0.5
+endwait,
+spriteoff,still1,0
+endwait,
+playvoice,1,adv/sound/voice/adu224506_02_21.mp3
+msg,1,<size=32>ふやあぁぁぁぁぁぁっ……♡ ああふ、ぅぅっ、っく……♡ い、一気におちんちん、奥までぇ……♡ んぅぅぅ……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_22.mp3
+msg,1,<size=32>はう、く……んぁぁ、ひや……♡ すご、いいっ……♡ おまんこ、ごりごりって、えぐられて……ふあ、やぁ、あ、ぁぁぁ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_23.mp3
+msg,1,<size=32>（あぁ……♡ いつもより、乱暴で、激しいです……♡ 後ろから、獣のように……ミカのおしり、からだ、犯してます……♡）</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_24.mp3
+msg,1,<size=32>（子宮の入口、何度も、つついて……一番雌なところ、刺激して……♡ それほど、ミカに欲情してくれていたのですね……お父様♡）</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/224506/image/204.jpg,still4,0,0,1,0.5
+endwait,
+spriteoff,still3,0
+endwait,
+playvoice,1,adv/sound/voice/adu224506_02_25.mp3
+msg,1,<size=32>んあぁうっ♡ お尻もんで、おまんこの穴ひろげるの、だめぇっ♡ はなれちゃう、おちんちん、はなれちゃいますから、ああぁ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_26.mp3
+msg,1,<size=32>んふぅん♡ きゅってとじられるの、すき♡ すきです♡ はぅぅ、いっぱいくっつきます♡ かってに、おまんこしまります♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_27.mp3
+msg,1,<size=32>んやぁ、ぁぁ……そとから、くにくにされるの、へんなかんじです♡ ぜんごも、さゆうも、しげきされて♡ かんかく、なくなりそうです♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_28.mp3
+msg,1,<size=32>ふあ、ああうっ……んぁ、あぁぁっ……♡ ミカも、うちがわで おちんちん、きゅって、しめちゃってます♡ あ、んやぁ、あぁん♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_29.mp3
+msg,1,<size=32>んん♡ お父様のこと、離さないって、おまんこのなかで、 しがみついて、しまってぇ♡ あ、ぁっふ♡ ふぁ、あ、あっ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/224506/image/203.jpg,still3,0,0,1,0.5
+endwait,
+spriteoff,still4,0
+endwait,
+playvoice,1,adv/sound/voice/adu224506_02_30.mp3
+msg,1,<size=32>んああああっ♡ ぅあ♡ ひぅ♡ あ、ぁ、あーっ♡ ごちゅんって、奥ぅ♡ あ、ふぁ♡ んぁ、んうぅぅっ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_31.mp3
+msg,1,<size=32>あ、溢れて、くぅ♡ あ♡ ふあ♡ きもちいいの、どんどん♡ うしろから、ずこずこされてぇ♡ んぁ♡ あ♡ くぅううん♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_32.mp3
+msg,1,<size=32>ひあぁ、ああう、く、ふやぁ♡ あ、ふぁ、んあああっ♡ なんで、うしろえっち、こんなに、きもちいいんですかぁ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_33.mp3
+msg,1,<size=32>ミカが、お父様のこと、んあうん♡ 気持ちよくさせて、 満足させないと、いけないのにい……♡ ひあぁ、あ、ぁぁぁ、ぅぅん♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/224506/image/205.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still3,0
+endwait,
+playvoice,1,adv/sound/voice/adu224506_02_34.mp3
+msg,1,<size=32>んああぁあぁっ♡ ひふっ、ぅぅ、んっ♡ あ、あ、あ、はあ♡ おとうしゃまっ、どうして、もっとはげしくっ、ううっ、っふ、ぅん♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_35.mp3
+msg,1,<size=32>おく♡ おちんちんで♡ なんかいも♡ ちゅー♡ きす♡ はぁふ♡ んあ♡ く、ふう♡ ぷちゅって、とどいてるぅ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_36.mp3
+msg,1,<size=32>ああひ、しょんなこと、したら、んぅううっ♡ ミカのおまんこ、 ますますっ、ほんきになりますっ♡ んう、んああ♡ あーっ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/224506/image/206.jpg,still6,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+playvoice,1,adv/sound/voice/adu224506_02_37.mp3
+msg,1,<size=32>ふやあぁう♡ んあ、あっ、ああっ♡ ぞわぞわするの、 おおきくなってます♡ しきゅうおりて、むずむずとまらなくてぇ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_38.mp3
+msg,1,<size=32>んああう、ふぅ♡ んぅぅ、♡ し、しってる♡ これ、しってるぅ♡ ミカ、ちゃんとべんきょうしたから、しってますぅ♡ ああっ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_39.mp3
+msg,1,<size=32>ああ、は♡ ひは、ぁ♡ ミカのおまんこ、ほしがってる♡ ぁ♡ だいすきな人のせーし、ほしがってますぅ♡ んぁ♡ ふああっ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_40.mp3
+msg,1,<size=32>はぁぁ、ああうん♡ せーしもらいながら、なかで、イこうとしてます♡ おまんこ、おちんちんとせーしほしがるの、とまらないです♡ ひやあ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_41.mp3
+msg,1,<size=32>ください♡ ミカのしきゅうに、せーし、そそいでください♡ ひあう、んんふ♡ んあ、や、ああ♡ ああひ、ふや♡ はあ、ああう♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_42.mp3
+msg,1,<size=32>おと、お父様と、んんぅ♡ いっしょに、さいごまで、ひああああっ♡ きもちよくなりたいです♡ んあ、や♡ はあう、んぅん♡ あ♡ あ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_43.mp3
+msg,1,<size=32>ひゃふぅぅぅんっ♡ おく、ずんずんずんずん♡ だそうとしてます♡ しゃせいのうごき♡ も、くる♡ きます♡ きますう♡ んんんん♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_44.mp3
+msg,1,<size=32>ふああ、ああう♡ んあ、ああっ♡ おとう、しゃまあ♡ んあ、あひ、ひあ、ああぅ♡ ん、ぁあああぁぁああぁぁ……――♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+flash,255,255,255,4,0.3,1.0
+endwait
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+sprite,adv/image/character/224506/image/207.jpg,still7,0,0,1,0.5
+endwait,
+spriteoff,still6,0
+endwait,
+playvoice,1,adv/sound/voice/adu224506_02_45.mp3
+msg,1,<size=32>はああああぁぁぁぁ♡ ひぁあああぁぁぁぁぁ……っ♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_46.mp3
+msg,1,<size=32>（あ、ぁぁぁ……びゅーって、でてるのが、おくまで、しみこんで……♡ おまんこ、じわぁぁって、あったかくなっていきます……♡）</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/224506/image/208.jpg,still8,0,0,1,0.5
+endwait,
+spriteoff,still7,0
+endwait,
+playvoice,1,adv/sound/voice/adu224506_02_47.mp3
+msg,1,<size=32>ふぁ、ぁ……あぁぁ、ぁぁ……はぁ……おしっこ、だすくらい…… せーし、だされるの……はぁ……ぁぁ……きもち、よかったです……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_48.mp3
+msg,1,<size=32>À… ừm…… đầu óc em cứ lâng lâng…… chẳng nghĩ được gì cả……♡ À、 à……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/224506/image/210.jpg,still10,0,0,1,0.5
+endwait,
+spriteoff,still8,0
+endwait,
+playvoice,1,adv/sound/voice/adu224506_02_49.mp3
+msg,1,<size=32>Haa、 ừm♡ Phù… phù、 ừm……♡ Âm hộ…… vẫn mở mà không khép lại được……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_50.mp3
+msg,1,<size=32>Thứ to lớn như vậy lại ở trong người Mika…… phù…… phù…… là thật……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/224506/image/209.jpg,still9,0,0,1,0.5
+endwait,
+spriteoff,still10,0
+endwait,
+playvoice,1,adv/sound/voice/adu224506_02_51.mp3
+msg,1,<size=32>Ba cũng cùng em tận hưởng khoái cảm、 và cho em thấy thật nhiều dấu hiệu của sự thỏa mãn…… em rất vui♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_52.mp3
+msg,1,<size=32>Ba nói rất thích cả mông của Mika nữa……♡ Em lại học thêm được một bài học bổ ích…… em thật hạnh phúc♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224506_02_53.mp3
+msg,1,<size=32>Từ giờ trở đi em cũng muốn tìm hiểu ba thật nhiều như thế này…… và mong ba cũng sẽ tìm hiểu Mika nhiều hơn nữa……♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+endwait,,,,,,,,,,,
+bg,color_0_0_0,0,255
+endwait,,,,,,,,,,,
+spriteoff,all,1
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Michael</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu224506_02_54.mp3
+msg,1,<size=32>Mãi mãi、 mãi mãi、 cho đến khi chúng ta hiểu hết về nhau…… chúng ta sẽ cứ thế này、 yêu thương nhau…… và cùng nhau tận hưởng khoái cảm thật nhiều nhé―― Ba♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+
+
+fadeinblack,0.5
+endwait
+name, 
+endwmsg, 
+spriteoff,all,0.5
+endwait
+bgoff,1.0
+stopbgm
+endwait

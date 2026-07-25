@@ -1,0 +1,645 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+stopbgm,,,,,,,,,,,
+fadeinblack,0,,,,,,,,,,
+bg,adv/image/bg/bg0001103.jpg,0,,,,,,,,
+endwait,,,,,,,,,,,
+fadeoutblack,1.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_075.mp3,0,
+endwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu224701_02_01.mp3
+msg,1,<size=32>— Ngài đã ban cho tôi mọi điều tôi ước。Ngài lấp đầy nỗi cô đơn của một hiện tượng đơn thuần、 thực hiện ước mơ、 và cho tôi cảm nhận được tình yêu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,uri1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/224701/atlas/stand_b,body:001,uri2,0,0,0,0,,,,
+imgconf,uri2,uri1,-180,-810,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name,<size=32>Su</size>,,,,,,,,,,
+msg,0,<size=32>— Chụt♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/224701/atlas/stand_b,body:003,uri2,0,0,0,0,,,,
+imgconf,uri2,uri1,-180,-810,,,0,2,2,0
+endwait,,,,,,,,,,,
+name,<size=30>純情乙女熾天使のオーラ</size>,
+msg,0,<size=32>— Em thích anh♡ Em thích anh♡ Em thích thích anh♡ Em thích anh♡ Em thích thích anh♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,dan1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:007,dan2,0,0,0,0,,,,
+imgconf,dan2,dan1,0,-1000,,,0,1.5,1.5,0.5
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>— —…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/224701/atlas/stand_b,body:006,uri,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Uriel</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu224701_02_02.mp3
+msg,1,<size=32>— …Em phải về rồi sao ạ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,uri1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/224701/atlas/stand_b,body:007,uri2,0,0,0,0,,,,
+imgconf,uri2,uri1,-180,-810,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name, 
+playvoice,1,adv/sound/voice/adu224701_02_03.mp3
+msg,1,<size=32>Vì con đã được Ba thực hiện thêm một ước mơ nữa、 con vui quá、 hạnh phúc quá、 chắc chắn đêm nay con sẽ không ngủ được mất。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+
+name,
+msg,0,
+spriteoff,all,0.5
+endwait
+playse,/adv/sound/se/gate_1.mp3
+endwait
+bg,color_0_0_0,1,255
+endwait
+bg,adv/image/bg/bg0000303.jpg,1,255
+endwait
+
+
+name,
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+endwait
+bg,color_0_0_0,1,255
+endwait
+bg,adv/image/bg/bg5004104.jpg,1,255
+endwait
+
+
+name,
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+endwait
+bg,color_0_0_0,1,255
+endwait
+bg,adv/image/bg/bg0000703.jpg,1,255
+endwait
+
+
+name,
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+stopbgm,0.5,,,,,,,,,,
+endwait
+
+name,
+msg,0,
+endwait
+bg,adv/image/bg/bg0000705.jpg,2,255
+endwait
+
+
+playse,/adv/sound/se/cotton_1.mp3
+endwait
+wait,1
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,uri1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/224701/atlas/stand_b,body:004,uri2,0,0,0,0,,,,
+imgconf,uri2,uri1,-180,-890,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name,<size=32>押し倒された天使</size>,
+msg,0,<size=32>— *chớp mắt*</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+wait,1
+endwait,,,,,,,,,,,
+sprite,adv/image/character/224701/image/201.jpg,still1,0,0,1,0.5
+endwait,
+playbgm,/adv/sound/bgm/bgm_020.mp3,0,
+endwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu224701_02_04.mp3
+msg,1,<size=32>Bị xô ngã xuống giường cùng với cái đà cởi bỏ đồ lót、 tôi ngơ ngác ngước nhìn khuôn mặt Ba…… hơi khó nhìn một chút vì bị cặp tuyết lê cản trở。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu224701_02_05.mp3
+msg,1,<size=32>Không、 không phải lúc để nhìn kỹ Ba đang cởi đồ。Đây… đây chẳng lẽ là cái chuyện sinh em bé sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Uriel</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu224701_02_06.mp3
+msg,1,<size=32>— (Cố gắng sinh con、 cố gắng nuôi nấng nhé)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu224701_02_07.mp3
+msg,1,<size=32>— (Không phải… Ơ？ Hẹn hò lần thứ 3 thì có được làm không nhỉ？ Nắm tay、 bày tỏ tình cảm、 hôn… Sau đó thì…)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>思考停止純情天使</size>,
+msg,0,<size=32>— …………？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>夢見がち乙女天使</size>,
+msg,0,<size=32>— ？？？？？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/224701/image/202.jpg,still2,0,0,1,0.5
+endwait,
+spriteoff,still1,0
+endwait,
+name,<size=32>Uriel</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu224701_02_08.mp3
+msg,1,<size=32>— Hức… a… Ba… Ba đang chạm vào ngực em♡ Không được… Vẫn… Vẫn chưa được đâu ạ… — A♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_09.mp3
+msg,1,<size=32>— Những lời thỉnh cầu dâm đãng như vậy… Em nghĩ là mình chưa từng nói…♡ Em đã muốn biết、 nhưng mà、 cần thêm thời gian… Vậy mà♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/224701/image/203.jpg,still3,0,0,1,0.5
+endwait,
+spriteoff,still2,0
+endwait,
+playvoice,1,adv/sound/voice/adu224701_02_10.mp3
+msg,1,<size=32>— Em không thể trốn thoát được nữa rồi… Bị ghì chặt mạnh mẽ thế này… Đôi cánh của em、 cũng vì ngưỡng mộ con người… mà đã bị xóa đi rồi… Và… ừm… vì vậy…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/224701/image/202.jpg,still2,0,0,1,0.5
+endwait,
+spriteoff,still3,0
+endwait,
+playvoice,1,adv/sound/voice/adu224701_02_11.mp3
+msg,1,<size=32>— A… *chụt*♡ Ưm… Ưm…♡ Ưm… hừ… Hừ…♡ Em không có ướt át♡ Sao… Sao anh lại nói những lời đáng xấu hổ… Anh thật là… xấu xa♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_12.mp3
+msg,1,<size=32>— Ưm… hừ♡ Hừ…♡ Ưm、 ưm…♡ Hừ♡ Ba♡ Em không muốn♡ Tự dưng lại nóng ran… Vì Ba đè lên người em…♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_13.mp3
+msg,1,<size=32>— A… ưm♡ Hừ…♡ Em… em không có ra♡ Sữa mẹ từ… ngực em♡ Em không có cơ thể dâm đãng như vậy đâu♡ Thật… thật mà… A♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_14.mp3
+msg,1,<size=32>— (Cứ từ từ… chỉ là bị xoa bóp thôi mà… sao vậy♡ Chỉ cần nghĩ đến việc sắp làm chuyện ấy với Ba thôi mà… cơ thể em… ừm♡)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu224701_02_15.mp3
+msg,1,<size=32>Từ khi nhập xác、 tôi càng ngày càng yêu Ba、 Ba xoa ngực tôi、 làm dương vật của Ba cương cứng、 bầu không khí trở nên như không còn cách nào khác ngoài việc làm chuyện ấy —</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/224701/image/203.jpg,still3,0,0,1,0.5
+endwait,
+spriteoff,still2,0
+endwait,
+name,<size=32>Uriel</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu224701_02_16.mp3
+msg,1,<size=32>— Ba phải nhẹ nhàng với em chứ… Em sẽ ghét Ba mất♡ Với cả… nếu em có lỡ phát ra tiếng động lạ thì đừng cười em nhé… Hứa với em đi？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_17.mp3
+msg,1,<size=32>— Em… em cũng… thích… Ba♡ Em rất thích Ba… — ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/cotton_1.mp3
+endwait
+wait,1
+endwait,,,,,,,,,,,
+sprite,adv/image/character/224701/image/204.jpg,still4,0,0,1,0.5
+endwait,
+spriteoff,still3,0
+endwait,
+playvoice,1,adv/sound/voice/adu224701_02_18.mp3
+msg,1,<size=32>— A！ Ưm… ưm… Ha… a… a… A！ Phải xé ra…！♡ Lần đầu tiên… Ha！ A！ A！ Ha！ Hi！ A！♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu224701_02_19.mp3
+msg,1,<size=32>— (Thích♡ Thích thích♡ Thích♡ Đau♡ Thích♡ A♡ Xé ra♡ Dương vật của Ba、 thật sự♡ Lớn như vậy、 thật sự… A♡)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_20.mp3
+msg,1,<size=32>— Ha！ Hừ♡ Ưm♡ Ưm…♡ Hừ♡ Ưm…♡ Hừ♡ Ba♡ Sữa… chảy ra rồi♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_21.mp3
+msg,1,<size=32>— Người nói yêu em♡ Cảm nhận dương vật của Ba♡ Trở thành một♡ Hãy chạm vào Uriel thật chặt♡ Chúng ta đang kết nối♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_22.mp3
+msg,1,<size=32>— Ba♡ A♡ Vẫn còn♡ Phần trong cùng♡ Nơi sâu nhất♡ Chỉ của Ba♡ Trong bụng mẹ♡ A♡ Hi！ Sao… sao lại có thứ gì đó♡ Sắp ra rồi♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_23.mp3
+msg,1,<size=32>— Đáng sợ♡ Ba♡ Mau lên♡ Mau kết nối hơn nữa đi… A♡ Fa♡ A♡ Tuyết lê♡ Ưm！ Sắp ra rồi♡ Đáng sợ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+flash,255,255,255,1,0.3,0.5
+endwait
+playse,/adv/sound/se/heart_1.mp3
+endwait
+sprite,adv/image/character/224701/image/205.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still4,0
+endwait,
+playvoice,1,adv/sound/voice/adu224701_02_24.mp3
+msg,1,<size=32>— Ưm… — Ưm、 ưm♡♡♡ Ưm♡ Ha！ Hi！ Ưm、 ưm♡ Hừ♡ Hừ♡ Ưm♡ Ưm？ Ưm、 a… a…♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu224701_02_25.mp3
+msg,1,<size=32>Ba dán chặt vào tử cung、 lọc cọc、 bên trong、 bên trong âm đạo、 dính chặt vô cùng、 vừa khít、 hạnh phúc…… Sao lại có thứ gì đó… ra rồi？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Uriel</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu224701_02_26.mp3
+msg,1,<size=32>— (Giật mình、 xì… không phải là ngực？ Cái gì？ Sao vậy？ A♡ Ưm♡ Giọng kỳ lạ♡ Không phải♡ Nước tiểu♡ Xì xì♡♡♡)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_27.mp3
+msg,1,<size=32>— Dương vật của Ba… Cảm thấy… dễ chịu？ A…… Sao vậy？ A！ Ưm♡ Hừ♡ Đau… A？ A♡ Ưm♡ Ha♡ Sao mà không dừng lại được♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/224701/image/207.jpg,still7,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+playvoice,1,adv/sound/voice/adu224701_02_28.mp3
+msg,1,<size=32>— Ưm！ A♡ A♡ Dừng lại đi Ba♡ Dừng lại đi♡ Ba♡ Đừng rút ra♡ A♡ A♡ Nó dính chặt không rời ra được♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_29.mp3
+msg,1,<size=32>— Đáng sợ♡ Rùng mình♡ Đầu tôi đau như búa bổ♡ Sắp tới rồi♡ Fa、 a…… a♡ Hi！ A♡ Dài quá♡♡♡ Ưm！ A♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/224701/image/206.jpg,still6,0,0,1,0.5
+endwait,
+spriteoff,still7,0
+endwait,
+playvoice,1,adv/sound/voice/adu224701_02_30.mp3
+msg,1,<size=32>— Hừ♡ Hi♡ Hi、 a♡ A♡ Sữa♡ Ra cùng nhau rồi♡ A♡ Ưm♡ Ưm♡ Không được♡ Bây giờ♡ Không được vắt ra… A♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_31.mp3
+msg,1,<size=32>— Dương vật của Ba、 đợi đã♡ Lần nữa thôi là sẽ có thứ gì đó khủng khiếp lại đến♡ Lại nữa♡ Đầu tôi sẽ đầy Ba♡ Cái này không được♡ Không được♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/224701/image/208.jpg,still8,0,0,1,0.5
+endwait,
+spriteoff,still6,0
+endwait,
+playvoice,1,adv/sound/voice/adu224701_02_32.mp3
+msg,1,<size=32>— Không được――Ưm♡ Ơ♡ Ưm！ Ồôôôôôôôôôôっ♡ Ô…っ♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_33.mp3
+msg,1,<size=32>— Ưm！ Hừ♡ Hừ♡ Hừ♡ A♡ A！ Ưm！ A♡ Dừng lại đi♡ Đang chảy ra♡ Cả hai đều bắn ra♡ Có thứ gì đó đang ra♡ Đợi đã♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_34.mp3
+msg,1,<size=32>— Ưm、 a♡ A♡ Dương vật♡ Dài quá♡ Kéo lê♡ Ưm！ Ưm♡ Đừng làm♡ Sẽ bị bỏng mất♡ Đừng làm bỏng âm đạo♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/224701/image/206.jpg,still6,0,0,1,0.5
+endwait,
+spriteoff,still8,0
+endwait,
+playvoice,1,adv/sound/voice/adu224701_02_35.mp3
+msg,1,<size=32>— Ưm、 ưm♡ Ưm…♡ Bên trong♡ Nặng trĩu♡♡♡ Ưm！ Hừ… Hừ♡ Hừ♡ Xoa xoa♡ Sẽ bị đỏ lên♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_36.mp3
+msg,1,<size=32>— Hừ♡ Ưm♡ Hừ♡ Cứ đến mãi♡ Thật dễ chịu♡ Thật khủng khiếp♡ Đầu tôi♡ Bị dương vật đẩy、 đầu tôi quay cuồng…… A…… A！♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/224701/image/207.jpg,still7,0,0,1,0.5
+endwait,
+spriteoff,still6,0
+endwait,
+playvoice,1,adv/sound/voice/adu224701_02_37.mp3
+msg,1,<size=32>— Ha… Ha！ Cuối cùng cũng dừng lại…… A♡ A♡ Lại rút ra sao♡ Fa！ A♡ A♡ Sữa vẫn còn chảy không ngừng♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_38.mp3
+msg,1,<size=32>— Lần đầu tiên♡ Đây là lần đầu tiên♡ Cảm giác dễ chịu thế này thật khác♡ Tôi đã muốn có em bé♡ Nhưng không phải vì thứ khủng khiếp này♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/224701/image/206.jpg,still6,0,0,1,0.5
+endwait,
+spriteoff,still7,0
+endwait,
+playvoice,1,adv/sound/voice/adu224701_02_39.mp3
+msg,1,<size=32>— A！♡ A！ Ưm！ A♡ A♡ Dương vật、 lại nữa♡♡♡ Ha！ Hi！ Ưm！ Ưm、 Ưm、 Ưm、 A、 A！♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_40.mp3
+msg,1,<size=32>— Không phải♡ Em bé không phải như thế này♡ Không được♡ Thứ khủng khiếp này♡ Em bé♡ Không phải như thế này♡ Thứ dâm đãng này♡ Không được♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_41.mp3
+msg,1,<size=32>— Ba♡ Em muốn có thật nhiều em bé♡ Em muốn♡ Nhưng không được♡♡♡ Nếu làm điều này♡ Em sẽ phải làm chuyện ấy với Ba thật nhiều♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/224701/image/208.jpg,still8,0,0,1,0.5
+endwait,
+spriteoff,still6,0
+endwait,
+playvoice,1,adv/sound/voice/adu224701_02_42.mp3
+msg,1,<size=32>Ư-ưh♡ Hí♡ Ngưn♡ A♡ Aaaaaa♡♡♡ Ư-ưh♡ Lại♡ Tí tách♡ Tí tách♡ Bóp nát♡ Sao nào♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_43.mp3
+msg,1,<size=32>Ư-ưh♡ Dễ thương♡ Ý cậu♡ Bây giờ♡ Bây giờ♡ Ngưn♡ Ư-ưh♡ Lại♡ Ư-ưh♡ Ôôô♡ Ôôôô♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/224701/image/206.jpg,still6,0,0,1,0.5
+endwait,
+spriteoff,still8,0
+endwait,
+playvoice,1,adv/sound/voice/adu224701_02_44.mp3
+msg,1,<size=32>Giọng giống ếch♡ Sự sống♡ Đen tối♡ Đều ra hết rồi♡ Xấu xí♡ Đều ra hết♡ Với ba♡ Sao nào♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_45.mp3
+msg,1,<size=32>Sợ♡ Mà♡ Không muốn bị ghét♡ Sao nào♡ Sao ba♡ Lại bóp♡ Chỗ đó♡ Động đậy nhiều thế♡ Sao nào♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/224701/image/207.jpg,still7,0,0,1,0.5
+endwait,
+spriteoff,still6,0
+endwait,
+playvoice,1,adv/sound/voice/adu224701_02_46.mp3
+msg,1,<size=32>Không♡ Dễ thương♡ Không có♡ Ngưn♡ Thích♡ Thích đi♡ Ngưn♡ Chỗ đó♡ Nhanh quá♡ Cố lên nào♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_47.mp3
+msg,1,<size=32>Chỗ đó♡ Tí tách♡ Afu♡ Fuh♡ Sướng quá♡ Ba cũng♡ Tốt chứ♡ Thật bẩn♡ Mặt♡ Mặt kỳ lạ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_48.mp3
+msg,1,<size=32>Ra vậy♡ Yêu là♡ Như thế này♡ Ha♡ Như thế này♡ Bẩn thỉu♡ Tuyệt vời♡ Đau đớn♡ Hạnh phúc♡ A ha♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/224701/image/208.jpg,still8,0,0,1,0.5
+endwait,
+spriteoff,still7,0
+endwait,
+playvoice,1,adv/sound/voice/adu224701_02_49.mp3
+msg,1,<size=32>Ư-ưh♡ Ngưn♡ Ôôôô♡♡♡ Ngưn♡ Ư-ưh♡ Thích♡ Thích lắm♡ Ba♡ Ba♡ A♡ Sướng quá♡ Ba♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_50.mp3
+msg,1,<size=32>Thôi♡ Không được♡ Ngưn♡ Giọng không được♡ Đang ra♡♡♡ Mặt không được♡ Sữa mẹ♡ Cái đó♡ Đều bắn ra ngoài♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_51.mp3
+msg,1,<size=32>Ba cũng muốn♡ Được♡ Cho con xin♡ Thích♡ Thích lắm♡ Cho con xin♡ Em bé♡ Chỗ này♡ Chỗ này♡ A♡ Aaaaaa♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+flash,255,255,255,4,0.3,1.0
+endwait
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+sprite,adv/image/character/224701/image/209.jpg,still9,0,0,1,0.5
+endwait,
+spriteoff,still8,0
+endwait,
+playvoice,1,adv/sound/voice/adu224701_02_52.mp3
+msg,1,<size=32>Aaaaaaaaaaaaaaaaaaaaaa♡ A♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_53.mp3
+msg,1,<size=32>Fuhí♡ Hít♡ Kuhí♡ Hín♡ Ngưn♡ Ô♡♡♡ Ư-ưh♡ Túi em bé♡ Bắn♡ Đang bắn ra ngoài♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/224701/image/210.jpg,still10,0,0,1,0.5
+endwait,
+spriteoff,still9,0
+endwait,
+playvoice,1,adv/sound/voice/adu224701_02_54.mp3
+msg,1,<size=32>Tí tách♡ Tinh dịch♡ Tinh dịch của ba♡ Ahe♡ Heh♡ Bụng♡ Nặng quá♡ Ư-ưh♡ Vỡ ra♡ Cảm nhận ba♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_55.mp3
+msg,1,<size=32>Run rẩy♡ Phụt phụt♡ Cái gì kỳ lạ♡ Không dừng lại♡ Hahe♡ Giống sữa♡ Và nước tiểu♡ Bẩn hết rồi♡ Tinh dịch♡ Tràn ra♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/224701/image/211.jpg,still11,0,0,1,0.5
+endwait,
+spriteoff,still10,0
+endwait,
+playvoice,1,adv/sound/voice/adu224701_02_56.mp3
+msg,1,<size=32>Haí♡ Ưn♡ Hí♡ Nhe♡ Ehe♡ Ehehe♡♡♡ Của người mình thích♡ Của ba♡ Ưn phu♡ Ahehe♡ Vui quá♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_57.mp3
+msg,1,<size=32>Khiêu dâm♡ Thật là♡ Quá sức♡ Nên sợ♡ Chuyện đáng sợ như thế này♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_58.mp3
+msg,1,<size=32>Chuyện♡ Sướng như thế♡ Làm rồi♡ Nếu chưa kết hôn♡ Sẽ không được♡ Người ta nói♡ Cũng có chút♡ Hiểu được♡ Ưn phu♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu224701_02_59.mp3
+msg,1,<size=32>Lý do♡ Không được làm với 'ba'♡ Chắc là♡ Cũng có thật♡ Nhưng mà♡ Đành chịu thôi nhỉ♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+bg,color_0_0_0,0,255
+endwait,,,,,,,,,,,
+spriteoff,all,1
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Uriel</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu224701_02_60.mp3
+msg,1,<size=32>Con và em bé♡ Hãy tạo ra thật nhiều nhé♡ Ba♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+
+
+fadeinblack,0.5
+endwait
+name, 
+endwmsg, 
+spriteoff,all,0.5
+endwait
+bgoff,1.0
+stopbgm
+endwait

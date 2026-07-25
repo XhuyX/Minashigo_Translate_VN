@@ -1,0 +1,36 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+msg,0,
+name,,,,,,,,,,
+bg,color_0_0_0,0.5,125
+endwait
+
+playbgm,adv/sound/bgm/bgm_003.mp3,0.5
+endwait,,,,,
+
+sprite,adv/image/tutorial/helpMark.png,help1,-189,311,0.5,0.0,-10,313
+anm,scale,help1,1.0_1.0,0,0
+sprite,adv/image/tutorial/up.png,up,-200,225,0.5.0,0,-10,230,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:001,kidwe,-60,-100,0.8,0.5,,,,
+endwait,,,,,
+
+shake,2.0,1000,0,10,up
+shake,2.0,1000,0,10,kidwe
+
+msgwin,on
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,1,<size=32>Về các chức năng trong game、 bạn có thể xem tại mục 'Trợ giúp' ở đây。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,1,<size=32>Nếu xem hết phần trợ giúp、 bạn sẽ nhận được 'Huyết lệ thạch'、 nên hãy thử xem qua một lần。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+endif,,,,,,,,,,,
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+stopbgm,0,
+spriteoff,all,0,,,,,,,,,
+endwait,,,,,,,,,,,
+

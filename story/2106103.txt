@@ -1,0 +1,619 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+stopbgm,,,,,,,,,,,
+fadeinblack,0,,,,,,,,,,
+bg,adv/image/bg/bg0000501.jpg,0,255
+endwait,,,,,,,,,,,
+fadeoutblack,1.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_018.mp3,0,
+endwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>Ngày hôm đó、 có một tuyên bố từ Reishiki và Black Knight。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>Giai đoạn thứ sáu của 'Chiến dịch Orphans Over'。Khoảnh khắc anh hùng ra đời——quyết định tiến công vào Tsuinomandara。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,0.6,,,,,,,,,,
+endwait,,,,,
+
+bg,adv/image/bg/bg0000302.jpg,0,255
+endwait,,,,,
+
+fadeoutblack,0.6,,,,,,,,,,
+endwait,,,,,
+
+name,
+msg,0,<size=32>Những người được triệu tập là ba Minasigo được cho là có tư cách anh hùng、 đã từng đi du hành để tiêu diệt Ma Vương。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>Đối với việc tuyển chọn Draco Sheik、 người được gọi là Minasigo tiên tri、 cô gái lên tiếng phản đối là……——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>——Tại sao lại là ba người？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Alice……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Còn Draco thì sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Đứa bé đó sẽ không tham gia chiến dịch này đâu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:003,dora,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Chính xác mà nói、 là 'không thể'……Alice。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:002,dora,0,-220,0.8,0,,,,
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Tôi không có tư cách để trở thành anh hùng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Khoan đã…… Ý cậu là sao？ Cậu cũng là Minasigo mà。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:000,dora,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Ừ、 không sai。Tư cách thành anh hùng…… có hai điều kiện tiên quyết lớn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Thứ nhất là 'thể xác' được rèn luyện đến mức chịu được áp lực chết chóc của tâm chấn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:001,dora,0,-220,0.8,0,,,,
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Thứ hai là 'tinh thần lực' được rèn luyện vượt xa con người。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Tóm lại、 cả thể xác và tinh thần đều mạnh là được đúng không？ Vậy thì cậu cũng……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:006,dora,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Về thể xác thì chắc ổn rồi。Nhưng điều kiện tinh thần lực thì không thể thỏa mãn…… không、 là đã không thể thỏa mãn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Đã không thể thỏa mãn……——Không lẽ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:004,dora,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Ừ。Tôi đã nhận nghi thức anh hùng ở một vũ trụ khác。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Tôi cũng đã từng đến vùng đất Akatsuki Gekkou một lần。Đã sớm rồi……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:001,dora,0,-220,0.8,0,,,,
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Tinh thần lực、 nói cách khác là bản sắc của chính mình。Là tâm hồn quý giá để bản thân là chính mình。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Đối với Chiến thần thì giống như thứ gọi là hạt nhân…… có thể nói là hạt nhân của Minasigo vậy。Đó là thứ mà Da Fune và Yuga gọi là tố chất。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:005,dora,0,-220,0.8,0,,,,
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Jeanne là thuần khiết。Đó là tình yêu thuần túy、 cũng là can đảm tha thứ cho kẻ đáng ghét。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>……ừm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:000,dora,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Tố chất anh hùng của Hiko là trung thành của chó、 trí tuệ của khỉ、 dũng khí của chim trĩ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:006,dora,0,-220,0.8,0,,,,
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Hai trong số đó đã bị Da Fune cướp đi、 biến thành Chiến thần gọi là Sukai và Asu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Bằng cách đánh bại chúng、 có thể lấy lại được。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:004,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Trí tuệ và…… dũng khí nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:001,dora,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Và…… Alice đã có được tố chất nhờ vụ Hạt giống Sự sống。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,dora2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:001,dora1,0,0,0,0,,,,
+imgconf,dora1,dora2,130,-800,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Tố chất đó chính là 'tự lập'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:001,dora,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Nó nằm ở phía trước con đường mà cậu đã chọn bằng tình yêu thương vì Shogun。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Hử。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:003,dora,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>……Phản ứng nhạt nhẽo vậy、 nhưng đây là chuyện tuyệt vời đấy nhé？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Đứng bằng đôi chân của mình thì có gì đặc biệt chứ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:001,dora,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Alice、 đây là suy đoán thôi…… nhưng sự lựa chọn của cậu đến tai ương cũng không thể đoán trước、 tôi cảm thấy có một khả năng to lớn nào đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Hừm～</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:006,dora,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Dù sao thì……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:000,dora,0,-220,0.8,0,,,,
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Những tố chất này sẽ là la bàn、 dẫn dắt các cậu thành anh hùng ở bên kia Tsuinomandara、 tại 'Akatsuki Gekkou'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Tôi cũng từng có tố chất đó。Và đã nhận thử thách ở bên kia Akatsuki Gekkou。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:006,dora,0,-220,0.8,0,,,,
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Ở đó、 sẽ phải đối diện với quá khứ của mình。Hoặc là…… với 'tương lai của mình' nữa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:002,dora,0,-220,0.8,0,,,,
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Trường hợp của tôi…… là chuyện liên quan đến cái chết của cha mẹ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:009,jan,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Cha và…… Mẹ……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:003,dora,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Ừ…… nhưng tôi đã vứt bỏ tố chất、 nên không thể vượt qua thử thách được。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:013,arice,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Vậy thì đi nhặt nó về không được sao？ Dù không biết cậu đã vứt nó ở đâu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:002,dora,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Đáng tiếc、 có vẻ như đã bị một đứa trẻ khác nhặt mất rồi。Tôi không còn cảm giác có thể lấy lại được nữa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:010,jan,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:004,dora,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>……Tố chất đó…… không、 là lời hứa nhỉ。Đó là thứ do chính tôi vứt bỏ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Nghiệp đó…… chỉ cần tôi còn là tôi、 sẽ phải tiếp tục gánh vác。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:001,dora,0,-220,0.8,0,,,,
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Sự 'tự trách' đó sẽ cản trở tôi trở thành anh hùng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:002,dora,0,-220,0.8,0,,,,
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Vì vậy、 tôi đã không thể trở thành anh hùng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:011,arice,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Tóm lại là cậu không có tự tin đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:007,dora,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>À、 ừm… chuyện là vậy đó</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Gì thế… nếu vậy thì tha thứ cho bản thân chẳng phải tốt sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:005,dora,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Tha thứ cho bản thân…？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:008,arice,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Phải。Nghĩa là tố chất anh hùng vốn đã có trong lòng bạn ngay từ đầu、 đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,0,-220,0.8,0,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Đừng nghĩ khó quá、 nếu phiền muộn cản trở thì hãy tha thứ đi。Làm thế、 cái mới lại mọc lên um tùm chẳng phải sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:002,dora,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Hì hì… ra vậy</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,dora2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:003,dora1,0,0,0,0,,,,
+imgconf,dora1,dora2,130,-800,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Tha thứ cho bản thân、 à</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:002,dora,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Nói thú vị thật… Alice nhỉ</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Gì vậy、 tôi nói gì sai à？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:005,dora,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Không、 đúng vậy… nếu ngày tha thứ cho bản thân… hay nói đúng hơn、 tha thứ cho kẻ đáng ghê tởm nhất ấy đến… –</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:002,dora,0,-220,0.8,0,,,,
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Nếu cái ngày không tưởng ấy đến… thì Draco cũng có thể trở thành anh hùng nhỉ…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Cứ làm nhanh đi thì tốt… giả vờ người lớn lắm</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:000,dora,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>…Alice、 cô đối với tôi là một hiện hữu quá chói ngời。Điều dễ dàng với cô、 lại là khó khăn với tôi</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:001,dora,0,-220,0.8,0,,,,
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Tóm lại、 thử thách chờ đợi ở Akatsuki Getkou sẽ kèm theo những quyết định lớn và nỗi đau… hãy giữ tâm hồn thật mạnh mẽ</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:002,dora,0,-220,0.8,0,,,,
+name,<size=32>Draco</size>,,,,,,,,,,
+msg,0,<size=32>Tôi… từ phía này sẽ cổ vũ các cô đây</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Tôi không thể đồng tình… nhưng cảm ơn lời khuyên。Tôi、 Jeanne và Hiko sẽ đi thử thách… vậy được chứ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:001,dan,0,-320,0.7,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:008,rei,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Vâng、 Tướng quân… đã đến lúc lên đường thôi</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Đến Mandala trôi nổi trên không bằng cách nào？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Mượn sức mạnh của Midway、 sử dụng Thiên Không Ma Đô đã chiếm được</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:008,rei,0,-220,0.8,0,,,,
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Từ đó đột nhập vào bản thể Chisui no Mandala。Chỉ là khoảng thời gian ngắn、 nhưng hãy quyết tâm ở đây rồi đi</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Từ đây trở đi、 chắc chắn là tử địa</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+fadeinblack,0.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+spriteoff,all,0.5,,,,,,,,,
+endwait,,,,,,,,,,,
+bgoff,1.0,,,,,,,,,,
+endwait,,,,,,,,,,,

@@ -1,0 +1,513 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+msg,0,
+fadeinblack,0.0
+sprite,adv/image/ef/keyV_1.jpg,KV,0,0,1.2,0
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_009.mp3,0
+endwait
+
+playvoice,1,adv/sound/voice/main_001_3_05_01.mp3,
+msg,1,<size=32>Trong ký ức、 'ngày đầu tiên thực sự gặp anh'。Anh đã bóp cổ Jeanne、 định giết cô ấy—</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_02.mp3,
+msg,1,<size=32>Nụ cười chỉ là phương tiện để sinh tồn。Tình yêu chỉ là cảm xúc sợ hãi cái chết。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_03.mp3,
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,1,<size=32>Em nghe thấy giọng nói。。。từ một thế giới xa xôi、 lời phán của ai đó。。。Rằng em phải giết Papa。。。Cứ mãi、 mãi mãi。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+bg,color_0_0_0,0,255
+spriteoff,all,1
+endwait
+
+bg,adv/image/bg/bg5001801.jpg,1,255
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_d,body:000,dan,300,-320,0.7,0.5,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0.5,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0,,,,
+anm,tint,dan,150_150_150,0.0001,0
+endwait
+
+playvoice,1,adv/sound/voice/main_001_3_05_04.mp3,
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,1,<size=32>Em cứ nghĩ đó chỉ là một giấc mơ。Vì em nghĩ Papa là người quan trọng nhất với Jeanne。。。Em đã lầm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_05.mp3,
+msg,1,<size=32>Rằng việc bị Papa giết chết。。。là cơn ác mộng tồi tệ nhất mà Jeanne có thể tưởng tượng、 nó tuyệt đối。。。không thể là sự thật。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:002,jan,-300,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/main_001_3_05_06.mp3,
+msg,1,<size=32>Nhưng、 không phải vậy、 đúng không。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:000,jan,-300,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/main_001_3_05_07.mp3,
+msg,1,<size=32>Anh là tai họa。。。Kẻ mang địa ngục đến cho Niết Bàn。Kẻ đã cố giết Jeanne bé nhỏ。。。Đại Ma Vương trong bộ giáp đen。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/main_001_3_05_08.mp3,
+msg,1,<size=32>Chẳng lẽ còn ai khác ngoài tai họa có thể mạnh hơn Ma Vương、 một chiến thần mất trí nhớ。。。và có cách siết cổ như vậy sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:000,jan,-300,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/main_001_3_05_09.mp3,
+msg,1,<size=32>Này、 tai họa。。。Sao anh lại nhặt Jeanne về。。。？ Nếu anh không đối xử dịu dàng、 Jeanne đã không。。。tan vỡ thế này。</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:005,jan,-300,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/main_001_3_05_10.mp3,
+msg,1,<size=32>Tại sao—</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,dan1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:006,dan,0,0,0,0,,,,
+imgconf,dan,dan1,0,-1360,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_11.mp3,
+name,
+msg,1,<size=32>Anh đã yêu em mất rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_d,body:000,dan,300,-320,0.7,0.5,,,,
+anm,tint,dan,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:003,jan,-300,-220,0.8,0.5,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+playvoice,1,adv/sound/voice/main_001_3_05_12.mp3,
+msg,1,<size=32>Papa đã làm tổn thương Jeanne cho đến phút cuối。Bằng giọng khản đặc、 như thú tội、 ông biến Jeanne thành 'kẻ xấu'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_13.mp3,
+msg,1,<size=32>Ông nhìn cô bằng đôi mắt buồn bã、 như thể lỗi là do cô vậy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:002,jan,-300,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/main_001_3_05_14.mp3,
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,1,<size=32>—Ra vậy rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:000,jan,-300,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/main_001_3_05_15.mp3,
+msg,1,<size=32>Em tin anh、 Papa。。。Jeanne đã bao lần、 bao lần xác nhận tình yêu của anh。Papa đã yêu Jeanne。Chưa từng có khoảnh khắc nào anh không yêu em。</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/main_001_3_05_16.mp3,
+msg,1,<size=32>Thế nên。。。em vừa căm ghét、 vừa sợ hãi、 không thể làm gì khác。Cha và Mẹ đều bị giết。。。và nguyên nhân lại là anh。</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:002,jan,-300,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/main_001_3_05_17.mp3,
+msg,1,<size=32>Vậy mà、 anh lại yêu em—</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,jan1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:003,jan,0,0,0,0,,,,
+imgconf,jan,jan1,30,-950,,,0,2.0,2.0,0.5
+endwait
+
+playvoice,1,adv/sound/voice/main_001_3_05_18.mp3,
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,1,<size=32>Lẽ nào。。。anh lại có thể sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600201/atlas/stand_d,body:000,dan,300,-320,0.7,0.5,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:003,jan,-300,-220,0.8,0.5,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:003,jan,-300,-220,0.8,0,,,,
+anm,tint,dan,150_150_150,0.0001,0
+endwait
+
+playvoice,1,adv/sound/voice/main_001_3_05_19.mp3,
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,1,<size=32>Giống như anh thích em、 em cũng thích anh。Vì vậy、 anh cũng。。。nên mất đi thứ quan trọng nhất、 giống như em。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:002,jan,-300,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/main_001_3_05_20.mp3,
+msg,1,<size=32>—Khi thứ quan trọng nhất bị vấy bẩn、 anh sẽ tan vỡ như Jeanne chứ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0
+endwait
+
+sprite,adv/image/ef/black.jpg,black,0,0,1,0,
+sprite,adv/image/ef/spear1_3.jpg,slash,-1280,720,0,0,
+endwait,
+
+anm,move,slash,0_0,0.2,1
+anm,scale,slash,1.2_1.2,0.2,0
+endwait
+
+playse,adv/sound/se/stab_1.mp3,
+endwait,
+
+wait,0.5
+
+endwait
+
+spriteoff,slash,0
+spriteoff,black,1
+endwait
+
+playse,adv/sound/se/hit_1.mp3
+flash,255,255,255,1,0.3,0.3
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:005,dan,0,-320,0.7,0.5,,,,
+endwait
+
+playvoice,1,adv/sound/voice/main_001_3_05_21.mp3,
+msg,1,<size=32>Thanh kiếm 'Filboise' Quốc bảo đâm xuyên、 giáp đen vỡ vụn。Chiếc mũ trụ mà ngay cả Ma Vương cũng không làm tổn thương được、 giờ đây dễ dàng rơi xuống。</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:004,dan,0,-320,0.7,0,,,,
+playvoice,1,adv/sound/voice/main_001_3_05_22.mp3,
+msg,1,<size=32>Mẹ Reishiki đã nói rằng Jeanne có 'sức mạnh để đánh bại tai họa'。Vậy thì。。。chắc chắn là như vậy rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_23.mp3,
+msg,1,<size=32>Jeanne。。。có thể giết Papa。Nhưng cô sẽ không làm。。。không、 cô không thể。</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:006,dan,0,-320,0.7,0,,,,
+playvoice,1,adv/sound/voice/main_001_3_05_24.mp3,
+msg,1,<size=32>Tất cả 'báu vật' đều đã mục ruỗng。。。và bị hủy hoại。。。Vì 'báu vật' cuối cùng còn sót lại cũng phải bị mục ruỗng。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,jan1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:003,jan,0,0,0,0,,,,
+imgconf,jan,jan1,30,-950,,,0,2.0,2.0,0.5
+endwait
+
+playvoice,1,adv/sound/voice/main_001_3_05_25.mp3,
+name,
+msg,1,<size=32>Vì Jeanne。。。không còn trong trắng hay vô tội nữa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+bg,color_0_0_0,1,255
+endwait
+
+playvoice,1,adv/sound/voice/main_001_3_05_26.mp3,
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,1,<size=32>—Trò chơi gia đình kết thúc rồi ♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+stopbgm,0.5
+msg,0,
+sprite,adv/image/ef/black.jpg,black,0,0,1,0,
+sprite,adv/image/ef/spear1_3.jpg,slash,-1280,720,0,0,
+endwait,
+
+anm,move,slash,0_0,0.2,1
+anm,scale,slash,1.2_1.2,0.2,0
+playse,adv/sound/se/stab_1.mp3,
+endwait
+
+wait,0.2
+
+endwait
+
+sprite,adv/image/ef/blood_2.jpg,blood2,-1280,-780,0,0,
+anm,move,blood2,0_0,0.2,1
+anm,scale,blood2,-1.2_1.2,0.2,0
+playse,adv/sound/se/crush_1.mp3,
+endwait,
+
+wait,0.5
+
+endwait
+
+spriteoff,slash,0
+spriteoff,all,1
+endwait
+
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_27.mp3,
+msg,1,<size=32>—Người đang ho ra máu đó、 không nói gì cả。Với đôi mắt không hề thay đổi như thường lệ、 ông nhìn Jeanne dơ bẩn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_28.mp3,
+msg,1,<size=32>Ông cứ nhìn mãi 'đứa con gái' yêu quý của mình bằng ánh mắt đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+sprite,adv/image/character/world/image/101.jpg,S1,0,0,1,1,
+playbgm,adv/sound/bgm/bgm_018.mp3,0
+endwait
+
+playvoice,1,adv/sound/voice/main_001_3_05_29.mp3,
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,1,<size=32>—Tất cả đã kết thúc rồi nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_30.mp3,
+msg,1,<size=32>Anh có cảm nhận được không。。。？ Điều mà Papa và Jeanne tuyệt đối không được làm。。。Chúng ta đã làm tình。。。Papa、 anh không thể làm 'bố' nữa rồi、 đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_31.mp3,
+msg,1,<size=32>Dù anh đã yêu em nhiều đến vậy。。。Dù anh đã quý trọng em đến vậy。。。Vậy mà vẫn không được sao。。。Thật vô ích sao。。。Papa。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_32.mp3,
+msg,1,<size=32>Lẽ ra ngay từ lần đầu gặp mặt、 chúng ta nên làm thế này phải không？ Nếu vậy thì Jeanne và Papa đã không bị tan vỡ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_33.mp3,
+msg,1,<size=32>。。。Thôi được rồi。。。Nếu anh cứ cố nhịn、 răng cửa của anh sẽ vỡ mất。Em biết mà。。。Papa thấy em là có ham muốn mà？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_34.mp3,
+msg,1,<size=32>Khi anh ngửi mùi tóc em。。。Khi chúng ta tắm cùng nhau、 khi anh ôm lấy cánh tay em và ép ngực vào、 lúc đó anh nhìn em với ánh mắt điên dại。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_35.mp3,
+msg,1,<size=32>Khi hôn、 chân anh run rẩy、 và anh cố giấu đi ham muốn đang lớn dần。Jeanne này、 em vui lắm khi thấy Papa như vậy？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_36.mp3,
+msg,1,<size=32>Khi em lo lắng và muốn xác nhận tình yêu、 đó là cách rõ ràng nhất。Đó là cách được yêu thương nhất。。。Papa thật không trong sạch。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_37.mp3,
+msg,1,<size=32>Papa muốn làm tình với Jeanne、 đúng không。。。？ Không。。。Không chỉ với Jeanne、 mà với tất cả những đứa trẻ mồ côi。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_38.mp3,
+msg,1,<size=32>Chỉ là cố gắng che giấu vai trò 'bố'。。。Papa đang phát điên。Một kẻ điên muốn làm tình với con gái mình。。。Một kẻ biến thái lớn lên nhờ máu của Jeanne。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_39.mp3,
+msg,1,<size=32>Tốt rồi。。。Kẻ thù của tai họa、 Jeanne、 đã bị Papa làm ô uế rồi？ Lượng máu này、 giờ đây không thể dừng lại bằng bất cứ cách nào。。。Jeanne là của Papa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_40.mp3,
+msg,1,<size=32>Papa và Jeanne、 giờ đây。。。không thể lên thiên đường nữa rồi。。。Cả hai chúng ta đều đang mục ruỗng。。。Phá hủy mười năm qua。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_41.mp3,
+msg,1,<size=32>Bị hành hạ để lớn lên。。。Bị hủy hoại để cảm thấy sung sướng。Này。。。anh đang chảy ra。。。thứ mùi hôi thối từ đầu dương vật của Papa。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_42.mp3,
+msg,1,<size=32>Ở đây cũng có mầm mống để tạo ra em bé。。。Bây giờ、 chúng ta đang làm tình để có con。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_43.mp3,
+msg,1,<size=32>Em không thể lấy lại sự vô tội hay trong trắng nữa。。。Vì vậy。。。Anh không cần phải kìm nén nữa、 được không。。。？ Papa。。。Cảm thấy dễ chịu hơn đi？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+sprite,adv/image/character/world/image/102.jpg,S2,0,0,1,0.5
+endwait
+spriteoff,S1,0,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_44.mp3,
+msg,1,<size=32>Từ bên trong Jeanne cũng chảy ra。。。không phải máu、 mà là thứ dịch nhờn dễ chịu。Để đưa người đàn ông vào trong。。。thứ dịch nhờn khó chịu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_45.mp3,
+msg,1,<size=32>Nơi tạo ra em bé、 có Papa。。。người mà em đã nghĩ rất nhiều lần 'con yêu Papa、 con thương Papa'、 rồi đau khổ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_46.mp3,
+msg,1,<size=32>Hơn cả nỗi đau、 một thứ gì đó còn khổ sở hơn đang làm tổn thương Jeanne。。。Cảm giác thật dễ chịu、 nóng bỏng、 ngứa ngáy、 hạnh phúc、 và đau khổ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_47.mp3,
+msg,1,<size=32>Này、 Papa。。。*kuchun、 kuchun*。。。Chỗ của Jeanne đang làm Papa khổ sở đấy à。。。Nói là 'nhanh vỡ ra đi' phải không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_48.mp3,
+msg,1,<size=32>Tất cả trò đóng vai gia đình cho đến giờ đều là dối trá。。。Papa nói cho em biết đi？ Tình yêu cho đến giờ chỉ là muốn cảm thấy dễ chịu thôi、 phải không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_49.mp3,
+msg,1,<size=32>Chứng minh đi、 rằng tình yêu của Papa chẳng khác gì lũ Ma tộc。。。Làm bẩn Jeanne、 biến tình yêu thành dối trá、 và mong Papa nhớ mãi về điều này。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_50.mp3,
+msg,1,<size=32>Papa muốn phát điên phải không。。。Papa。。。người đã cướp đi tất cả của Jeanne、 lại ban cho con tình yêu mà con phải bám víu lấy。。。Con muốn Papa tuyệt vọng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_51.mp3,
+msg,1,<size=32>Này、 nếu Papa yêu Jeanne。。。thì đừng làm cha của con nữa đi――a。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+sprite,adv/image/character/world/image/103.jpg,S3,0,0,1,0
+endwait
+spriteoff,S2,0,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_52.mp3,
+msg,1,<size=32>Hnn、 ừm♪ Ừm、 á、 á。。。kyau、 ư。。。fu、 a。。。ah♪ Papa、 á♪ Cuối cùng thì。。。cũng chịu từ bỏ rồi。。。*fufu*。。。ừm、 ku♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_53.mp3,
+msg,1,<size=32>Nghe thấy không。。。*nichichi*、 đang cọ vào chỗ của Jeanne này♪ Papa đang phát điên。。。làm chuyện dâm đãng với chỗ của con gái mình。。。á♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_54.mp3,
+msg,1,<size=32>Nhanh、 á。。。hafu♪ Fu♪ Ừm、 fuu。。。ừm ư♪ Đã nói rồi mà。。。♪ Sẽ có em bé đấy。。。nha♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_55.mp3,
+msg,1,<size=32>Ừm♪ Ừm♪ Ừm ư、 ư、 *gochugochu*、 làm đi。。。nya、 á♪ Afu。。。fu。。。Mắt em đang mờ đi rồi。。。cuối cùng thì。。。yêu――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_56.mp3,
+msg,1,<size=32>Papa đang làm bẩn Jeanne rồi。。。♪ Nyu、 ư、 á♪ Kyauっ♪ Nuf、 ư、 nyaa♪ Hikyun、 nnn♪ Hinyaa♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_57.mp3,
+msg,1,<size=32>Á、 fu。。。Bỏ cái danh Papa đi đi。。。♪ Làm bẩn Jeanne đi♪ Trở nên xấu xa đi♪ Trở thành kẻ biến thái đi。。。♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_58.mp3,
+msg,1,<size=32>Nyu。。。fu。。。Nufuー♪ Fuー♪ Fu♪ Xả hết ra đi♪ Vào trong。。。chỗ của Jeanne đi、 *byuu*、 đi♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_59.mp3,
+msg,1,<size=32>Mười năm chịu đựng、 thứ tình cảm ngu ngốc、 dơ bẩn♪ Xả hết ra đi♪ Làm bẩn Jeanne đi。。。từ bỏ hết đi。。。khóc đi♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_60.mp3,
+msg,1,<size=32>Tất cả。。。tất cả đều là dối trá。。。nya、 á♪ Á♪ Á♪ Hiuっ♪ Ừm、 haaっ♪ Aaaっ♪ Đừng。。。làm tình với Jeanne nữa――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_61.mp3,
+msg,1,<size=32>Lên đi。。。trong người Jeanne này、 Papa。。。không còn。。。Ừm、 ư。。。fuu。。。Nuf♪ Fu、 á、 á、 aaa――っ♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+flash,255,255,255,4,0.3,1.0
+sprite,adv/image/character/world/image/104.jpg,S4,0,0,1,1.0
+endwait
+spriteoff,S3,0,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_62.mp3,
+msg,1,<size=32>Nyau――fu、 a、 aaaaaaaaaaaaaaっ♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+sprite,adv/image/character/world/image/105.jpg,S5,0,0,1,0.5
+endwait
+spriteoff,S4,0,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_63.mp3,
+msg,1,<size=32>Ừm、 hiu。。。fu。。。っ♪ Nuf♪ Fua、 ư。。。ư。。。ừm nuf。。。Fuu。。。nfuu。。。Fuu。。。nna。。。aaa。。。a。。。làm rồi</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_64.mp3,
+msg,1,<size=32>Bây giờ。。。đang chảy ra。。。trong người con gái。。。trong người Jeanne。。。đang chảy ra。。。A-ha。。。ha。。。ha。。。a。。。a-ha。。。hahahahaha。。。Aaa。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_65.mp3,
+msg,1,<size=32>Không được rồi nhỉ。。。Papa。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_66.mp3,
+msg,1,<size=32>A、 đúng như dự đoán、 chúng ta không thể trở thành gia đình thật sự。。。Em không thể làm con gái của Papa、 đúng không。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playvoice,1,adv/sound/voice/main_001_3_05_67.mp3,
+msg,1,<size=32>Nếu ngay từ đầu Papa làm vậy với em。。。thì em đã có thể giết Papa rồi。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,1.0
+endwait
+
+playvoice,1,adv/sound/voice/main_001_3_05_68.mp3,
+msg,1,<size=32>Tại sao。。。mình lại yêu nhau nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

@@ -1,0 +1,1172 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+stopbgm,,,,,,,,,,,
+fadeinblack,0,,,,,,,,,,
+bg,adv/image/bg/bg6000101.jpg,0,,,,,,,,
+endwait,,,,,,,,,,,
+fadeoutblack,1.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_092.mp3,0,
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100701/atlas/stand_d,body:001,luci,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Lucifer</size>,,,,,,,,,,
+msg,0,<size=32>— Ý chí can thiệp của cấp bậc Đấng Sáng Tạo、 hay Đấng Cứu Thế。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,luci,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/224501/atlas/stand_d,body:005,micha,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Michael</size>,,,,,,,,,,
+msg,0,<size=32>— Bị xâm nhập mà không kịp thiêu rụi… Một tồn tại chiều không gian cao như vậy lại có thể áp đặt hình dạng lên quy luật vũ trụ của Nirvana…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,micha,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100701/atlas/stand_d,body:004,luci,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Lucifer</size>,,,,,,,,,,
+msg,0,<size=32>— Kiểm tra các thần binh và ma vương ở các nơi… Các thiên sứ đã thất bại trong việc cô lập Đấng Cứu Thế。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,luci,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/224501/atlas/stand_d,body:007,micha,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Michael</size>,,,,,,,,,,
+msg,0,<size=32>— —… Vâng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+bg,adv/image/bg/bg9000106.jpg,1,255
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410607/atlas/stand_a,body:000,gno,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>？？？</size>,
+msg,0,<size=32>— — — — — —</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,adv/sound/se/heart_1.mp3
+endwait,,,,,,,,,,,
+wait,0.5
+endwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+bg,adv/image/bg/bg0000501.jpg,1,255
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/301501/atlas/stand_a,body:010,eden,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Eden</size>,,,,,,,,,,
+msg,0,<size=32>— “Mọi khát vọng” hỗn loạn như chốn thiên đường。Ý chí của tồn tại cấp cao giáng lâm ắt hẳn có lý do。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/213901/atlas/stand_a,body:010,eden,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Eve Eden</size>,,,,,,,,,,
+msg,0,<size=32>— Hệ thống vũ trụ vượt trên cả trí tuệ của 《Đấng Sáng Tạo》 cấp bảy。Những cuộc gặp gỡ không qua “E-Tranzhe”…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+bg,adv/image/bg/bg0000101.jpg,1,255
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/317201/atlas/stand_a,body:004,won1,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Sanctuary</size>,,,,,,,,,,
+msg,0,<size=32>— Không giống một tai họa… Nó là thứ kết thúc câu chuyện。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/317201/atlas/stand_a,body:003,won,0,-220,0.8,0,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Krita Yuga</size>,,,,,,,,,,
+msg,0,<size=32>— Em cảm nhận được… nhưng chắc chắn đối phương “khác với Lugh”。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/317201/atlas/stand_a,body:006,won1,0,-220,0.8,0,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Sanctuary</size>,,,,,,,,,,
+msg,0,<size=32>— Cha mạnh nhất vũ trụ、 nhưng không thể chiến đấu bình thường。Giống như “ai đó 《With》” đã bước vào thư viện —</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/317201/atlas/stand_a,body:009,won,0,-220,0.8,0,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Krita Yuga</size>,,,,,,,,,,
+msg,0,<size=32>— Nghĩa là khó có thể giết được bằng chiến thần hay Minashigo、 phải không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+playse,adv/sound/se/heart_1.mp3
+endwait,,,,,,,,,,,
+wait,0.5
+endwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>— ………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+stopbgm,0.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+name,
+msg,0,<size=32>— …………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+endwait,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>— ……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+endwait
+playse,adv/sound/se/gate_1.mp3
+endwait,,,,,,,,,,,
+bg,adv/image/bg/bg5005301.jpg,1,255
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_030.mp3,0,
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,grim1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/218401/atlas/stand_b,body:002,grim2,0,0,0,0,,,,
+imgconf,grim2,grim1,60,-680,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Grimm</size>,,,,,,,,,,
+msg,0,<size=32>— Mời dùng bánh kẹo và đồ uống ạ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:003,without,-300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— À、 ừm… Cảm ơn？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:005,without,-300,-220,0.8,0,,,,
+msg,0,<size=32>— Ừm… À、 ngon quá。Vị ngọt là thế này sao。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0,,,,
+anm,tint,without,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— Sao lại nói mấy lời giống đám ở chốn thiên đường vậy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,arice,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:009,999go,300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>— Khái niệm của Wiz dường như khác với chiều không gian của chúng ta、 nên khả năng có cảm xúc tương tự chốn thiên đường là rất cao。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:010,without,-300,-220,0.8,0,,,,
+anm,tint,999go,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— Sao mọi người lại quen với nguy cơ diệt vong của thế giới đến vậy？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,999go,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/314501/atlas/stand_b,body:006,orl,300,-220,0.8,0.5,,,,
+anm,tint,without,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Orléans</size>,,,,,,,,,,
+msg,0,<size=32>— Vũ trụ mà tôi tạo ra cũng đã diệt vong rồi… Nếu vậy、 thì việc Nirvana hiện tại đang tiến gần đến diệt vong cũng không có gì lạ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:001,without,-300,-220,0.8,0,,,,
+anm,tint,orl,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— Lần này thì、 quy mô lớn hơn một chút… sự sụp đổ của toàn bộ phạm vi nhận thức về chính vòng tuần hoàn diệt vong đó…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/314501/atlas/stand_b,body:001,orl,300,-220,0.8,0,,,,
+anm,tint,without,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Orléans</size>,,,,,,,,,,
+msg,0,<size=32>— Dù sao thì nó cũng sẽ diệt vong。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/314501/atlas/stand_b,body:002,orl,300,-220,0.8,0,,,,
+msg,0,<size=32>— Và nếu tuyệt vọng vì điều đó thì không xứng đáng là “Anh Hùng”。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,without,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,-300,-220,0.8,0.5,,,,
+anm,tint,orl,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— Vậy sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/314501/atlas/stand_b,body:003,orl,300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Orléans</size>,,,,,,,,,,
+msg,0,<size=32>— Alice… là đang nói về em đó？ Em từng là Anh Hùng mà、 phải không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,-300,-220,0.8,0,,,,
+anm,tint,orl,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— À phải rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,orl,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:006,999go,300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>— Số 999 hành động cẩn trọng là vì khái niệm không rõ danh tính trước mắt nắm giữ chìa khóa để tránh diệt vong。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,arice,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:000,without,-300,-220,0.8,0.5,,,,
+anm,tint,999go,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— Ừm、 nếu mọi người có thể nghe em nói một cách bình tĩnh… thì chúng ta bắt đầu nói chuyện thôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+stopbgm,0.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:001,without,-300,-220,0.8,0,,,,
+msg,0,<size=32>— Anh ấy cũng đã nắm bắt được tình hình vũ trụ này rồi、 đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+playse,adv/sound/se/heart_1.mp3
+endwait,,,,,,,,,,,
+wait,0.5
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,dan1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:001,dan2,0,0,0,0,,,,
+imgconf,dan2,dan1,0,-1000,,,0,1.5,1.5,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>— …………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playbgm,/adv/sound/bgm/bgm_014.mp3,0,
+endwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/314501/atlas/stand_b,body:006,orl,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Orléans</size>,,,,,,,,,,
+msg,0,<size=32>— Thần binh và ma vương… rồi cả thiên sứ… mỗi người đều bảo vệ vũ trụ này、 giám sát mọi mầm mống diệt vong。Vậy mà vẫn không ngăn được sao。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,orl,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:006,dan,0,-320,0.7,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>— ……Gật đầu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:008,999go,300,-220,0.8,0.5,,,,
+anm,tint,999go,150_150_150,0.0001,0
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:002,without,-300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— Chính vì vậy mà mới đến lượt tôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:000,without,-300,-220,0.8,0,,,,
+msg,0,<size=32>— Một kết cục vô lý、 đường đột、 không thể nào chấp nhận được。Tôi đến đây để tránh điều đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:008,999go,300,-220,0.8,0,,,,
+anm,tint,without,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>— Để nhận được sự thấu hiểu của mọi người、 chúng ta nên công bố nguyên nhân trước chứ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:008,without,-300,-220,0.8,0,,,,
+anm,tint,999go,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— Ừm… Nói tóm lại、 thế giới này 《Nirvana》 đã xảy ra quá nhiều “Irregular” rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:001,without,-300,-220,0.8,0,,,,
+msg,0,<size=32>— “Irregular” là sự giao thoa của các thế giới không nằm trong dự đoán ban đầu。Trước đây cũng có nhiều người đến từ những thế giới bỏ qua quy luật、 đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,999go,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:008,arice,300,-220,0.8,0.5,,,,
+anm,tint,without,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— …“E-Tranzhe” ấy hả。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:001,without,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— Đúng vậy… Nhân quả vốn dĩ không nên gặp gỡ lại va chạm vào nhau。Đó là một sự kiện nghiêm trọng hơn mọi người vẫn nghĩ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,without1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:008,without2,0,0,0,0,,,,
+imgconf,without2,without1,-50,-770,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+msg,0,<size=32>— Ở đây có lẽ có người có thể tưởng tượng được… Ví dụ、 sự va chạm giữa các thiên hà。Các sao sẽ quấn lấy nhau、 các nhân thiên hà sẽ hợp nhất、 tạo ra một “lỗ hổng” lớn trong vũ trụ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,999go1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:006,999go2,0,0,0,0,,,,
+imgconf,999go2,999go1,-30,-470,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>— Lỗ đen。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:001,without,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— Đúng vậy… Và hiện tượng này phiền phức đến mức không có gì lạ nếu một sự kiện tương tự xảy ra ở tầng khái niệm cao hơn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:003,without,0,-220,0.8,0,,,,
+msg,0,<size=32>— Vì vậy、 có thứ không dung thứ cho điều đó tồn tại。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:001,without,0,-220,0.8,0,,,,
+msg,0,<size=32>— Thứ đó đã bắt đầu hành động với ý định xóa sổ tất cả、 coi như chưa từng tồn tại、 để làm sạch mọi thứ、 bao gồm cả thế giới này và các thế giới bị cuốn vào nó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:008,without,0,-220,0.8,0,,,,
+msg,0,<size=32>— Giống như bạch cầu tìm thấy virus、 giống như một “hệ miễn dịch” gọi ra kháng thể với mục đích loại bỏ để trở nên khỏe mạnh vậy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,without,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/314501/atlas/stand_b,body:010,orl,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Orléans</size>,,,,,,,,,,
+msg,0,<size=32>— Một hệ thống giống như “Thiên sứ 《Quy luật Vũ trụ》” trước khi hóa thân。Nói cách khác、 đó là một phán đoán bán tự động từ góc độ chiều không gian cao cấp？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,orl,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:003,without,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— Thật khó để diễn đạt bằng lời… Từ “chiều không gian cao cấp” cũng chỉ là cách nói cho giống thôi…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:001,without,0,-220,0.8,0,,,,
+msg,0,<size=32>— Ít nhất thì、 về điểm khác biệt với quy luật vũ trụ này thì không có gì sai。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,without1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:008,without2,0,0,0,0,,,,
+imgconf,without2,without1,-80,-300,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+msg,0,<size=32>— Giống như có nhiều tác phẩm điêu khắc với hình dạng khác nhau được làm từ cùng một chất liệu、 trường hợp này lại không phải là điêu khắc mà là sự can nhiễu giữa các thể loại khác nhau…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:001,999go,300,-220,0.8,0.5,,,,
+anm,tint,999go,150_150_150,0.0001,0
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:000,without,-300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— Thôi thì、 không cần phải hiểu hết mọi thứ ở đây đâu、 mà vốn dĩ đã chẳng thể hiểu được những quy luật hoàn toàn khác biệt rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:001,999go,300,-220,0.8,0,,,,
+anm,tint,without,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>— Vậy sao？ Nó lại khá giống với một trong những tư tưởng của bậc Sáng tạo Chủ đấy？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:003,without,-300,-220,0.8,0,,,,
+anm,tint,999go,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— Ừm、 có thể áp dụng sự tương đồng trong nhận thức。Điều quan trọng là những gì nằm ngoài nhận thức――À、 thôi、 bỏ chuyện này đi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:000,without,-300,-220,0.8,0,,,,
+msg,0,<size=32>— Dù có hiểu thì câu trả lời cũng chẳng thay đổi。Chỉ là、 trong một cái gì đó vô cùng rộng lớn、 thế giới này đã bị định nghĩa là thứ cần phải loại bỏ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,999go,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/314501/atlas/stand_b,body:001,orl,300,-220,0.8,0.5,,,,
+anm,tint,without,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Orléans</size>,,,,,,,,,,
+msg,0,<size=32>— Tôi đã hiểu tình hình…… Tiếp theo、 chúng ta hãy thảo luận về việc phá hủy kháng thể đó、 hoặc về sự tồn tại của thuốc đặc trị để ức chế hệ miễn dịch。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:009,without,-300,-220,0.8,0,,,,
+anm,tint,orl,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— Và đó là lúc、 Wiz-chan sẽ ra tay đây。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:002,without,-300,-220,0.8,0,,,,
+msg,0,<size=32>— Tớ chính là một phần của cái cơ chế đó đóooo ♪ Yeahhh ♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,orl,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:008,999go,300,-220,0.8,0.5,,,,
+anm,tint,without,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>— Tớ biết rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,999go,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— Theo mạch này thì đúng là vậy rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:007,without,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— À…… Ừm…… Phải làm sao đây…… Tự nhiên bị làm cho bình tĩnh lại、 thấy xấu hổ không chịu nổi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,arice,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/314501/atlas/stand_b,body:006,orl,300,-220,0.8,0.5,,,,
+anm,tint,without,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Orléans</size>,,,,,,,,,,
+msg,0,<size=32>— Vậy thì、 với tư cách là một tồn tại thuộc về phía đó、 cô sẽ cứu thế giới bằng cách nào？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:001,without,-300,-220,0.8,0,,,,
+anm,tint,orl,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— Như tớ đã giải thích、 hệ thống loại bỏ những thứ bất thường gần như là tự động、 nên thực ra、 tớ không thể tự mình ép buộc dừng nó được。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,orl,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:001,999go,300,-220,0.8,0.5,,,,
+anm,tint,without,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>— Rồi sao nữa？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:003,without,-300,-220,0.8,0,,,,
+anm,tint,999go,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— Ừm…… À thì…… Đối với tớ。Việc thế giới của các bạn biến mất、 thật là lãng phí。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:001,without,-300,-220,0.8,0,,,,
+msg,0,<size=32>— Vì vậy…… Tớ muốn cứu các bạn bằng cách chứng minh rằng các bạn không phải là thứ cần bị loại bỏ、 để ngăn chặn hành động loại bỏ đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,without1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:003,without2,0,0,0,0,,,,
+imgconf,without2,without1,-80,-300,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+msg,0,<size=32>— Và…… một 'thứ khác' cũng có liên kết chặt chẽ với thế giới này。Có một thế giới nơi vô số nhân quả đan xen。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,without1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:001,without2,0,0,0,0,,,,
+imgconf,without2,without1,-50,-770,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+msg,0,<size=32>— Tớ dự định sẽ cùng với 'thế giới bên kia' hành động chống lại 'kháng thể'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:000,without,-300,-220,0.8,0.5,,,,
+anm,tint,without,150_150_150,0.0001,0
+spriteatlas,adv/image/character/314501/atlas/stand_b,body:000,orl,300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Orléans</size>,,,,,,,,,,
+msg,0,<size=32>— Một 'thế giới bất thường' đang ở trong tình trạng tương tự như Nirvana này sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:000,without,-300,-220,0.8,0,,,,
+anm,tint,orl,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— Ừm…… Thực ra、 vũ trụ bên kia cũng rất tuyệt vời…… Tớ không muốn nó biến mất chút nào。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:001,without,-300,-220,0.8,0,,,,
+msg,0,<size=32>— Để ngăn chặn việc vũ trụ bị trích xuất và xóa bỏ、 chúng ta sẽ hình dung hóa 'hệ miễn dịch' ở hai thế giới này、 và tạo ra tình huống để các bạn có thể chống cự。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,orl,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0.5,,,,
+anm,tint,without,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— Ờ、 vậy thì、 tất cả cứ giao hết cho cậu được hả？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:001,without,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— Không…… Nếu thế giới bị diệt vong trước khi tớ kịp xử lý thì vô nghĩa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,without1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:006,without2,0,0,0,0,,,,
+imgconf,without2,without1,-80,-300,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+msg,0,<size=32>— Vì vậy…… Làm ơn nhé。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,adv/sound/se/heart_1.mp3
+endwait,,,,,,,,,,,
+wait,0.5
+endwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:003,without,-300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— Các bạn có thể cho tớ mượn sức mạnh được không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0,,,,
+anm,tint,without,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— Vậy là còn công việc cứu thế giới、 may quá nhỉ、 làm người mang vác hành lý à？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:007,dan,0,-320,0.7,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>— …………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/314501/atlas/stand_b,body:001,orl,300,-220,0.8,0.5,,,,
+anm,tint,orl,150_150_150,0.0001,0
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:009,999go,-300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>— Người đứng trước mặt chúng ta、 là Anh hùng của Minashigo。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/314501/atlas/stand_b,body:001,orl,300,-220,0.8,0,,,,
+anm,tint,999go,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Orléans</size>,,,,,,,,,,
+msg,0,<size=32>— Và、 chiến trường huyền thoại。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,orl,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:011,arice,300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— Thế giới của chúng ta、 và cả 'thế giới mà cậu yêu thích'、 cả hai chúng ta đều muốn bảo vệ nên sẽ đi bảo vệ…… Không hề dễ dàng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,999go,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:005,without,-300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— …………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:007,dan,0,-320,0.7,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>— …………？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:008,arice,300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:009,without,-300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— Ha ha…… Tớ không ngờ các bạn lại tin lời tớ nhanh đến vậy。Hơn nữa、 còn có những lời nói vui vẻ như thế này…… Lúc này thì phải nói thế này đúng không nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:002,without,-300,-220,0.8,0,,,,
+msg,0,<size=32>— Cảm ơn các bạn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:008,arice,300,-220,0.8,0,,,,
+anm,tint,without,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— Vậy、 chúng tớ phải làm gì？ Hình như là để câu giờ thì phải？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:000,without,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— Ừm。Cần phải nhờ nhiều người cố gắng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,without1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:004,without2,0,0,0,0,,,,
+imgconf,without2,without1,-50,-770,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+msg,0,<size=32>— Đặc biệt là―― 'Anh ấy' đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,dan1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:001,dan2,0,0,0,0,,,,
+imgconf,dan2,dan1,0,-1000,,,0,1.5,1.5,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>— …………ッ</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:001,without,-300,-220,0.8,0.5,,,,
+anm,tint,without,150_150_150,0.0001,0
+spriteatlas,adv/image/character/314501/atlas/stand_b,body:004,orl,300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Orléans</size>,,,,,,,,,,
+msg,0,<size=32>— Quả nhiên、 cần đến anh ấy sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:001,without,-300,-220,0.8,0,,,,
+anm,tint,orl,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— Ừm。Trong số chúng ta、 người ở trung tâm của nhiều định mệnh nhất、 chắc chắn là anh ấy…… Tớ cần mượn sức mạnh đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:003,without,-300,-220,0.8,0,,,,
+msg,0,<size=32>— Để chống lại 'kháng thể' đang tấn công、 tớ cần anh ấy ngủ yên trong tớ một chút…… Được không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,dan1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:001,dan2,0,0,0,0,,,,
+imgconf,dan2,dan1,0,-1000,,,0,1.5,1.5,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>— …………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+stopbgm,0.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/314501/atlas/stand_b,body:001,orl,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Orléans</size>,,,,,,,,,,
+msg,0,<size=32>— …………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playbgm,/adv/sound/bgm/bgm_031.mp3,0,
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/314501/atlas/stand_b,body:009,orl,0,-220,0.8,0,,,,
+msg,0,<size=32>— ……Đó có phải là một việc đáng xấu hổ không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:012,arice,300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:001,without,-300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— …………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:007,without,-300,-220,0.8,0,,,,
+msg,0,<size=32>— Hả、 không…… Chỉ là chứa đựng sự tồn tại của anh ấy trong tớ thôi、 không hề là chuyện mờ ám gì đâu nhé！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:012,arice,300,-220,0.8,0,,,,
+anm,tint,without,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>— Cậu、 vừa nghĩ đến việc cho vào trong cơ thể con gái mà cười nhếch mép đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:005,dan,0,-320,0.7,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>— ！？？？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,dan,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:006,without,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>ウィズ</size>,
+msg,0,<size=32>— T-t-t-tớ không thể đáp ứng những kỳ vọng như vậy đâu ạ！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,without1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/410501/atlas/stand_a,body:011,without2,0,0,0,0,,,,
+imgconf,without2,without1,-50,-710,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+msg,0,<size=32>— T-t-tớ xin lỗi！ Không thể nào！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,dan1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:003,dan2,0,0,0,0,,,,
+imgconf,dan2,dan1,0,-1000,,,0,1.5,1.5,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>— 《Vù vù vù！！》</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,adv/sound/se/swing_1.mp3
+endwait,,,,,,,,,,,
+wait,0.3
+endwait,,,,,,,,,,,
+playse,adv/sound/se/swing_1.mp3
+endwait,,,,,,,,,,,
+wait,0.3
+endwait,,,,,,,,,,,
+playse,adv/sound/se/swing_1.mp3
+endwait,,,,,,,,,,,
+wait,0.3
+endwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+playse,adv/sound/se/mob_1.mp3
+endwait,,,,,,,,,,,
+wait,1
+endwait,,,,,,,,,,,
+
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,grim1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/218401/atlas/stand_b,body:010,grim2,0,0,0,0,,,,
+imgconf,grim2,grim1,60,-680,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Grimm</size>,,,,,,,,,,
+msg,0,<size=32>Số 999-san、 tôi đã pha thêm trà、 liệu cuộc thảo luận về việc cứu thế giới đã kết thúc chưa？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,999go1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:008,999go2,0,0,0,0,,,,
+imgconf,999go2,999go1,20,-870,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Ưm……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Tớ có cảm giác mình sắp phải đi một chuyến vô ích nữa rồi đây？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+fadeinblack,0.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+spriteoff,all,0.5,,,,,,,,,
+endwait,,,,,,,,,,,
+bgoff,1.0,,,,,,,,,,
+endwait,,,,,,,,,,,

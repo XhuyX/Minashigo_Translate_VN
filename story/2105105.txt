@@ -1,0 +1,624 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+stopbgm,,,,,,,,,,,
+fadeinblack,0,,,,,,,,,,
+bg,adv/image/bg/bg0500101.jpg,0,,,,,,,,
+endwait,,,,,,,,,,,
+fadeoutblack,1.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_038.mp3,0,
+endwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Điều gì là chính nghĩa trên chiến trường？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Câu trả lời、 tôi có thể khẳng định、 đó là chiến thắng vì đại nghĩa。Dù ở thời đại nào、 kẻ chiến thắng mới là đúng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Vì vậy、 không nên ngại hy sinh。Tôi đã phải vứt bỏ sự dịu dàng của một người mẹ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,rei1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei2,0,0,0,0,,,,
+imgconf,rei2,rei1,80,-1000,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Thế mà、 tôi nhận ra mình vẫn không thể vứt bỏ hoàn toàn sự mềm yếu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>Nếu có thể、 tôi muốn đứng ra làm bia đỡ đạn、 muốn giấu những Minashigo yêu quý vào trong hang đá。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Với đôi vai nhỏ bé đang rưng rưng nước mắt mà vẫn đứng lên、 tôi muốn hét lên rằng 'Không cần phải thế đâu'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,rei1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei2,0,0,0,0,,,,
+imgconf,rei2,rei1,80,-800,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Tình cảm của tôi chẳng qua chỉ là thứ tình yêu méo mó cản trở sự trưởng thành của Minashigo mà thôi——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Dù ở nhà là hình ảnh người mẹ đúng mực、 nhưng trên chiến trường、 lại là thượng cấp phục vụ tướng quân。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Phải nghiêm khắc quở trách những thất bại của họ、 phải hào phóng động viên khi họ gặp khó khăn、 và khi đến chiến thuật、 phải ra lệnh một cách tàn nhẫn……——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Ta đã nghĩ mình có thể làm được。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,odn1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:001,odn2,0,0,0,0,,,,
+imgconf,odn2,odn1,30,-650,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Nhưng、 bây giờ thì chưa làm được。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:001,odn,-300,-220,0.8,0.5,,,,
+anm,tint,odn,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:005,rei,300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>……Odin。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:001,odn,-300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Thần thoại thế giới của cậu đề cao lòng từ bi。Số lượng nữ thần mẹ、 không thể so sánh với Asugaruzu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:001,odn,-300,-220,0.8,0,,,,
+msg,0,<size=32>Ta đã nghĩ cậu sẽ vấp ngã ở đâu đó。Reishiki、 cậu quá nhiệt tình rồi……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,rei,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:002,raa,300,-220,0.8,0.5,,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>Nhưng tôi nghĩ Asugaruzu biết từ bỏ quá nhanh thì phải？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:006,odn,-300,-220,0.8,0,,,,
+anm,tint,raa,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Cú đấm thử hay đấy……Tim ta rung động như bị chấn động rồi。Rung lắc bần bật、 không thể đứng dậy nổi……tệ quá。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:003,raa,300,-220,0.8,0,,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>Đừng có yếu tinh thần thế chứ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Ra……Tướng quân……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,rei,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:001,odn,-300,-220,0.8,0.5,,,,
+anm,tint,odn,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:001,raa,300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>Vì Hiko-chan đã về、 nên tạm thời ngừng cung cấp sức mạnh cho Shimobe-chan nhé。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:000,raa,300,-220,0.8,0,,,,
+msg,0,<size=32>Nếu nói đây là thành của Ma vương Titano Machia、 thì cũng phải chuẩn bị thôi nhỉ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:001,odn,-300,-220,0.8,0,,,,
+anm,tint,raa,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Chiến trường của Thần binh Zeus là thần thoại thiêu rụi hỗn loạn vũ trụ。Chắc chắn là một thế giới hùng mạnh cùng đẳng cấp với Thần hủy diệt Shiva。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:001,odn,-300,-220,0.8,0,,,,
+msg,0,<size=32>Cuộc đại chiến của các vị thần ở đó——chiến trường của Titano Machia、 có lẽ chỉ với khả năng sát thương đơn thuần cũng có thể giết cả Thần binh。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:001,odn,-300,-220,0.8,0,,,,
+msg,0,<size=32>Hắn không phải dạng vừa đâu so với những Chiến thần hay Ma vương từng gặp。Đó là 'chiến trường diệt chủng thần tộc'、 là sự hủy diệt của một vũ trụ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:001,odn,-300,-220,0.8,0,,,,
+msg,0,<size=32>Sức mạnh của Ma vương tỉ lệ thuận với quy mô chiến trường và chất lượng tuyệt vọng。Cảnh giác、 chắc chắn không phải là sai lầm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:003,raa,300,-220,0.8,0,,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>Biện hộ kém cỏi thế……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:002,raa,300,-220,0.8,0,,,,
+msg,0,<size=32>Nói đơn giản thì、 tôi hiểu cảm giác muốn mắng đấy chứ♪ Cứ nói là 'đáng thương quá đi' là được mà♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:000,odn,-300,-220,0.8,0,,,,
+anm,tint,raa,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Hừ。。。Sao ta có thể nói mấy câu kiểu nữ thần đầu óc ngu si ấy được。Ta khác Ra、 là Thần binh được gọi là Odin bậc trí giả？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:000,raa,300,-220,0.8,0,,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>Nhưng mà bị gọi là trí giả nhờ gian lận trong tiên tri thì cũng phiền nhỉ♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:003,odn,-300,-220,0.8,0,,,,
+anm,tint,raa,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>A！ Cậu vừa nói điều không nên nói rồi đấy！！ Reishiki、 đừng im lặng、 hãy giúp tôi đối phó với cái bà mẹ nhóc con này……——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,rei,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:000,raa,300,-220,0.8,0.5,,,,
+anm,tint,raa,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:001,odn,-300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>——……Nặng đấy nhỉ、 cái này。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:000,raa,300,-220,0.8,0,,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>Là tiền bối ở ẩn、 có muốn cho lời khuyên gì không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:003,odn,-300,-220,0.8,0,,,,
+anm,tint,raa,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Đừng giỡn……Bây giờ là……——a？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:001,raa,300,-220,0.8,0,,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>Có kẻ quấy rầy rồi kìa……Reishiki、 đổi chủ đề đi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>……！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+stopbgm,0.4,,,,,,,,,,
+endwait
+wait,0.2
+endwait
+playbgm,/adv/sound/bgm/bgm_022.mp3,0,
+endwait,,,,,,,,,,,
+
+
+spriteoff,rei,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:000,tita,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:003,tita,0,-220,0.8,0,,,,
+msg,0,<size=32>Chỉ có thế thôi、 sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:005,tita,0,-220,0.8,0,,,,
+msg,0,<size=32>Không có ai có thể giết được tee-tan cả。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,tita,0.2
+endwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:000,raa,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>Không ngờ lại đi chân đất đến đây……Hello、 Ma vương-chan。Từ sau Thánh chiến Thần binh、 đã thay đổi nhiều nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,raa,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:001,tita,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>Tee-tan đến để hỏi chuyện。Muốn chết sớm、 nhưng không chiến đấu với Minashigo thì không thể chết được。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,tita,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:001,odn,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Gì……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,odn,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:003,tita,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>Nói đi……Tại sao các ngươi không chết。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:005,tita,0,-220,0.8,0,,,,
+msg,0,<size=32>Các ngươi thật may mắn、 có thể tự sát tự do。Sao các ngươi vẫn còn sống……đã biết đến Taiwaku-sama……sao vẫn……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,rei1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:005,rei2,0,0,0,0,,,,
+imgconf,rei2,rei1,80,-800,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:001,raa,300,-220,0.8,0.5,,,,
+anm,tint,raa,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:001,odn,-300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,,
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>……Cái gì đây trời。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:001,odn,-300,-220,0.8,0,,,,
+msg,0,<size=32>Thằng này……đã hỏng hết rồi còn gì。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:001,raa,300,-220,0.8,0,,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:000,tita,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>Chỉ có tee-tan thôi sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:001,tita,0,-220,0.8,0,,,,
+msg,0,<size=32>Nếu có ai muốn chết……ít nhất cũng muốn giúp họ chết cùng nhau、 dù là tee-tan đã hóa cát、 cũng có chút lòng tốt đó thôi……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:006,tita,0,-220,0.8,0,,,,
+msg,0,<size=32>Taiwaku-sama đã cướp đi tất cả của tee-tan。Ngay cả tự do hủy diệt、 trong thế giới này cũng bị tước đoạt……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:004,tita,0,-220,0.8,0,,,,
+msg,0,<size=32>Các ngươi vẫn còn bình tĩnh được sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:004,tita,0,-220,0.8,0,,,,
+msg,0,<size=32>Sau nghìn năm thì vẫn ổn…… chưa chán。Sau trăm tỉ năm…… không、 nếu vượt quá nghìn tỉ thì không thể quay lại。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:004,tita,0,-220,0.8,0,,,,
+msg,0,<size=32>Trái tim khô cạn、 nhuốm trắng、 nứt nẻ、 rồi thành cát。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:004,tita,0,-220,0.8,0,,,,
+msg,0,<size=32>Titan được phép giết một hai tên thần binh。Làm vậy thì Titan mới…… mới có thể chết được。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,tita,0.2
+endwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Titano Machia…… chuyện gì đã xảy ra với chị vậy……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,rei,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:003,tita,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>……Bị bắt sống。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:003,tita,0,-220,0.8,0,,,,
+msg,0,<size=32>Chỉ là、 dài、 mãi mãi、 từ khi vũ trụ sinh ra đến lúc kết thúc、 mãi、 mãi、 mãi、 bị bắt sống…… bị nuôi nhốt。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:006,tita,0,-220,0.8,0,,,,
+msg,0,<size=32>Đó là…… sự cô đơn đến mức khiến ta kinh hãi việc sống。Là sự cô đơn đến mức cái chết mới được coi là cam lộ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:006,tita,0,-220,0.8,0,,,,
+msg,0,<size=32>Chiến thần sinh ra từ tranh chấp…… cần có kẻ khác。Người bảo vệ thế giới cũng vậy…… các ngươi cần kẻ khác và thế giới。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:004,tita,0,-220,0.8,0,,,,
+msg,0,<size=32>Được tạo ra như vậy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:004,tita,0,-220,0.8,0,,,,
+msg,0,<size=32>Khi để nó trong cô độc sẽ ra sao…… nhìn Titan là hiểu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:003,tita,0,-220,0.8,0,,,,
+msg,0,<size=32>Hãy nhìn…… nhìn Titan đi……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:002,tita,0,-220,0.8,0,,,,
+msg,0,<size=32>Muốn chết ngay bây giờ…… có ai không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,tita,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:001,raa,300,-220,0.8,0.5,,,,
+anm,tint,raa,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:004,odn,-300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Tai họa này…… lại phá hủy 'trái tim' của thần đến mức này sao。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:001,raa,300,-220,0.8,0,,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>Có vẻ như cô KataSuTrof-chan chỉ bị vứt bỏ nên còn đỡ。Bị giày vò đến thế mà lại 'may mắn' há……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,rei1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:005,rei2,0,0,0,0,,,,
+imgconf,rei2,rei1,80,-800,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:001,raa,300,-220,0.8,0.5,,,,
+anm,tint,raa,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:001,odn,-300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Này、 ta sẽ kết liễu ngươi như mong muốn đây。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100401/atlas/stand_b,body:003,raa,300,-220,0.8,0,,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,<size=32>Ra</size>,,,,,,,,,,
+msg,0,<size=32>——Reishiki？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,rei1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:004,rei2,0,0,0,0,,,,
+imgconf,rei2,rei1,80,-800,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>……A、 thôi…… chán。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>——Lúc này、 tôi đã nghĩ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Liệu có thể cứu vãn được vị ma vương với đôi mắt như minashigo này không……——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+fadeinblack,0.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+spriteoff,all,0.5,,,,,,,,,
+endwait,,,,,,,,,,,
+bgoff,1.0,,,,,,,,,,
+endwait,,,,,,,,,,,

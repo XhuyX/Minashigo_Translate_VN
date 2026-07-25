@@ -1,0 +1,542 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg0300101.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_019.mp3,0
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,hii1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:010,hii,0,0,0,0,,,,
+imgconf,hii,hii1,20,-980,,,0,2.0,2.0,0.5
+endwait
+
+msg,0,<size=32>Mùi của mẹ。。。mùi của con。。。à。。。</size>,,,,,,,,,
+clickwait
+
+spriteoff,all,0.2
+endwait
+
+msg,0,<size=32>Treo cánh tay gãy、 tôi lại hôn thêm lần nữa。Dù đó là sàn đá hay song sắt、 tôi cũng không còn biết nữa。</size>,,,,,,,,,
+clickwait
+
+msg,0,<size=32>Chỉ cảm nhận thứ mùi quan trọng đó thôi。</size>,,,,,,,,,
+clickwait
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:000,giga,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>Một tâm hồn cao khiết chịu đựng được sự ô uế của Ma tộc。Bảy tiếng đồng hồ、 có đáng để tán dương không nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:001,giga,0,-220,0.8,0,,,,
+msg,0,<size=32>Nhưng mà、 nhà vô địch。。。giờ đây、 cô đã trở thành thứ giống như những kẻ rác rưởi khác。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:008,giga,0,-220,0.8,0,,,,
+msg,0,<size=32>Cảm giác làm 'Vợ của Ma tộc' thế nào rồi？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,hii1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:007,hii,0,0,0,0,,,,
+imgconf,hii,hii1,20,-780,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Mẹ。。。mẹ ơi。。。sao mẹ lại。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:000,giga,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>Cô đang khóc sao。。。Cái hộp quý giá này、 bị nước dãi bẩn thỉu làm bẩn、 có làm cô đau khổ đến vậy sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/303503/atlas/stand_a,body:000,hana,0,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/303404/atlas/stand_a,body:000,me1,400,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/303404/atlas/stand_a,body:000,me2,-400,-220,0.8,0.5,,,,
+anm,tint,me1,150_150_150,0.0001,0
+anm,tint,me2,150_150_150,0.0001,0
+endwait
+
+name,<size=32>ハナゾク</size>,,,,,,,,,
+msg,0,<size=32>Mẹ。。。à。。。mẹ ơi。。。</size>,,,,,,,,,
+playse,adv/sound/se/hanazoku.mp3,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/303404/atlas/stand_a,body:000,me2,-400,-220,0.8,0,,,,
+anm,tint,hana,150_150_150,0.0001,0
+endwait
+
+name,<size=32>メゾク</size>,,,,,,,,,
+msg,0,<size=32>Mẹ。。。Mẹ、 mẹ ơi！！</size>,,,,,,,,,
+playse,adv/sound/se/mezoku.mp3,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/303404/atlas/stand_a,body:000,me1,400,-220,0.8,0,,,,
+anm,tint,me2,150_150_150,0.0001,0
+endwait
+
+name,<size=32>メゾク</size>,,,,,,,,,
+msg,0,<size=32>Mẹ。。。à、 mẹ。。。mẹ。。。</size>,,,,,,,,,
+playse,adv/sound/se/mezoku.mp3,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:008,giga,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>Heh heh、 ha ha ha！ Bà dạy cho chồng bà nói rồi à？ Thật tốt khi được làm vợ của một cậu bé thông minh nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,hii1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:010,hii,0,0,0,0,,,,
+imgconf,hii,hii1,20,-980,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Mùi của mẹ。。。của con。。。à。。。</size>,,,,,,,,,
+clickwait
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:000,giga,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>Kufufu♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:002,giga,0,-220,0.8,0,,,,
+msg,0,<size=32>Minashigo mang trong mình linh hồn của anh hùng - điểm yếu của họ là bị nô dịch hóa khi bị Ma tộc làm ô uế。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Con mang trong mình tài năng hiếm có tựa cát vàng - dòng máu 'Ookamuzumi'。。。nhưng。。。không ngoại lệ、 con đã bị Ma tộc làm ô uế、 và trở thành vợ của chúng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:001,giga,0,-220,0.8,0,,,,
+msg,0,<size=32>Đáng lẽ ta nên làm điều này sớm hơn。Những thứ đáng sợ、 chỉ cần khiến chúng không còn đáng sợ nữa là được。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:004,giga,0,-220,0.8,0,,,,
+msg,0,<size=32>Nếu không có mệnh lệnh của Tai Họa。。。ta đã sớm làm cho em。。。！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,hii1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:010,hii,0,0,0,0,,,,
+imgconf,hii,hii1,20,-780,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Ư、 à。。。Machia。。。</size>,,,,,,,,,
+clickwait
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:008,giga,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>Nhưng mà、 không sao rồi。。。Kể từ cuộc chiến được gọi là Thánh chiến đó、 hơn mười năm rồi、 ta không thấy bóng dáng của ngài ấy nữa！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+bg,color_0_0_0,1,255
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,giga1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:004,giga,0,0,0,0,,,,
+imgconf,giga,giga1,20,-820,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>Đã đến lúc chúng ta làm lại rồi - Neptune。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+stopbgm,0.2
+spriteoff,all,0.2
+endwait
+
+msg,0,<size=32>。。。。。。。。。。。。。。。。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>。。。。。。。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>。。。。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+playbgm,adv/sound/bgm/bgm_014.mp3,0
+★BGM017の可能性？
+endwait
+
+bg,adv/image/bg/bg0200106.jpg,1,255
+endwait
+
+bg,adv/image/bg/bg0200105.jpg,2,255
+endwait
+
+msg,0,<size=32>Khoảnh khắc cuối cùng - thế giới nhuộm đỏ rực như khi máu chảy vào mắt vậy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Cùng với cơn đau dữ dội như khoét sâu vào mắt、 'tôi' bị nuốt chửng vào ánh sáng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Cùng với 'chồng' -</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+bg,color_0_0_0,1,255
+endwait
+
+bg,adv/image/bg/bg0300101.jpg,1,255
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,giga1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:005,giga,0,0,0,0,,,,
+imgconf,giga,giga1,20,-820,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>---------------</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:003,giga,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>--。。。Tai Họa？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:005,giga,0,-220,0.8,0,,,,
+msg,0,<size=32>Toàn bộ。。。Ma tộc đã lấy đi sức mạnh đó từ Minashigo、 giờ lại biến mất sạch sẽ sao。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+stopbgm,0.5,
+endwait
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:005,giga,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,300,-220,0.8,0.5,,,,
+anm,tint,giga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>-- Ơ、 đây。。。là đâu。。。？</size>,,,,,,,,,
+clickwait
+
+playbgm,adv/sound/bgm/bgm_009.mp3,0
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:003,giga,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>。。。Nhà vô địch？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:005,hii,300,-220,0.8,0,,,,
+anm,tint,giga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>-- Sao Machia lại ở đây！？</size>,,,,,,,,,
+clickwait
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hii,300,-220,0.8,0,,,,
+msg,0,<size=32>Không thể nào。。。Con đã bị bắt。。。Con còn chưa làm được gì cả mà--</size>,,,,,,,,,
+clickwait
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:005,giga,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>Nhà vô địch。。。Chẳng phải em đã bỏ cuộc rồi sao。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:004,hii,300,-220,0.8,0,,,,
+anm,tint,giga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Ai nói tôi bỏ cuộc chứ -- Tôi nhất định sẽ giải phóng mọi người khỏi nơi này！！</size>,,,,,,,,,
+clickwait
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:001,giga,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>Nhầm lẫn ký ức？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:004,giga,-300,-220,0.8,0,,,,
+msg,0,<size=32>Không。。。không phải vậy -- Gigant！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300301/atlas/stand_c,body,giga,0,20,0.8,0.5,,,,
+endwait
+
+wait,1
+
+endwait
+
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,hii1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:002,hii,0,0,0,0,,,,
+imgconf,hii,hii1,20,-780,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Wawa！ Dừng lại！ Ukuku、 fu、 uuu。。。Ngứa quá！ Thật hèn hạ！ Đừng có chạm vào chỗ đó -- Đồ dâm đãng！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/300301/atlas/stand_c,body,giga,0,20,0.8,0.5,,,,
+endwait
+
+name,<size=32>ギガント</size>,,,,,,,,,
+msg,0,<size=32>-- Machia</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hii,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:005,giga,-300,-220,0.8,0.5,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>Cánh tay gãy đã liền lại。。。không、 tất cả vết thương đều biến mất rồi。。。！ Dấu ấn Vợ của Ma tộc cũng không còn ở đâu cả。。。！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:008,giga,-300,-220,0.8,0,,,,
+msg,0,<size=32>Tất cả mọi thứ đều trở lại như cũ。。。ha ha！ Cái hộp xà phòng bẩn thỉu này cũng。。。--！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:004,hii,300,-220,0.8,0,,,,
+anm,tint,giga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Đừng có chạm vào nó！！</size>,,,,,,,,,
+clickwait
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:000,giga,-300,-220,0.8,0,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>--。。。Được thôi、 cái đó là của em。Đổi lại、 tôi muốn em cho tôi biết。。。này、 nhà vô địch？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,300,-220,0.8,0,,,,
+anm,tint,giga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Gì。。。？</size>,,,,,,,,,
+clickwait
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:001,giga,-300,-220,0.8,0,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>Đây đúng là nhà tù của Orb。。。Em nhớ mình đã làm gì trước khi đến đây không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:004,hii,300,-220,0.8,0,,,,
+anm,tint,giga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Tôi đã cho mọi người trốn khỏi nhà tù này。。。Chẳng lẽ、 mọi người！！</size>,,,,,,,,,
+clickwait
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:003,giga,-300,-220,0.8,0,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>-- 'Người khác'？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:008,giga,-300,-220,0.8,0,,,
+msg,0,<size=32>Heh heh。。。Thì ra、 đây mới là sức mạnh thật sự của Mandala。。。！ Cho nên ngài ấy mới tất cả。。。-- A ha ha ha ha ha ha！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:001,giga,-300,-220,0.8,0,,,
+msg,0,<size=32>Ha、 ha。。。ha ha。。。À、 chán quá。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,300,-220,0.8,0,,,,
+anm,tint,giga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>……Hả？</size>,,,,,,,,,
+clickwait
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:004,giga,-300,-220,0.8,0,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>Trong bạn không có một Hiko nào căm ghét tôi ư…… Dù tôi đã chà đạp bạn đến thế…… tất cả trở nên vô nghĩa……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:006,giga,-300,-220,0.8,0,,,
+msg,0,<size=32>Sự căm ghét được mài giũa ấy…… linh hồn mạnh mẽ đã hoàn thiện như một anh hùng…… cơn giận dữ như ‘HelaクレSu’…… tất cả…… đã mất rồi</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hii,300,-220,0.8,0,,,,
+anm,tint,giga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Cậu đột nhiên xuất hiện rồi nói những điều chẳng hiểu gì cả。Tôi ghét cậu lắm đấy…… nhé……？</size>,,,,,,,,,
+clickwait
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:001,giga,-300,-220,0.8,0,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>…………Vậy sao</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:000,giga,-300,-220,0.8,0,,,
+msg,0,<size=32>Này、 Hiko――chiến binh thuần khiết và mạnh mẽ nhất</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:001,giga,-300,-220,0.8,0,,,
+msg,0,<size=32>Tôi là chính vực sâu tăm tối…… còn bạn là mặt trời rực rỡ。Những kẻ ở vực sâu luôn khao khát mặt đất xinh đẹp</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:004,giga,-300,-220,0.8,0,,,
+msg,0,<size=32>Dù chỉ là nô lệ、 dù chỉ là đứa mồ côi…… bạn luôn tươi sáng、 luôn được mọi người tung hô…… bạn là một chiến binh tuyệt vời！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:004,giga,-300,-220,0.8,0,,,
+msg,0,<size=32>Trong thế giới của tôi cũng không có chiến binh nào vượt qua được bạn！ Nếu thời thế khác、 bạn chắc chắn đã có thể trở thành vua rồi！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:001,giga,-300,-220,0.8,0,,,
+msg,0,<size=32>Vì vậy……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/300301/atlas/stand_c,body,giga,0,20,0.8,0.5,,,,
+endwait
+
+name,<size=32>ギガント</size>,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hii,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:004,giga,-300,-220,0.8,0.5,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>Tôi cũng…… ghét bạn lắm…… Ngày nào cũng ghen tị…… thế nhưng……――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+bg,color_0_0_0,1,255
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,giga1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/300301/atlas/stand_b,body:006,giga,0,0,0,0,,,,
+imgconf,giga,giga1,20,-620,,,0,2.0,2.0,0.5
+endwait
+
+msg,0,<size=32>――Biển của tôi đã muốn ‘Hiko đó</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

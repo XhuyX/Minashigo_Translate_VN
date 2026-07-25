@@ -1,0 +1,336 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/ef/black.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_010.mp3,0
+endwait
+
+msg,0,<size=32>Ma vương Yuga – Gulu với gương mặt ôn hòa、 hộ tống bọn tôi vào trong。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+slideinblack,0.5,left
+endwait
+
+bg,adv/image/bg/bg5001702.jpg,0,255
+name,
+msg,0,
+endwait
+
+slideoutblack,0.5,left
+endwait
+
+msg,0,<size=32>Căn phòng chứa hạt giống sự sống vốn bị cấm、 trong sâu thẳm nó… có một hành lang xếp đầy những 'BIRTHDAY'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Tử cung bằng thủy tinh – bào thai trôi nổi – tiếng khóc chào đời tan thành bọt。Những đứa trẻ ấy、 lớn lên cũng sẽ mang khuôn mặt giống số 411 sao…？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Khi tôi dừng lại、 nhìn vào bể nước phía sau tấm kính、 Gulu đúng như dự đoán bắt đầu nói bằng giọng nhẹ nhàng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Họ đang thiết kế lại các Minashigo trong thế giới của tôi từ bộ khung xương、 cố gắng thực hiện thí nghiệm tái hiện… đó là Dòng dõi Dũng sĩ Minashigo。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Hạt giống sự sống là tư tưởng để tái hiện Sứ đồ Hủy diệt。Cũng giống như việc Minashigo và Ma dân sa đọa vào Niết bàn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:006,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Hạt nhân Chiến thần sinh ra trong cơ thể Artman tiếp xúc với linh hồn Minashigo、 thay thế Ma dân và bào thai… nhưng vẫn chưa đạt tới Dũng sĩ mà Thần Tai họa hằng mong muốn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:004,yuga,0,-220,0.8,0,,,
+msg,0,<size=32>Đáp án đi đến cuối cùng là – từ Minashigo do Ma vương nuôi dưỡng、 không thể sinh ra Dũng sĩ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>……Thế à？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,-300,-220,0.8,0.5,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Phải、 thế giới của Thần binh và Ma vương bị hủy diệt vì không còn hy vọng。Nó bị đẩy xuống Niết bàn này、 nơi có thể gọi là 'Trang trại Minashigo'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,-300,-220,0.8,0,,,
+msg,0,<size=32>Nói cách khác、 ngay cả Ma vương cũng chỉ là 'mồi' để nuôi dưỡng các bạn… Phụ phụ phụ…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Hừm… vậy sao Gulu lại nuôi Minashigo？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,-300,-220,0.8,0,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Nào、 tại sao nhỉ？ Đừng nghĩ rằng mọi câu trả lời đều được ban cho。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Nhưng sự thật là tôi đã hướng tới sự ra đời của Dũng sĩ Minashigo。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:004,yuga,-300,-220,0.8,0,,
+msg,0,<size=32>Khả năng chỉ có ở cô thôi – Nữ hoàng Trái tim。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:005,arice,300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,
+msg,0,<size=32>Nghe cách gọi xa lạ、 tôi ngước mặt lên。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0,,,,
+msg,0,<size=32>Gulu lúc ấy có khuôn mặt giống hệt một 'người mẹ'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,-300,-220,0.8,0,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Cô là đứa trẻ tôi mua từ con người của một thế giới ảo nào đó。Không mang gen của thế giới tôi、 là tồn tại không có chỗ cho sự hứng thú nảy sinh。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,-300,-220,0.8,0,,
+msg,0,<size=32>Tuy nhiên、 cha mẹ cô đã khơi gợi sự quan tâm của tôi một cách xuất sắc。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,-300,-220,0.8,0,,
+msg,0,<size=32>Họ nói rằng… 'Đứa trẻ này là một thứ tình cảm mãnh liệt không thể kiểm soát、 là hiện thân của cơn thịnh nộ mù quáng và không thể khống chế'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Điều đó gợi cho tôi nhớ đến hình ảnh các vị thần mà tôi nghĩ tới… Vishnu、 Shiva… và hóa thân của Brahma。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,-300,-220,0.8,0,,
+msg,0,<size=32>Dự đoán của tôi đã đúng… chính vì thế、 cơn giận của cô thật dễ chịu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Cái tên ba người đó、 từ miệng bà thường ra lắm nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,-300,-220,0.8,0,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Đúng vậy… vì họ là Thế giới Thủ hộ giả của tôi。Thế giới Thủ hộ giả trong thế giới của tôi luân hồi diệt vong và sáng tạo。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,-300,-220,0.8,0,,
+msg,0,<size=32>Khi tôi trở thành Ma vương、 thế giới của tôi là thời đại của Thần binh Shiva。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Có vẻ vui khi nói nhỉ… Bà、 sao lại phản bội Thần binh？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,-300,-220,0.8,0,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Vì hiếu kỳ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,-300,-220,0.8,0,,
+msg,0,<size=32>Thời gian của chúng tôi bị kéo dài gấp 360 lần、 xoay vòng trong chu kỳ hứa hẹn những năm tháng dài vô tận – nhưng sẽ chán đấy chứ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,-300,-220,0.8,0,,
+msg,0,<size=32>Có thể nói、 36 giờ đau đớn trải qua trong ca phẫu thuật sắp tới chính là khổ hạnh mà tôi thường xuyên chịu đựng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:006,yuga,-300,-220,0.8,0,,
+msg,0,<size=32>Chịu đựng khổ hạnh、 trở thành Alice trưởng thành hơn một chút、 rồi trước khi chiến đấu hãy nói chuyện một chút…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>……Tôi sẽ nghe di chúc của bà。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,-300,-220,0.8,0,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Thật là、 đáng quý quá nhỉ… Nào、 đến nơi rồi đây。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+slideinblack,0.5,left
+endwait
+
+bg,adv/image/bg/bg0400201.jpg,0,255
+spriteoff,all,0
+name,
+msg,0,
+endwait
+
+slideoutblack,0.5,left
+endwait
+
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100501/atlas/stand_b,body:000,siva,0,-220,0.8,0.5,,,
+anm,fade,siva,170,0.5,0
+endwait
+
+name,<size=32>？？？</size>,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Hử… lâu rồi nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100501/atlas/stand_b,body:003,siva,0,-220,0.8,0.5,,,
+anm,fade,siva,170,0.5,0
+endwait
+
+name,<size=32>？？？</size>,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:003,yuga,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>…………Cô đang nói chuyện với ai vậy？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:003,yuga,-300,-220,0.8,0.5,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0.5,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Gì thế、 bà không thấy đứa bé này à？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,-300,-220,0.8,0,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Ra vậy… Cô hợp tần số với 'cô ấy' hơn cả tôi。Chẳng lẽ trước khi ra ngoài cô đã thấy được rồi sao…？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0,,,,
+anm,tint,yuga,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Sau khi 'truyền máu'、 tôi đã kết bạn với nó。Một đứa trẻ giống tôi、 lúc nào cũng giận dữ vì điều gì đó…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0,,,,
+msg,0,<size=32>Tôi tự ý gọi nó là 'LouisSu'、 nhưng mỗi lần như vậy nó đều nhăn mặt không thích… ra vậy、 tên là Shiva nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:002,yuga,-300,-220,0.8,0,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Yuga</size>,,,,,,,,,,
+msg,0,<size=32>Tuyệt vời… Cô đã thấy được Brahman rồi… À、 chắc chưa đạt tới đối thoại… Để tôi giới thiệu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:000,yuga,-300,-220,0.8,0,,,,,
+msg,0,<size=32>Thần binh Shiva… một đứa trẻ mới sinh ra、 chẳng có sức mạnh gì。Thậm chí còn không có nhân cách để nói năng… thứ như quả trứng vậy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:001,yuga,-300,-220,0.8,0,,,,,
+msg,0,<size=32>Chỉ cần '360 năm' nữa、 chỉ chừng ấy thời gian、 cô ta đã có thể tô đen thế giới của Vishnu bằng Shiva。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300501/atlas/stand_b,body:004,yuga,-300,-220,0.8,0,,,,,
+msg,0,<size=32>Nhưng bây giờ、 vẫn chưa đáng để quan tâm… một Thế giới Thủ hộ giả chưa trưởng thành。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100501/atlas/stand_b,body:006,siva,0,-220,0.8,0.5,,,
+anm,fade,siva,170,0.5,0
+endwait
+
+name,<size=32>Shiva</size>,,,,,,,,,,
+msg,0,<size=32>――――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

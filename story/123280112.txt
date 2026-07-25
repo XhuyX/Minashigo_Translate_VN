@@ -1,0 +1,515 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+stopbgm,,,,,,,,,,,
+fadeinblack,0,,,,,,,,,,
+bg,adv/image/bg/bg5004104.jpg,0,,,,,,,,
+endwait,,,,,,,,,,,
+fadeoutblack,1.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_065.mp3,0,
+endwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu232801_02_01.mp3
+msg,1,<size=32>— Những con người sống trong một tín ngưỡng nghiêm ngặt từ xứ sở xa lạ、 trước hết gieo rắc nỗi sợ hãi hơn là sự thấu hiểu、 và dễ dàng sinh ra thù địch。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu232801_02_02.mp3
+msg,1,<size=32>Và nỗi sợ hãi đó cũng tồn tại trong tôi、 ở mức độ tương đương。Nỗi sợ không được đối phương thấu hiểu、 tồn tại ở cả hai phía。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu232801_02_03.mp3
+msg,1,<size=32>Vì vậy。。。ở thế giới này、 ở đất nước này、 trong ngôi nhà này、 việc bạn dành cho tôi một tình yêu chân thành không chút nghi ngờ。。。Vâng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu232801_02_04.mp3
+msg,1,<size=32>Còn hơn cả lời cầu nguyện với thần linh、 nó đã mang lại sự an tâm cho trái tim tôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+endwait
+playse,/adv/sound/se/metal_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait
+bg,adv/image/bg/bg0000806.jpg,1,255
+endwait
+playse,/adv/sound/se/door_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,bara1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/232801/atlas/stand_b,body:009,bara2,0,0,0,0,,,,
+imgconf,bara2,bara1,0,-400,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name,<size=32>バラ</size>,
+playvoice,1,adv/sound/voice/adu232801_02_05.mp3
+msg,1,<size=32>Anh。。。trời đã tối rồi ạ ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,dan1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:007,dan2,0,0,0,0,,,,
+imgconf,dan2,dan1,-30,-1080,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,bara1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/232801/atlas/stand_b,body:007,bara2,0,0,0,0,,,,
+imgconf,bara2,bara1,0,-400,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name, 
+playvoice,1,adv/sound/voice/adu232801_02_06.mp3
+msg,1,<size=32>Trong căn phòng chỉ có hai người、 giống như những câu chuyện tình yêu của phụ nữ ở thế giới này、 tôi ôm lấy tấm lưng rộng lớn một cách táo bạo、 áp sát ngực vào đó và quyến rũ anh。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,bara1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/232801/atlas/stand_b,body:009,bara2,0,0,0,0,,,,
+imgconf,bara2,bara1,-20,-860,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name,
+playvoice,1,adv/sound/voice/adu232801_02_07.mp3
+msg,1,<size=32>Đây là nghi thức để được người đàn ông của đất nước này yêu thương。Khi người vợ chủ động mời gọi tình dục、 người chồng có nghĩa vụ chứng minh tình yêu của mình。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,bara1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/232801/atlas/stand_b,body:009,bara2,0,0,0,0,,,,
+imgconf,bara2,bara1,-10,-820,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name,<size=32>バラ</size>,
+playvoice,1,adv/sound/voice/adu232801_02_08.mp3
+msg,1,<size=32>Em。。。muốn làm chuyện ấy ♡ Xin hãy làm cho em ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,dan1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:002,dan2,0,0,0,0,,,,
+imgconf,dan2,dan1,0,-1360,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+playse,/adv/sound/se/metal_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu232801_02_09.mp3
+msg,1,<size=32>Tôi đã mời gọi chồng mình、 trong khi vẫn trân trọng giáo lý mà tôi coi là chuẩn mực của điều thiện。Tôi sẽ trở thành vợ của bạn、 bằng cách dung hòa với phương pháp sống ở vùng đất này。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+stopbgm,0.5,,,,,,,,,,
+endwait
+name, 
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/step_2.mp3
+endwait
+wait,2
+endwait,,,,,,,,,,,
+name,
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/cotton_1.mp3
+endwait
+wait,1
+endwait,,,,,,,,,,,
+name,
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+endwait
+sprite,adv/image/character/232801/image/201.jpg,still1,0,0,1,0.5
+endwait,
+playbgm,/adv/sound/bgm/bgm_020.mp3,0,
+endwait,,,,,,,,,,,
+name,<size=32>バラ</size>,
+playvoice,1,adv/sound/voice/adu232801_02_10.mp3
+msg,1,<size=32>Ôi ♡ Dương vật của anh đang cương cứng。。。sắp xuất tinh rồi ♡ Trông thật hăng hái và tuyệt vời ♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_11.mp3
+msg,1,<size=32>Fufu。。。Xin mời ♡ Hãy đến đi、 người em yêu ♡ Chúng ta hãy cùng nhau tận hưởng。。。ân sủng、 niềm khoái lạc thiêng liêng ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_12.mp3
+msg,1,<size=32>(Nfufu。。。Tư thế mời gọi。。。thật tốt vì đã lén luyện tập ♡ Khuôn mặt ngây ngất của anh ấy ♡ Được thấy bộ dạng đó của anh ấy。。。Aah ♡)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_13.mp3
+msg,1,<size=32>(Nhân tiện。。。cũng có một 'bài thần chú' giúp tăng khả năng thụ thai nhỉ)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/cotton_1.mp3
+endwait
+wait,1
+endwait,,,,,,,,,,,
+sprite,adv/image/character/232801/image/203.jpg,still3,0,0,1,0.5
+endwait,
+spriteoff,still1,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_02_14.mp3
+msg,1,<size=32>Nn。。。Fuu ♡ Anh ♡ Aaah。。。Ừm。。。Ku、 kupa ♡ Đây là âm hộ đang cầu xin ♡ Hãy cho em dương vật của anh vào đây ♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_15.mp3
+msg,1,<size=32>(Ah。。。Nó trơn tuột hơn em nghĩ。。。chất dịch nhầy nhụa。。。Chỉ cần dùng ngón tay để mở ra thôi đã thấy rùng mình。。。Em còn cảm nhận được cả sự co giật nữa)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_16.mp3
+msg,1,<size=32>Khi em mời gọi anh làm chuyện ấy。。。âm hộ dâm đãng này đã。。。trở nên như vậy。。。Em đã sẵn sàng để dương vật của anh tiến vào rồi ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/232801/image/202.jpg,still2,0,0,1,0.5
+endwait,
+spriteoff,still3,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_02_17.mp3
+msg,1,<size=32>Nơi sẽ sinh ra em bé của anh。。。thật đặc quánh và nhớp nháp ♡ Ừm。。。Hãy trở thành một người cha tuyệt vời nhé。。。Anh ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu232801_02_18.mp3
+msg,1,<size=32>Vâng ♡ Dương vật tuyệt vời của anh。。。hãy cho vào âm hộ của em。。。và cho em cảm nhận sự sung sướng từ dương vật của anh ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_19.mp3
+msg,1,<size=32>Hãy làm em trở thành mẹ bằng một cuộc xuất tinh tràn đầy hạnh phúc nhé ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/232801/image/205.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still2,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_02_20.mp3
+msg,1,<size=32>Ah。。。Hya、 aah ♡ Aah ♡ Anh ♡ Aah。。。dương vật ♡ Chụt。。。đầu dương vật ♡ Đầu dương vật đã vào rồi。。。Hia。。。Aaaah ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_21.mp3
+msg,1,<size=32>Hiu。。。Xoay xoay ♡ Yah ♡ Thêm nữa đi ♡ Dương vật ♡ Đừng để thừa ra nhé ♡ Cho vào sâu hơn đi ♡ Đến đi ♡ Đến đi ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_22.mp3
+msg,1,<size=32>Ah ♡ Aah ♡ Aah ♡ Hia ♡ Zu-bu-zu-bu、 em đến rồi ♡ Đến rồi ♡ Uaah、 aah ♡ Aaaah。。。-- ♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/232801/image/204.jpg,still4,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_02_23.mp3
+msg,1,<size=32>Ha。。。Fuu ♡ Nfuu ♡ Em đã giữ được anh rồi ♡ Người em yêu ♡ Người duy nhất của em ♡ Ở đây ♡ Em đây ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_24.mp3
+msg,1,<size=32>Chúng ta đang kết nối ♡ Em làm được rồi ♡ Em đã giữ được anh rồi ♡ Mãi mãi、 là của nhau ♡ Em sẽ không để anh đi đâu ♡ Mãi mãi ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_25.mp3
+msg,1,<size=32>Em hạnh phúc ♡ Em yêu anh ♡ Anh ♡ Aah ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/232801/image/205.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still4,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_02_26.mp3
+msg,1,<size=32>Ah、 không được ♡ Aah ♡ Fu、 aah ♡ Aah ♡ Đừng đi ♡♡♡ Dương vật、 đừng chạy ♡ Không được ♡ Yah ♡ Aah、 aah ♡ Aah ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_27.mp3
+msg,1,<size=32>Hia ♡ Nhaa ♡ Ah ♡ Ah ♡ Ah ♡ Quay lại đi ♡ Hia ♡ Ahi ♡ Hiu ♡ Uuu ♡ Uaah ♡ Aah ♡ Hahi ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_28.mp3
+msg,1,<size=32>Uaah？ Aah ♡ Thêm nữa ♡ Em muốn được kết nối với anh nhiều hơn nữa ♡ Muốn cảm nhận anh nhiều hơn ♡ Muốn giữ chặt anh ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_29.mp3
+msg,1,<size=32>Hahi ♡ Em giao hết ♡ Em giao tất cả cho anh ♡ Hãy làm em sung sướng ♡ Hãy làm em hạnh phúc ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/232801/image/207.jpg,still7,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_02_30.mp3
+msg,1,<size=32>Ah、 Fu ♡ Faa ♡ Aah ♡ Yah ♡ Sâu hơn、 sâu hơn lúc nãy ♡ Yah、 uuh ♡ Uaah ♡ Aah ♡ Em đang đến rồi ♡ Đang đến rồi ♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_31.mp3
+msg,1,<size=32>Nechi-nechi ♡ Sâu vào ♡ Bằng dương vật、 sâu vào ♡ Kuchu-kuchu ♡ Nhaa ♡ Aah ♡ Hii ♡ Yah ♡ Aah ♡ Không ghét đâu、 đâu ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_32.mp3
+msg,1,<size=32>Thích ♡ Em thích anh ♡ Hahi ♡ Thích lắm ♡ Aah ♡ Yah ♡ Uuh ♡ Ah ♡ Ah ♡ Cọ xát ♡ Cứ cọ xát đi ♡ Xin mời ♡ Xin mời ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/232801/image/206.jpg,still6,0,0,1,0.5
+endwait,
+spriteoff,still7,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_02_33.mp3
+msg,1,<size=32>Afa ♡ Aah ♡ Ahi ♡ Hii ♡ Aah ♡ Aah ♡ Aah ♡ Aah ♡ Lắc hông ♡ Shugo ♡ Aah ♡ Hahi ♡ Nhanh lên ♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_34.mp3
+msg,1,<size=32>Đúng vậy ♡ Hãy mong chờ ♡ Em đã cầu xin anh làm chuyện đó một cách mãnh liệt ♡ Em nhớ rồi ♡ Vui quá ♡ Yah ♡ Ah ♡ Aah ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/232801/image/207.jpg,still7,0,0,1,0.5
+endwait,
+spriteoff,still6,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_02_35.mp3
+msg,1,<size=32>Cứ thế này ♡ Cho vào sâu ♡ Cọ xát đến tận cùng ♡ Hạnh phúc tràn đầy ♡ Aah ♡ Aah ♡ Chỗ đó ♡ Anh đang trêu chọc em bằng dương vật ♡♡♡ Đến đi ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_36.mp3
+msg,1,<size=32>Em cũng đến đây ♡ Ân sủng ♡ Phúc lành、 aah ♡ Aah ♡ Đến rồi ♡ Cái lớn ♡ Sung sướng quá ♡ Đến rồi ♡ Đến rồi ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/232801/image/206.jpg,still6,0,0,1,0.5
+endwait,
+spriteoff,still7,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_02_37.mp3
+msg,1,<size=32>Anh cũng đến đi ♡ Bên trong ♡ Bên trong ♡ Tận cùng sâu thẳm ♡ Ann ♡ Nhaa ♡ Aah ♡ Aah ♡ Nhanh lên ♡ Uaah ♡ Aah ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_38.mp3
+msg,1,<size=32>Đến rồi ♡ Đến rồi ♡ Kuryuu ♡ Faa ♡ Aah ♡ Aaaah ♡♡♡ Hahe ♡ Heu ♡ Uh ♡ Uh ♡ Nn-uu ♡ Nhaa ♡ Ah ♡ Aah ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+flash,255,255,255,4,0.3,1.0
+endwait
+sprite,adv/image/character/232801/image/208.jpg,still8,0,0,1,0.5
+endwait,
+spriteoff,still6,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_02_39.mp3
+msg,1,<size=32>Hiaaaaaaaaaaaaaaaaaaaaaaaah ♡♡♡ Aah ♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu232801_02_40.mp3
+msg,1,<size=32>Hahi ♡ Hii ♡ Hiaa。。。Ah ♡ Aah。。。♡♡♡ Uaah ♡♡♡ Hahi。。。Hii ♡ Ku、 hii ♡ Hiu ♡ Uuu。。。Uaah。。。-- ♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/232801/image/209.jpg,still9,0,0,1,0.5
+endwait,
+spriteoff,still8,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_02_41.mp3
+msg,1,<size=32>--。。。Afu ♡ Fuyu。。。Fuu ♡ Fuu ♡ Haa、 uu。。。Nn-uu。。。Aah、 uu？ Uaah。。。Eehe ♡ Hefuu ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_42.mp3
+msg,1,<size=32>Anh。。。ư？ Vâng ♡ Em yêu anh。。。Afun ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/232801/image/210.jpg,still10,0,0,1,0.5
+endwait,
+spriteoff,still9,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_02_43.mp3
+msg,1,<size=32>Uuu、 nn。。。Nn-fuu。。。Fuu ♡ Fuu ♡ Bụng em。。。đau quá ♡ Em đã xuất tinh。。。thật nhiều rồi。。。Afuu。。。Fuu ♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_44.mp3
+msg,1,<size=32>Em càng ngày càng yêu anh。。。Nn-fuu ♡ Em muốn cố gắng hết sức với vai trò người vợ。。。và cảm thấy hạnh phúc ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_45.mp3
+msg,1,<size=32>Ah。。。Đúng rồi。。。Ừm。。。Vâng。。。--Nn ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/232801/image/211.jpg,still11,0,0,1,0.5
+endwait,
+spriteoff,still10,0
+endwait,
+playvoice,1,adv/sound/voice/adu232801_02_46.mp3
+msg,1,<size=32>Em ăn xong rồi ạ。Xin hãy yêu em lần nữa nhé♡♡♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_47.mp3
+msg,1,<size=32>Fufu。。。Làm thế này、 vợ chồng sẽ càng yêu nhau hơn nhỉ♡ Cho em xem cái 'cái đó' đã được gieo giống đầy rồi đi。。。Rồi thì。。。――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu232801_02_48.mp3
+msg,1,<size=32>Em là vợ của ngài。。。Bằng cách này、 ngài sẽ nhớ thật kỹ。。。Ưm、 fufu♡ Fufu♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+bg,color_0_0_0,0,255
+endwait,,,,,,,,,,,
+spriteoff,all,1
+endwait,,,,,,,,,,,
+
+
+name,<size=32>バラ</size>,
+playvoice,1,adv/sound/voice/adu232801_02_49.mp3
+msg,1,<size=32>Từ giờ trở đi、 mong ngài chiếu cố em。。。Ông xã♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+
+
+fadeinblack,0.5
+endwait
+name, 
+endwmsg, 
+spriteoff,all,0.5
+endwait
+bgoff,1.0
+stopbgm
+endwait

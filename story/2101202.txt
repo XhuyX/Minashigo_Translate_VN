@@ -1,0 +1,313 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+msg,0,
+fadeinblack,0.0
+bg,color_0_0_0,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_010.mp3,0
+endwait
+
+msg,0,<size=32>Giọng nói đầu tiên tôi nghe được là giọng nói chúc phúc cho Jeanne。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+bg,adv/image/bg/bg0000104.jpg,1,255
+endwait
+
+msg,0,<size=32>Giọng nói vang vọng trong thánh đường vắng lặng、 mang theo sự dịu dàng như thiên thần、 đã ban cho Jeanne 'Lời Tiên Tri'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Giọng nói muốn ban sức mạnh xua đuổi tà ma cho 'mọi Jeanne'。Chủ nhân giọng nói đã cảnh báo rằng sức mạnh đó sẽ biến đổi Jeanne thành một vị thánh nữ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Phá hủy dấu ấn màu máu、 thanh tẩy những linh hồn sa ngã vào ma đạo、 diệt trừ tai họa。Giọng nói vang lên trong đầu đã mang sức mạnh đó đến cho tôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+bg,color_0_0_0,0.5,255
+endwait
+
+bg,adv/image/bg/bg0100109.jpg,0.5,255
+endwait
+
+msg,0,<size=32>Tiếng hoan hô vang vọng như thác nước đổ xuống thị trấn dưới chân thành Franflawa。Mọi người đều hướng về thành trì dâng lời cầu nguyện cảm tạ vì sự ra đời của vị thánh nữ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Ba mỉm cười với bầu trời xanh、 mẹ ôm chặt lấy Jeanne。Nụ cười của mọi người đã cho Jeanne biết rằng một điều tuyệt vời đã xảy ra。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Nhiều quốc gia đang chiến đấu với ma tộc đã đến Franflawa。Rất nhiều quà tặng đã được tập hợp để nuôi dưỡng Jeanne、 người đã trở thành thánh nữ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Và rồi――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+bg,color_0_0_0,0.5,255
+endwait
+
+bg,adv/image/bg/bg0001104.jpg,0.5,255
+endwait
+
+msg,0,<size=32>Vào ngày được công nhận là thánh nữ、 Jeanne và ba đã chôn cất một kho báu trên vùng đất trong trắng trải dài phía sau Lâu đài Franflawa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Jeanne đã chôn cất những bông hoa ly trắng mà mình yêu thích。Ba đã chôn cất một gói quà hình vuông và dẹt。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Ba đã không cho tôi biết mình đã chôn cất thứ gì。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Đó là vì một lời hứa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Cùng với đóa hoa trắng xinh đẹp và một bí mật。Jeanne và ba đã cùng nhau lập lời thề。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Với 'Lời thề trinh khiết'、 chừng nào Jeanne còn trong trắng、 kho báu chôn giấu sẽ không mục rữa、 và đóa hoa sẽ không bao giờ tàn úa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Đó là phép thuật của thánh nữ được lưu truyền ở xứ sở hoa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+bg,color_0_0_0,1,255
+endwait
+
+msg,0,<size=32>Lời thề của Jeanne được bảo vệ bởi rất nhiều tình yêu thương。Mọi điều xấu xa、 bẩn thỉu đều bị đẩy lùi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+bg,adv/image/bg/bg0100103.jpg,0.5,255
+endwait
+
+msg,0,<size=32>Cho đến khi tiếng kèn vang lên、 và 'Ánh sáng đỏ' đó chiếu rọi bầu trời──</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,
+spriteatlas,adv/image/character/100201/atlas/stand_a,body:001,odn,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>？？？</size>,,,,,,,,,
+msg,0,<size=32>――――――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300201/atlas/stand_a,body:002,odn,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>？？？</size>,,,,,,,,,
+msg,0,<size=32>――――――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,jan1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:003,jan,0,0,0,0,,,,
+imgconf,jan,jan1,30,-950,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>――――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+bg,color_0_0_0,1,255
+endwait
+
+msg,0,<size=32>Tôi đã nói với Alice là không sao…… nhưng thật ra、 tôi không ổn chút nào。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Càng đến gần đống đổ nát của Franflawa、 tâm trạng tôi càng trĩu nặng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Tôi biết rằng 'tình trạng này là không được'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Nhưng…… 'lời hứa với ba nằm yên ở nơi đó' không cho phép chân tôi dừng lại。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Đánh bại ma tộc、 đánh bại ma vương、 diệt trừ tai họa―― và kẻ đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Lời thề trinh khiết、 như một lời nguyền、 kéo tôi ra đối mặt với sự tuyệt vọng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+bg,adv/image/bg/bg0100102.jpg,0.5,255
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:003,jan,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Đôi mắt bị khoét rỗng…… đôi môi không có lưỡi…… con chuột béo ú</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Cổ họng bị siết chặt…… nụ cười nở ra để sống…… bộ giáp đen</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.5
+bg,color_0_0_0,1,255
+endwait
+
+name,
+msg,0,<size=32>Rất nhiều sự tuyệt vọng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Chuột đang gặm nhấm mẹ tôi、 người bị treo ở pháp trường。Đôi môi đã từng cho tôi nụ hôn dịu dàng、 cơ thể xinh đẹp。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Lưỡi chỉ biết những lời dịu dàng、 bị lũ chuột bẩn thỉu ăn mất。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Từ lúc đó、 Jeanne không thể nói chuyện giỏi được nữa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Khi còn là một đứa trẻ mồ côi sống trong con hẻm của đất nước được gọi là xứ sở chó、 tôi đã biết rằng đó là một thế giới nơi một quốc gia xinh đẹp bóc lột con người và cười nhạo。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Từ lúc đó、 trái tim của Jeanne đã không thể trưởng thành được nữa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+sprite,adv/image/ef/KeyV_1.jpg,KV,0,0,1,1,
+endwait
+
+msg,0,<size=32>Và rồi…… một bàn tay chìa ra、 và một nụ cười dịu dàng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>パパ</size>,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>Dù có là đứa trẻ mồ côi ở khu ổ chuột、 gọi một người đàn ông lạ là ba thì thật sự là không thể chấp nhận được。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Dù vậy、 Jeanne、 người không có gì để bám víu、 chỉ còn cách diễn vai gia đình với người đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Tôi đã nịnh bợ để sống、 và khao khát tình yêu để quên đi nỗi đau。Tôi muốn trở thành một cô gái ngoan được ba yêu thương hơn bất kỳ ai。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+sprite,adv/image/ef/noise_t.png,noise,0,0,1,0.4,
+endwait
+
+anm,fade,noise,100,0.4,0
+endwait
+
+sprite,adv/image/ef/noise_t.png,noise,0,0,1,0.3,
+endwait
+
+anm,fade,noise,100,0.3,0
+endwait
+
+sprite,adv/image/ef/noise_t.png,noise,0,0,1,0.2,
+endwait
+
+anm,fade,noise,100,0.2,0
+endwait
+
+sprite,adv/image/ef/noise_t.png,noise,0,0,1,0.1,
+endwait
+
+anm,fade,noise,100,0.1,0
+endwait
+
+sprite,adv/image/ef/noise_t.png,noise,0,0,1,0.1,
+endwait
+
+anm,fade,noise,100,0.1,0
+endwait
+
+sprite,adv/image/ef/KeyV_2.jpg,KV,0,0,1,0.3,
+sprite,adv/image/ef/noise_t.png,noise,0,0,1,0.1,
+endwait
+
+anm,fade,noise,0,1,1
+endwait
+
+msg,0,<size=32>Tôi biết rằng nếu không làm vậy、 trái tim của Jeanne sẽ tan vỡ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Nếu chỉ có sự tuyệt vọng、 Jeanne chắc chắn có thể chịu đựng được。Nhưng đối với nỗi sợ hãi và tình yêu…… tôi không thể chịu đựng được。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Tôi đang phụ thuộc、 bám víu vào 'tình yêu' của ba。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+sprite,adv/image/ef/noise_t.png,noise,0,0,1,0.4,
+endwait
+
+anm,fade,noise,100,0.4,0
+endwait
+
+sprite,adv/image/ef/noise_t.png,noise,0,0,1,0.3,
+endwait
+
+anm,fade,noise,100,0.3,0
+endwait
+
+sprite,adv/image/ef/noise_t.png,noise,0,0,1,0.2,
+endwait
+
+anm,fade,noise,100,0.2,0
+endwait
+
+sprite,adv/image/ef/noise_t.png,noise,0,0,1,0.1,
+endwait
+
+anm,fade,noise,100,0.1,0
+endwait
+
+sprite,adv/image/ef/noise_t.png,noise,0,0,1,0.1,
+endwait
+
+anm,fade,noise,100,0.1,0
+endwait
+
+sprite,adv/image/ef/KeyV_3.jpg,KV,0,0,1,0.3,
+sprite,adv/image/ef/noise_t.png,noise,0,0,1,0.1,
+endwait
+
+anm,fade,noise,0,1,1
+endwait
+
+msg,0,<size=32>――Nếu con không nhận được tình yêu、 xin ba hãy ban cho con thứ đó──</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>――Nếu con nhận được tình yêu、 xin ba hãy yêu con mãi mãi──</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>――Nếu con biết rằng mình không nhận được tình yêu của bất kỳ ai、 con sẽ tan vỡ một cách đáng thương――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,KV,1,
+sprite,adv/image/ef/noise_1.png,noise,0,0,1,1,
+endwait
+
+msg,0,<size=32>Trở về Franflawa―― sự 'cố gắng quá sức' được thúc đẩy bởi sự phụ thuộc、 sẽ dẫn đến một sự phản bội không thể cứu vãn sau này。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Đó là điều mà chưa ai có thể đoán trước được──。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

@@ -1,0 +1,307 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg0001102.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_001.mp3,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:006,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>—……Thảo nguyên……thảo nguyên</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:007,arice,0,-220,0.8,0,,,,
+msg,0,<size=32>Thảo nguyên、 thảo nguyên、 lại là thảo nguyên！！ Đi mãi mà vẫn vậy、 lạ thật！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,0,-220,0.8,0,,,,
+msg,0,<size=32>Cảnh vật cứ y như cũ！！ Chán ngắt！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,-300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Alice…… cảnh vật nhàm chán này cũng sắp không còn nữa đâu。Sắp tới、 chúng ta sẽ chứng kiến cảnh tượng không thể gọi là nhàm chán được nữa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Ý gì vậy？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Càng đến gần lãnh địa của Ma Vương、 cảnh vật càng trở nên hoang tàn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Thần Chiến tranh Ragnarok sinh ra từ thế giới bên ngoài Nirvana、 'Asgard' – Ngọn lửa hoàng hôn mà Ma Vương đó triệu hồi đã không tắt trong suốt mấy năm qua。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:008,rei,-300,-220,0.8,0,,,,
+msg,0,<size=32>Thảo nguyên rực lửa' phía trước là lãnh địa của Ma Vương Ragnarok。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:000,mid,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Thảm họa lan rộng ra khắp Nirvana、 tập trung quanh khu vực Reishiki và Black Knight từng chiến đấu、 do ảnh hưởng của ánh sáng đỏ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,0,-220,0.8,0,,,,
+endwait
+
+msg,0,<size=32>Ánh sáng đỏ nguyên thủy' đã xóa sổ nửa lục địa và nhấn chìm nó xuống biển、 làm biến dạng không gian và lan rộng ảnh hưởng của Ma Vương lên đất đai Nirvana。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:003,mid,0,-220,0.8,0,,,,
+msg,0,<size=32>Ngọn lửa hoàng hôn của Ragnarok cũng là một trong những ảnh hưởng đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,0,-220,0.8,0,,,,
+msg,0,<size=32>Dù có tiêu diệt thảm họa và hồi sinh người bảo vệ thế giới đi chăng nữa…… ảnh hưởng của cuộc chiến này sẽ kéo dài hàng trăm năm nữa、 gây khổ đau cho con người。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,-300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Ừm…… Dù có dùng hết sức lực của mình、 ta cũng chỉ có thể quan sát。Phong cảnh yên bình thế này、 đối với các cô gái mà nói、 là vô cùng quý giá。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Hửm…… Nhân tiện hỏi này、 Reishiki đôi khi nói những điều phi nhân tính、 chẳng lẽ người bảo vệ thế giới…… không phải là người……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:010,mid,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Khụ khụ、 Alice、 để thiên tài này trả lời câu hỏi của em đi。Câu trả lời là CÓ、 Alice ngốc nghếch không biết gì hết ♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,mid,0,
+endwait,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0.5,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Sao nào、 Reishiki？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>……Tội nghiệp em、 hỏi Midway đi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,rei,0,,
+endwait,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:007,mid,-300,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Alice……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>…………Nói nhanh đi chứ？ Em đã nghe về người bảo vệ thế giới vài lần rồi、 rốt cuộc là gì vậy？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+stopbgm,0.5,,
+spriteoff,all,0.5,,
+bg,color_0_0_0,1,255
+endwait
+
+sprite,adv/image/bg/bg0001103.jpg,sky2,0,0,2,0.3,
+sprite,adv/image/ef/black.jpg,black,0,0,1,0,
+anm,move,sky2,400_-350,0,0
+wait,0.3,
+
+anm,move,sky2,-400_-350,150,0
+spriteoff,black,0.2,
+wait,0,2,
+
+playbgm,adv/sound/bgm/bgm_009.mp3,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Trong vũ trụ tồn tại vô số 'thế giới khả dĩ'。Đây chính là thứ chúng ta gọi là 'Nguyên sơ thế giới'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Do các loại 'chiến tranh' khác nhau、 các khả dĩ sẽ phân nhánh、 và Nguyên sơ thế giới sẽ phân liệt thành vô số dị giới và sinh sôi nảy nở。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Cứ mỗi cuộc chiến tranh、 lại có thêm một Nguyên sơ thế giới ra đời、 đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Câu trả lời là CÓ、 Alice…… Những cuộc chiến tranh lớn sinh ra các khả dĩ、 chiến trường sinh ra thần chiến tranh、 máu và nước mắt nuôi dưỡng những anh hùng như Minashigo。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Tất cả các khả dĩ phân nhánh do chiến tranh、 đều trở thành Nguyên sơ thế giới và lan tỏa khắp vũ trụ này。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Hửm…… Vậy thì、 Reishiki là anh hùng sinh ra từ Nguyên sơ thế giới…… là Minashigo sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Câu trả lời là KHÔNG、 Alice。Người bảo vệ thế giới là tồn tại khác với Minashigo。Đó là những binh khí thần thánh như thần、 là 'hạt nhân' của Nguyên sơ thế giới。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Có lẽ gần giống với 'mối quan hệ giữa thần và con người' ở Nirvana。Bởi vì họ là những tồn tại bảo vệ thế giới、 điều khiển thần chiến tranh của Nguyên sơ thế giới。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Trong cuộc chiến mà ta gây ra、 Reishiki đã nhận được vô số lời cầu nguyện và trở thành thần binh。Thần chiến tranh Midway đã bị thần binh Reishiki khuất phục…… và thế giới đã ổn định。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,1,,
+endwait
+
+bg,adv/image/bg/bg0001102.jpg,1,255
+playbgm,adv/sound/bgm/bgm_001.mp3,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Hừm…… Vậy thì Reishiki không sinh ra ở Nirvana à。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,-300,-220,0.8,0.5,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Ừm…… Quê hương ta cũng đã bị bàn tay của tai họa vươn tới。Hắn là thần chiến tranh mang theo chiến tranh từ vô số Nguyên sơ thế giới khác nhau。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,300,-220,0.8,0,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Nói cách khác、 là tồn tại kết nối chiến tranh của các dị giới。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,-300,-220,0.8,0,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Do bàn tay của tai họa、 vô số Nguyên sơ thế giới đã diệt vong。Không một người bảo vệ thế giới nào của Nguyên sơ thế giới có thể chiến thắng tai họa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,-300,-220,0.8,0,,,,
+msg,0,<size=32>Ta cũng vậy、 đã cùng Midway chiến đấu với tai họa…… và thất bại。Và giờ đây、 tàn tích của thế giới đã thất bại ở Nirvana vẫn đang trút xuống。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:008,rei,-300,-220,0.8,0,,,,
+msg,0,<size=32>Dù thanh kiếm có gãy、 thân ta vẫn là người bảo vệ thế giới được ca tụng là 'thần binh'。Ta nhất định phải đối mặt với tai họa và ngăn chặn sự diệt vong của Nguyên sơ thế giới――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,mid,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0.5,,,,
+anm,tint,rei,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>……Ra vậy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0,,,,
+msg,0,<size=32>Nếu vậy…… Lần này Alice sẽ giúp chị、 chúng ta cùng nhau thổi bay tai họa đi nào。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:002,rei,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>……Ừm、 đúng vậy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.5
+bg,color_0_0_0,1,255
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>——Ta không thể lấy lại thế giới của mình nữa、 nhưng dù vậy、 vì tương lai của những đứa trẻ ta yêu quý ở nơi này。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Chúng ta hãy cùng đối mặt…… như cơn gió thần vậy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

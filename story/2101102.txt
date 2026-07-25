@@ -1,0 +1,730 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg0000201.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_004.mp3,0
+endwait
+
+name,
+msg,0,<size=32>Chuẩn bị xuất kích đã kết thúc trước khi mặt trời lên cao。Lúc đó、 bỏ lại Jeanne không thể cất tiếng gọi、 cứ thế từng bước một……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Ánh mắt của những Minasigo đang đứng xếp hàng đều hướng về phía trước。Họ chẳng còn nhìn về phía Jeanne ở đằng sau nữa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Còn tôi……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+stopbgm,0.5
+bg,color_0_0_0,1,255
+endwait
+
+bg,adv/image/bg/bg0001101.jpg,1,255
+endwait
+
+playbgm,adv/sound/bgm/bgm_013.mp3,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Jeanne、 chị biết em đi xa thì cô đơn lắm、 nhưng chị sẽ đập bay Ma Vương rồi về ngay mà！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:007,arice,300,-220,0.8,0,,,
+msg,0,<size=32>À、 nhân tiện cho chị biết tên thằng nào muốn đấm cho bõ ghét không？ Chị sẽ làm nắm đấm của Jeanne、 đấm nó bụp bụp cho！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+stopbgm,0.5
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>…………Alice</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Ừ ừ、 trước tiên là Arly Su… ơ？ Jeanne…？ ơ？ Chị… em… hả？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playbgm,adv/sound/bgm/bgm_008.mp3,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:004,jan,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>──Sao em lại thay thế Jeanne chứ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Vì chị yêu em mà。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0,,,
+msg,0,<size=32>Bàn tay nắm lấy em lúc cô đơn、 đẹp lắm。Em thấy sau lưng em có đôi cánh、 mái tóc em hình như có vầng hào quang nữa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0,,,
+msg,0,<size=32>Em thấy một đứa con gái như thế đang khóc và nói 'không muốn'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0,,,
+msg,0,<size=32>Một đứa yêu Jeanne như chị đây、 nhất định phải làm vậy mới được chứ… có gì sai không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Đừng lo cho chị。Bên cạnh chị có 'người khuân vác'、 còn có thằng ngốc Midway nữa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:007,arice,300,-220,0.8,0,,,
+msg,0,<size=32>Chị sẽ tìm cái gọi là Kẻ bảo hộ thế giới、 đập bay Ma Vương、 và giày đạp nát tất cả những thứ Jeanne sợ！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0,,,
+msg,0,<size=32>Jeanne như thiên thần、 đợi khi lũ khốn biến mất、 cuối cùng chỉ cần bùm một phát、 phá hủy cái Mandala gì đó là xong！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Ừm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>…Alice、 sắp xuất phát rồi đấy。Đội hậu cần của chiến dịch xâm nhập đã di chuyển về phía Franflower rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Chúng ta sẽ tiến quân qua 'vùng núi nối Zeta và Franflower'。Vì là chiến dịch xuất kích tinh nhuệ、 nên 'không thể hội hợp được nếu không có dấu hiệu' đâu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,0,-220,0.8,0.5,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Vâng vâng、 có cần phải nhấn mạnh thế không、 em sẽ đi theo mà…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,0,-220,0.8,0,,,
+msg,0,<size=32>Thế thì、 tôi đi một lát nhé。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,jan,150_150_150,0.0001,0
+name,
+msg,0,<size=32>Tôi không thể đáp lại nụ cười của Alice。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Trong sâu thẳm trái tim、 tôi đã đánh mất cảm giác muốn hét lên。Đôi chân run rẩy、 đôi tay nặng trĩu không cử động nổi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Jeanne ôm chặt tấm lòng dịu dàng từ Alice、 chỉ biết nhìn theo những người bạn ra đi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+stopbgm,0.5
+spriteoff,all,0.5
+bg,color_0_0_0,1,255
+endwait
+
+msg,0,<size=32>………………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+bg,adv/image/bg/bg0001101.jpg,1,255
+playbgm,adv/sound/bgm/bgm_009.mp3,0
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,daf1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:002,daf,0,0,0,0,,,,
+imgconf,daf,daf1,50,-630,,,0,2.0,2.0,0.5
+
+name,<size=32>？？？</size>,,,,,,,,,
+msg,0,<size=32>──Này。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:005,jan,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>──っ！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:005,daf,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>？？？</size>,,,,,,,,,
+msg,0,<size=32>Khoan đã、 không phải vậy đâu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:005,daf,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:005,jan,-300,-220,0.8,0.5,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Hử… a、 ngài là ai vậy ạ…？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:001,daf,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Tôi là… Da Fune…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Da Fu… ne？ Không phải là đứa trẻ ở Sansan Garden sao…？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:006,daf,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Ừm… chịu sự thống trị của Ma Vương、 cha mẹ bị giết… thế nên tôi nghe chuyện về quốc gia cảng Zeta rồi lên đường tới đây。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:001,daf,300,-220,0.8,0,,,,
+msg,0,<size=32>Nghe nói các Minasigo xuất kích để tiêu diệt Ma Vương、 tôi cũng muốn đi cùng để trả thù cho gia đình… nhưng…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:006,daf,300,-220,0.8,0,,,,
+msg,0,<size=32>A、 đã đi mất rồi nhỉ… Ngài Black Knight…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>V… vậy à… ơ… c、 có sao không？ Nếu trốn khỏi chỗ Ma Vương… thì vết thương…？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:001,daf,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Không sao đâu… dù vậy tôi cũng được rèn luyện đến mức có thể nói muốn đi cùng… à… bạn tên là gì？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>…………Jeanne</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:005,daf,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Jeanne… Thánh nữ của Vương quốc Hoa đó ư…！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Người nhận được khải thị từ Thần、 là Minasigo đánh bại Đại họa Ma Vương…！ Tôi nghe nói chị đã mất tích trong cuộc xâm lược của Ma Vương Ragnarok！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:007,daf,300,-220,0.8,0,,,,
+msg,0,<size=32>Không ngờ… lại được gặp người vĩ đại như chị…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:006,jan,-300,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Không vĩ đại… đâu…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:003,daf,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Sao lại…？ Bởi vì、 chị là… ──</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,
+msg,0,<size=32>Cô gái trước mắt không biết gì、 đang kỳ vọng vào Jeanne。Trước khi lời đó thành âm thanh、 tôi… ──</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:001,daf,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>──… Sợ hãi nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:003,jan,-300,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Hả…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:006,daf,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Xin lỗi… lời nói của tôi、 không biết gì、 suýt nữa đã làm tổn thương chị…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Những kỳ vọng mù quáng giống như dao vậy。Xin lỗi nhé…… Jeanne-chan……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:000,jan,-300,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>…………n</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:001,daf,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Này、 tôi là lữ khách…… không có nơi để về、 chẳng được ai、 chẳng được thứ gì đón nhận、 chính xác là──Minashigo</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:006,daf,300,-220,0.8,0,,,,
+msg,0,<size=32>Để đánh bại ma vương、 chắc chắn、 là mạng sống có thể chết vào ngày mai đấy</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:000,daf,300,-220,0.8,0,,,,
+msg,0,<size=32>Với cuộc gặp gỡ này có thể là lần cuối cùng、 liệu tôi có thể lắng nghe nỗi bất an của bạn không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:005,jan,-300,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>…………a</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,jan,150_150_150,0.0001,0
+name,
+msg,0,<size=32>Sự dịu dàng bất ngờ chạm vào vết thương mưng mủ、 máu dồn xuống khỏi đầu</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Trước những lời buồn lay động màng nhĩ、 tấm khiên trong lòng đã được hạ xuống</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:006,daf,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Jeanne-chan…… điều gì khiến em sợ……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:006,jan,-300,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Tôi'…… là……――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.5
+bg,color_0_0_0,1,255
+endwait
+
+msg,0,<size=32>………………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+bg,adv/image/bg/bg0001101.jpg,1,255
+endwait
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:006,daf,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:006,jan,-300,-220,0.8,0.5,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Nè…… đầu óc tôi như sắp phát điên ấy……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Giọng nói nghe được trong đầu、 tên của những người phải trả thù、 cứ mãi、 mãi、 la hét…… cố gắng bảo cho Jeanne……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Nếu đi theo bố…… chắc chắn Jeanne sẽ…… bố……――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.5
+bg,color_0_0_0,1,255
+endwait
+
+bg,adv/image/bg/bg0100104.jpg,1,255
+endwait
+
+msg,0,<size=32>Trong khu phế tích FranFlower、 ký ức ngày ấy vẫn đang ngủ yên</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Nếu đứng trên chiến trường nơi đã có 'cuộc gặp gỡ đầu tiên' trong ác mộng、 thì Jeanne dường như sẽ nhớ lại sự thật ngày hôm đó……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+bg,color_0_0_0,1,255
+endwait
+
+msg,0,<size=32>Để bảo vệ ai đó、 đã không thể đứng lên</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Trước sự dịu dàng của Alice、 đã ngậm miệng lại</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Tôi là……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+bg,adv/image/bg/bg0001101.jpg,1,255
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:006,jan,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:006,daf,300,-220,0.8,0.5,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>……Không được đâu、 Jeanne</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:003,jan,-300,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Hả……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:001,daf,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Jeanne…… tố chất Yuusha của em là 'thuần khiết'…… trái tim tinh khôi ấy</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Nếu để lòng mình bị rối loạn vì thù hận、 khiến trái tim vô nhiễm bị mục nát、 thì tương lai sẽ vẩn đục。Với một trái tim ô uế、 không thể đạt đến 'Minashigo no Yuusha' ──</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Jeanne là…… Minashigo no Yuusha……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:000,daf,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Ừ…… em có tố chất gần như chính xác với tồn tại đó……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Nó nói cùng một điều với giọng nói trong đầu Jeanne。Da-hune…… bạn là gì……？ Sao…… lại biết……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+stopbgm,0
+endwait
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:002,daf,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Tôi là…… người bạn vĩnh viễn、 Jeanne</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playbgm,adv/sound/bgm/bgm_020.mp3,0
+endwait
+
+anm,move,daf,-40_-220,0.5,1
+endwait
+
+shake,0.1,2,5,0,daf
+shake,0.1,2,5,0,jan
+msg,0,<size=32>Ghì chặt</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:005,jan,-300,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>C-cậu đang làm gì vậy……！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:007,daf,-40,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Ôm đấy…… cô đang sợ cô đơn phải không？ Vậy thì、 tôi sẽ lấp đầy cho cô dù chỉ một lát…… ôm chặt</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,
+msg,0,<size=32>Lòng ngực của chị Da-hune có mùi giống mẹ</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:006,daf,-40,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Vì vậy…… làm ơn…… để cứu 'ai đó' giống như em ngày trước…… hãy tìm ra dũng khí từ trong tim……――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,
+msg,0,<size=32>Giọng nói vọng đến vành tai đang xóa đi 'giọng nói ấy' nghe được trong đầu</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:000,jan,-300,-220,0.8,0,,,,
+endwait
+
+msg,0,<size=32>Và thay vào đó、 hiện lên là…… nụ cười dịu dàng của bố</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+stopbgm,0.2
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,jan1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,0,0,0,0,,,,
+imgconf,jan,jan1,30,-750,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>-- Cứu những Jeanne mà ngày ấy không thể cứu……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:004,jan,0,0,0,0,,,,
+imgconf,jan,jan1,30,-950,,,0,2.0,2.0,0.5
+endwait
+
+msg,0,<size=32>Đó là công việc của 'Deadking Mason</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+playbgm,adv/sound/bgm/bgm_006.mp3,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:004,jan,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:003,daf,300,-220,0.8,0.5,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>……Jeanne？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:002,jan,-300,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Cảm ơn、 chị Da-hune…… em đã nhận được dũng khí rồi</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0,,,,
+msg,0,<size=32>Em sẽ đuổi theo bố…… cứu mọi người khỏi ma vương…… rồi…… hạnh phúc…… dành cho mọi người……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:002,daf,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Vậy à…… chị ủng hộ em、 Jeanne。Chị không thể đi cùng em、 nhưng……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:001,daf,300,-220,0.8,0,,,,
+msg,0,<size=32>Chị luôn nghĩ về Yuusha đấy</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:002,jan,-300,-220,0.8,0,,,,
+anm,tint,daf,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>……n！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.5
+bg,color_0_0_0,1,255
+endwait
+
+msg,0,<size=32>………………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+bg,adv/image/bg/bg0001102.jpg,1,255
+playbgm,adv/sound/bgm/bgm_014.mp3,0
+endwait
+
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:001,daf,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Da</size>,,,,,,,,,,
+msg,0,<size=32>Thế là、 một trong những Minashigo no Yuusha đã bước đi。Về nguồn gốc của tai họa……── về 'Akatsuki Gekkou</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,daf1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:008,daf,0,0,0,0,,,,
+imgconf,daf,daf1,50,-630,,,0,2.0,2.0,0.5
+endwait
+
+msg,0,<size=32>-- Biết được sự thật、 và trưởng thành thành tồn tại vượt qua tai họa nhé……？ Minashigo nở ra từ vô số tuyệt vọng── Deadking Mason</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

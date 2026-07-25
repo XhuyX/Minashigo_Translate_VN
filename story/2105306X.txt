@@ -1,0 +1,1038 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+stopbgm,,,,,,,,,,,
+fadeinblack,0,,,,,,,,,,
+bg,adv/image/bg/bg0000201.jpg,0,,,,,,,,
+endwait,,,,,,,,,,,
+fadeoutblack,1.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_020.mp3,0,
+endwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_01.mp3
+msg,1,<size=32>Ma đô Olympus xâm lược và cuộc đối đầu với Ma vương Titanomakia kết thúc、 Thần binh cùng Minashigo đã trở về、 không thiếu một ai。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_02.mp3
+msg,1,<size=32>Quốc gia cảng Zeta rơi vào hỗn loạn tạm thời vì cuộc xung đột của Ma đô sinh ra từ huyễn tưởng của Titanomakia、 nhưng nhờ sự thống trị của nghị viện、 mọi thứ đang dần ổn định trở lại。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_03.mp3
+msg,1,<size=32>──Dân chúng vừa phơi bày vẻ mặt an tâm trước sự bình yên lại đến、 vừa càng thêm lo sợ trước hai Ma vương chưa lộ diện và tai họa。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_04.mp3
+msg,1,<size=32>Tướng quân bị thương vì cuộc chiến chống Ma vương、 các Thần binh lại im lặng không nói。Tôi biết tình hình ấy đang khơi dậy nỗi bất an trong lòng mọi người。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+bg,adv/image/bg/bg0001201.jpg,1,255
+endwait
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_05.mp3
+msg,1,<size=32>Nhưng、 thông tin về Dũng Sĩ Minashigo và Akatsuki Gekkou là cơ mật quan trọng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_005_3_04_06.mp3
+msg,1,<size=32>Cách để đạt tới Dũng Sĩ、 và。。。sự tuyển chọn của Tướng quân。Hiện tại、 ngoại trừ Jeanne và những người khác、 không thể tiết lộ được。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_005_3_04_07.mp3
+msg,1,<size=32>Nếu bắt 'một' ai đó phải lao vào cuộc chiến khốc liệt、 thì hãy dâng thân mình ra。Phần lớn Minashigo do Tướng quân nuôi dạy、 chắc hẳn sẽ chọn như vậy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:006,dan,0,-320,0.7,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+anm,tint,dan,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_08.mp3
+msg,1,<size=32>……Em cũng có cùng tâm trạng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_005_3_04_09.mp3
+msg,1,<size=32>Quyết tâm' mà Ma vương Titanomakia đã cho thấy。Dù là Chiến thần、 nhưng vẫn quyết tâm muốn đạt tới Dũng Sĩ Minashigo。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_005_3_04_10.mp3
+msg,1,<size=32>Sau khi nhìn thấy dáng vẻ ấy của đứa trẻ ấy。。。tại sao em、 người được ban cho trọng trách làm mẹ、 lại có thể dừng bước được chứ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:001,dan,0,-320,0.7,0,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_11.mp3
+msg,1,<size=32>Sau cuộc chiến quyết định với Titanomakia、 tôi đã ẩn mình trong núi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_12.mp3
+msg,1,<size=32>Hơn mười năm trước、 thời chưa có Sansan Garden。Một hang đá nơi tôi và Tướng quân、 những người sống sót qua Thần binh Thánh chiến、 đã trốn tránh。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_13.mp3
+msg,1,<size=32>Tại 'nơi khởi đầu' của chúng ta、 tôi ngồi thiền định。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,dan1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:006,dan2,0,0,0,0,,,,
+imgconf,dan2,dan1,0,-1560,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_14.mp3
+msg,1,<size=32>Trong hang động không ánh sáng、 tôi cảm nhận rõ hơi thở của Tướng quân。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_15.mp3
+msg,1,<size=32>Khi truyền sức mạnh của Nữ thần Mặt trời còn đọng lại trong thân thể này đến chàng qua những đầu ngón tay đang chạm vào nhau、 những vết thương khắc trên thân chàng bốc khói và dần khép lại。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_16.mp3
+msg,1,<size=32>Trong cơ thể của Chiến thần từng lấy vũ trụ làm chiến trường、 mặt trời em thổi vào luân chuyển、 sự sống nảy mầm、 rồi cuối cùng trở thành sức mạnh của chàng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,rei1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei2,0,0,0,0,,,,
+imgconf,rei2,rei1,80,-800,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_17.mp3
+msg,1,<size=32>Vết thương này。。。khó lành quá nhỉ。Dù em đã chữa lành bao nhiêu lần trước đây、 Tướng quân vẫn lập tức mặc lại bộ giáp đó và vung kiếm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_18.mp3
+msg,1,<size=32>Vết rách từ vai trái lan xuống ngực có được từ ngày mà Nguyên sơ Akai Hikari rơi xuống Nirvana、 khi Tướng quân đứng trước mặt em。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_19.mp3
+msg,1,<size=32>Cứ mỗi lần chạm vào làn da của chàng để chữa trị như thế này、 em lại。。。nghĩ về chàng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,rei1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei2,0,0,0,0,,,,
+imgconf,rei2,rei1,80,-800,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_20.mp3
+msg,1,<size=32>――Yêu anh。。。yêu anh、 rất nhiều。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,dan1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:003,dan2,0,0,0,0,,,,
+imgconf,dan2,dan1,0,-1360,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_21.mp3
+msg,1,<size=32>Khi lướt đầu ngón tay lên vết thương cũ đáng yêu ấy、 một tiếng thở nhẹ thoát ra trong bóng tối。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_22.mp3
+msg,1,<size=32>Không biết đó là của ai。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,rei1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei2,0,0,0,0,,,,
+imgconf,rei2,rei1,80,-800,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_23.mp3
+msg,1,<size=32>Mọi thứ bắt đầu từ bên trong hang đá này。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,rei1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:007,rei2,0,0,0,0,,,,
+imgconf,rei2,rei1,80,-1000,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_005_3_04_24.mp3
+msg,1,<size=32>Để cứu những Minashigo mà Ma vương muốn săn giết、 trong bóng tối、 chúng ta đã chạm vào nhau、 trò chuyện về tương lai、 về hy vọng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_005_3_04_25.mp3
+msg,1,<size=32>Dù trở thành kẻ thua cuộc、 phải sống trong thời khắc ẩn nhẫn、 chàng và em vẫn luôn ở bên nhau。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_26.mp3
+msg,1,<size=32>Nỗi nhục nhã và uất ức là sợi dây gắn kết của chúng ta。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+endwait
+bg,adv/image/bg/bg0000204.jpg,1,255
+endwait
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_27.mp3
+msg,1,<size=32>Chữa lành vết thương、 chuẩn bị áo giáp、 mài lại kiếm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_005_3_04_28.mp3
+msg,1,<size=32>Và。。。giải phóng Zeta、 xây dựng Sanctuary・Sanctuary、 thánh địa của mọi thánh địa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+endwait,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+bg,adv/image/bg/bg0000304.jpg,1,255
+endwait
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_29.mp3
+msg,1,<size=32>Chúng ta。。。đã cùng bước đi。Chàng sống với tư cách người cha。。。em、 với tư cách người mẹ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+endwait,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+bg,adv/image/bg/bg0000104.jpg,1,255
+endwait
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_30.mp3
+msg,1,<size=32>Tình yêu của chàng đã dành cho Minashigo。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_005_3_04_31.mp3
+msg,1,<size=32>Em cũng đã dành tình yêu của mình cho Minashigo。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+endwait,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_32.mp3
+msg,1,<size=32>Tướng quân。。。còn em。。。――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_33.mp3
+msg,1,<size=32>“Có yêu em không ạ？”</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_34.mp3
+msg,1,<size=32>Sự nghi ngờ chìm sâu trong lòng đã định tạo nên những lời ấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_35.mp3
+msg,1,<size=32>Nhưng、 nó đã。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,rei1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei2,0,0,0,0,,,,
+imgconf,rei2,rei1,80,-800,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_36.mp3
+msg,1,<size=32>Ưm。。。ư。。。――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_37.mp3
+msg,1,<size=32>。。。tan biến thành không thành lời nhờ đôi môi của chàng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+endwait
+sprite,adv/image/character/world/image/502.jpg,still2,0,0,1,0.5
+endwait,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_38.mp3
+msg,1,<size=32>Khi thần khí thoát ra từ mái tóc lan rộng trong hồ nước ngầm của Long mạch、 cùng một cảnh sắc như ngày đầu tiên em kết duyên cùng chàng hiện ra nhờ ánh sáng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_39.mp3
+msg,1,<size=32>Nơi này chẳng khác gì ngày chúng ta thua trận Thánh chiến và phải trốn tránh。Nhưng tình yêu thương ôm ấp trong lồng ngực。。。――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_40.mp3
+msg,1,<size=32>Tướng quân。。。em đã thay đổi như thế nào？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_005_3_04_41.mp3
+msg,1,<size=32>Trong mắt chàng、 bây giờ。。。em hiện ra như thế nào？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_42.mp3
+msg,1,<size=32>Ngay trước khi kết nối、 Tướng quân đã nhìn chăm chú vào mặt em。。。và trong một khoảnh khắc、 ngừng thở。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_43.mp3
+msg,1,<size=32>Có phải chàng đang trấn tĩnh trái tim cuồng nhiệt、 nín thở、 tìm kiếm lời muốn nói không？ Từ chàng、 tôi cảm nhận được một chút do dự。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_44.mp3
+msg,1,<size=32>Nước hồ thấm đẫm thần khí không có nhiệt độ。Nhưng lúc ấy、 với tôi、 nó lại lạnh lẽo。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_45.mp3
+msg,1,<size=32>Phần lớn những cuộc ân ái của chúng ta là để chữa lành vết thương、 mài sắc lưỡi kiếm。Không nên xen vào lời thừa thãi trong nghi thức 'tẩy uế' gột rửa thân thể Tướng quân。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_46.mp3
+msg,1,<size=32>Tuy nhiên……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/world/image/501.jpg,still1,0,0,1,0.5
+endwait,
+spriteoff,still2,0
+endwait,
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_47.mp3
+msg,1,<size=32>(A…… dù biết trước、 tôi vẫn để ngài nói ra rồi)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_48.mp3
+msg,1,<size=32>Hơn mười năm、 tôi sống với tư cách mẹ của những Minashigo。Trong khoảng thời gian đó、 giữa chúng ta đã có 'tình cảm'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_49.mp3
+msg,1,<size=32>(Phải chăng là trò đùa của đàn ông、 nhưng khi lần đầu nhận được lời nói chan chứa yêu thương。Trái tim run rẩy、 thật thất thố…… tôi nhớ mình đã khao khát người……)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_50.mp3
+msg,1,<size=32>Qua cánh cửa gọi là tin tưởng、 lời nói dần ít đi。Nhưng chỉ khi da thịt hòa quyện thế này、 tình cảm mới được thổ lộ không chút giữ lại。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_51.mp3
+msg,1,<size=32>Phù phù。。。Dù đã trở thành người phụ nữ mang dáng vẻ mẹ hiền、 vậy mà。。。Tướng quân vẫn tìm đến tôi nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_005_3_04_52.mp3
+msg,1,<size=32>Ngài nói rằng tôi vẫn còn quyến rũ。。。là món ngon đối với đàn ông。。。được nghe vậy。。。vâng。。。tôi rất vui。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_005_3_04_53.mp3
+msg,1,<size=32>Chỉ trong khoảnh khắc được người cần đến này。。。tôi。。。quên đi thân phận mẹ hiền、 trở thành người đàn bà。。。– Tướng quân。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_54.mp3
+msg,1,<size=32>Buông lỏng sức nơi thân thể nổi trên mặt nước、 eo nhấc lên。Với tâm trạng như đang âu yếm trong mây、 tôi chờ đợi chàng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_55.mp3
+msg,1,<size=32>Không phải quyến rũ、 mà như một lẽ đương nhiên、 tôi sẽ hòa mình vào hành động mà chàng mong muốn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_56.mp3
+msg,1,<size=32>………… Mời ngài。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/world/image/503.jpg,still3,0,0,1,0.5
+endwait,
+spriteoff,still1,0
+endwait,
+playvoice,1,adv/sound/voice/main_005_3_04_57.mp3
+msg,1,<size=32>Ưm。。。hừm。。。ưmmmm。。。phù。。。hừ、 haa。。。–</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_58.mp3
+msg,1,<size=32>Dù im lặng ngậm miệng、 hơi thở vẫn trào ra vì sức nóng được đưa vào。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_59.mp3
+msg,1,<size=32>Cơ thể nổi lên mặt nước hút chặt lấy người đàn ông、 làn da run rẩy làm lan tỏa những gợn sóng nhỏ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_60.mp3
+msg,1,<size=32>(Mỗi năm thêm tuổi、 lại càng trở nên tốt hơn。。。aa)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_61.mp3
+msg,1,<size=32>Tôi cảm nhận rõ ràng người đàn ông đang tiến sâu trong âm hộ khép kín。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_62.mp3
+msg,1,<size=32>(Cái nơi thắt chặt đã mất dấu vết trinh trắng、 bị cơn cương cứng phồng lên như cục u của người đẩy lên、 khiến thân tôi run rẩy……)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_005_3_04_63.mp3
+msg,1,<size=32>(Cảm giác sắc bén khiến eo dừng lại như thể do dự sự thâm nhập。A…… lại nữa、 hơi thở nặng nhọc rơi xuống giữa chàng và tôi……)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_005_3_04_64.mp3
+msg,1,<size=32>Hừ、 haa。。。a。。。hừm。。。ư。。。ưmmmm！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_65.mp3
+msg,1,<size=32>Tiến eo lên、 vượt qua chỗ thắt。。。dương vật hùng mạnh đập vào。。。nơi sâu thẳm trong tôi。。。trong người đàn bà……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_66.mp3
+msg,1,<size=32>Ưa、 a。。。a。。。ya、 hừm。。。hừm。。。ưmm。。。ư。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_67.mp3
+msg,1,<size=32>Cố bịt miệng、 qua mũi、 tiếng đàn bà kiều diễm như nghiến răng vang lên。Chàng…… áp đầu vào nơi cưu mang con trẻ、 khẽ rùng mình。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_68.mp3
+msg,1,<size=32>Một khoảnh khắc ngắn ngủi như cùng xác nhận sự hưng phấn của nhau。Mồ hôi tuôn ra、 tôi nhận ra mình đã nín thở。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_69.mp3
+msg,1,<size=32>Hưng phấn hôm nay hơn mọi khi…… thật tuyệt vời。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_70.mp3
+msg,1,<size=32>Khi còn có thể thốt ra lời、 tôi bày tỏ tình cảm。Rằng giờ đây có bao nhiêu kỳ vọng và lòng khao khát…… –。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_71.mp3
+msg,1,<size=32>– Bởi tôi biết từ đây về sau、 không thể thốt ra lời có ý nghĩa nữa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/world/image/504.jpg,still4,0,0,1,0.5
+endwait,
+spriteoff,still3,0
+endwait,
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_72.mp3
+msg,1,<size=32>Hừm –…… a、 aa！ Aaaa！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_73.mp3
+msg,1,<size=32>Bị rút ra nông、 đồng thời khi vành nón chạm vào chỗ thắt、 lại bị đâm mạnh mẽ。Đó là cách đã khiến tôi rên rỉ suốt nhiều năm qua。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/world/image/505.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still4,0
+endwait,
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_74.mp3
+msg,1,<size=32>Pha、 a！ A！ A！ Ưmmm…… híc、 aa！ A！ Tốt！ Tuyệt vời…… Tướng quân…… aa！ Aaa……！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_75.mp3
+msg,1,<size=32>Vùng kích thích cương tụ và phồng lên theo hưng phấn。Nơi này bị cơn cương cứng của người đàn ông vừa rút ra cọ xát vào。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_76.mp3
+msg,1,<size=32>Cùng lúc tiếng rên vang lên vì khoái cảm chạy dọc sống lưng、 mắt cá chân bị nắm chặt、 eo bị đập mạnh。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/world/image/504.jpg,still4,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_77.mp3
+msg,1,<size=32>Hia、 hừm！ Hừm！ ưmm…… a！ Aa！ A！ Ha、 a…… aa…… a、 a…… aaa！ Aaa！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_78.mp3
+msg,1,<size=32>Nơi ấy đáp lại khoái lạc mà co bóp、 đón nhận dương vật、 mỗi cú thúc lại làm cảm giác lớn thêm、 buông bỏ kiểm soát、 chỉ đơn thuần cam chịu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_79.mp3
+msg,1,<size=32>Trước niềm hoan lạc được ban cho、 tôi dần không thể làm gì。Cơ thể đã học cách phó thác cho người đàn ông、 giờ không còn tự chủ được nữa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_80.mp3
+msg,1,<size=32>Việc có thể làm chỉ là vì để chàng được thoải mái、 tôi vặn mình、 không nới lỏng sức、 cố gắng siết chặt。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_81.mp3
+msg,1,<size=32>Aa…… a…… a…… mạnh、 quá…… aa！ Tốt、 lắm…… aa…… rất tốt！ Tuyệt vời！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_005_3_04_82.mp3
+msg,1,<size=32>Xin hãy、 cứ thế này…… a！ Aa！ Hừm！ Ưm！ Pha、 a、 a、 aa！ A！ A！ A！ Hia、 hừm！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_83.mp3
+msg,1,<size=32>Nhịp eo tiến nhanh dần、 tiếng thở mạnh dần。Tôi cảm nhận chàng đang cố gắng khiến người đàn bà rên rỉ và sung sướng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_84.mp3
+msg,1,<size=32>Dù nghiến răng、 chàng vẫn tận hưởng tôi。Chàng đang đẩy eo để làm tôi sung sướng và càng tham lam thêm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_85.mp3
+msg,1,<size=32>Hừm、 aa！ Híc、 a、 a、 an！ Hừmm！ Aaa！ Tốt！ Sướng、 quá！ Tốt lắm！ Tướng quân！ Sướng quá！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_86.mp3
+msg,1,<size=32>Để đáp lại nhiệt tình nam tính、 tiếng vô thức bật ra。Chỉ toàn lời ca ngợi người đàn ông yêu dấu một cách tự nhiên…… aa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_87.mp3
+msg,1,<size=32>Tôi yêu người、 Tướng quân。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_88.mp3
+msg,1,<size=32>Khoái cảm căng tràn khiến tâm tình thổ lộ。Linh cảm cảm giác sắp bùng nổ làm giọng lớn hơn、 khẩn thiết hơn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_89.mp3
+msg,1,<size=32>Tôi sắp lên đỉnh rồi！ Aa！ Xin hãy！ Cứ thế này！ Hãy yêu tôi trong hạnh phúc…… Tướng quân！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_90.mp3
+msg,1,<size=32>Cảm thấy nước bắn thành giọt trượt trên ngực、 tôi nhận ra nhiệt độ làn da đang tăng lên。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_91.mp3
+msg,1,<size=32>Hơi thở ngừng lại mỗi khi rên rỉ、 càng làm tăng nhiệt độ hơi thở。Giọng nóng bỏng chỉ cầu xin người yêu dấu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_92.mp3
+msg,1,<size=32>Đứa con…… –</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_93.mp3
+msg,1,<size=32>Làm ơn…… hãy cho em…… a…… aaa……！ Xin hãy…… vào trong…… vào bên trong em…… tinh dịch…… a——！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_005_3_04_94.mp3
+msg,1,<size=32>Thực ra、 em muốn……！ Em muốn có con của bạn、 con của bạn và em！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/main_005_3_04_95.mp3
+msg,1,<size=32>Aaa！ A！ A！ Hí、 a……——Aaaaaaa！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+flash,255,255,255,4,0.3,1.0
+endwait
+sprite,adv/image/character/world/image/506.jpg,still6,0,0,1,0.5
+endwait,
+spriteoff,still4,0
+endwait,
+playvoice,1,adv/sound/voice/main_005_3_04_96.mp3
+msg,1,<size=32>Ưa…… a…… hí…… a…… ưm…… phù…… ưm…… phù…… phù…… há…… ưm…… ư…… ưm……！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_97.mp3
+msg,1,<size=32>Người đàn ông đã cắm sâu đến tận gốc、 tinh dịch trào vào lòng tử cung nóng hổi。Khoảnh khắc này、 niềm hoan lạc tột đỉnh và cảm giác toàn năng hóa thành tình yêu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_98.mp3
+msg,1,<size=32>——Trong đầu、 vũ trụ bao la hiện ra。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_99.mp3
+msg,1,<size=32>Kết quả của tình yêu làm thân thể run rẩy、 mồ hôi tuôn ra theo từng hơi thở、 để lại sự rã rời。Cuộc mây mưa với người chồng yêu dấu mang lại sự bình yên、 lấp đầy tâm hồn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_100.mp3
+msg,1,<size=32>Tuyệt vời quá…… Tướng quân…… thực sự、 thật tuyệt…… a……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+bg,color_0_0_0,0,255
+endwait,,,,,,,,,,,
+spriteoff,all,1
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_101.mp3
+msg,1,<size=32>Hạnh phúc quá…… bây giờ…… em không thể nói thành lời。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+msg,0,<size=32>………………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+stopbgm,0.4,,,,,,,,,,
+endwait
+bg,adv/image/bg/bg0001202.jpg,1,255
+endwait
+playbgm,/adv/sound/bgm/bgm_038.mp3,0,
+endwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_102.mp3
+msg,1,<size=32>Bảy ngày sau cuộc ẩn cư trên núi。Chữa lành cho Tướng quân xong、 cắt đứt mọi do dự、 tôi xuống núi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+slideinblack,0.7,right
+endwait,,,,,,,,,,,
+spineoff,all,0
+endwait,,,,,,,,,,,
+bg,adv/image/bg/bg5002301.jpg,0,255
+endwait
+slideoutblack,0.7,right
+endwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/main_005_3_04_103.mp3
+msg,1,<size=32>Cùng bạn – người vốn ít nói – nắm tay nhau bước đi như ngày xưa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/main_005_3_04_104.mp3
+msg,1,<size=32>Bức tường thành còn hằn vết đạn pháo、 gần như chẳng đổi thay so với mười năm trước。Thế nhưng、 bên trong thành、 nụ cười của những người chúng tôi bảo vệ đã đơm hoa kết trái。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:007,rei,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_105.mp3
+msg,1,<size=32>Khói bếp đang bay lên kìa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,rei,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:007,dan,0,-320,0.7,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Black Knight</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,dan,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:007,rei,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_106.mp3
+msg,1,<size=32>Ừ…… chắc hẳn họ đang lo lắng。Những đứa con của chúng ta、 chắc chắn……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+endwait,,,,,,,,,,,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+
+
+bg,adv/image/bg/bg5002303.jpg,2,255
+endwait
+name,
+msg,0,<size=32>………………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+bg,adv/image/bg/bg0000903.jpg,2,255
+endwait
+name,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+bg,adv/image/bg/bg0000303.jpg,2,255
+endwait
+name,
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+slideinblack,0.8,right
+endwait,,,,,,,,,,,
+spineoff,all,0
+endwait,,,,,,,,,,,
+bg,adv/image/bg/bg0000103.jpg,0,255
+endwait
+slideoutblack,0.8,right
+playse,/adv/sound/se/door_1.mp3
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:003,jan,300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:003,dora,-300,-220,0.8,0.5,,,,
+wait,1
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:002,jan,300,-220,0.8,0,,,,
+spriteatlas,adv/image/character/200401/atlas/stand_b,body:002,dora,-300,-220,0.8,0,,,,
+
+
+name,
+msg,0,<size=32>——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,rei1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei2,0,0,0,0,,,,
+imgconf,rei2,rei1,80,-800,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_107.mp3
+msg,1,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/600201/atlas/stand_a,body:002,dan,300,-320,0.7,0.5,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:002,rei,-300,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Reishiki</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/main_005_3_04_108.mp3
+msg,1,<size=32>Tôi đã về nhà、 mọi người</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0
+endwait,,,,,,,,,,,
+name,
+msg,0,<size=32>………………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+fadeinblack,0.5
+endwait
+name, 
+endwmsg, 
+spriteoff,all,0.5
+endwait
+bgoff,1.0
+stopbgm
+endwait

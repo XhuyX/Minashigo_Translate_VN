@@ -1,0 +1,627 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg5001301.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_022.mp3,0
+endwait
+
+msg,0,<size=32>Bao nhiêu lần tôi đã mơ về ngày đối mặt với nó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+slideinblack,1,left
+endwait
+
+name,
+msg,0,
+bg,adv/image/bg/bg5001302.jpg,0,255
+endwait
+
+slideoutblack,1,left
+endwait
+
+msg,0,<size=32>Nơi ở của Ma Vương Gigant Machia——thế giới xuyên thủng tận trời、 chỉ có đứa trẻ nào trở thành Anh Hùng của Minashigo mới được mời đến……！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+slideinblack,1,left
+endwait
+
+name,
+msg,0,
+bg,adv/image/bg/bg5001303.jpg,0,255
+endwait
+
+slideoutblack,1,left
+endwait
+
+msg,0,<size=32>Đó là một tòa tháp vươn cao đến tận nơi màu trời trở nên đậm đặc。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,
+bg,color_0_0_0,1,255
+endwait,,
+
+bg,adv/image/bg/bg5001301.jpg,1,255
+endwait
+
+spriteatlas,adv/image/character/303701/atlas/stand_a,body:000,hihu,0,-160,0.8,0.5,,,,
+endwait
+
+name,<size=32>魔民</size>,,,,,,,,,
+msg,0,<size=32>――――ッ！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+sprite,adv/image/ef/black.jpg,black,0,0,1,0,
+sprite,adv/image/ef/spear1_1.jpg,slash,-1280,720,0,0,
+endwait,
+
+anm,move,slash,0_0,0.1,1
+anm,scale,slash,1.2_1.2,0.1,0
+playse,adv/sound/se/stab_1.mp3,
+endwait,
+
+wait,0.5
+
+endwait
+
+spriteoff,hana,0
+spriteoff,all,0.5
+endwait
+
+msg,0,<size=32>Bọn ma dân được sinh ra từ trong nước đuổi theo chúng tôi đang chạy lên tầng trên。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Nhưng đối với tôi người xung phong ở lại chặn hậu、 điều đáng lo hơn cả lại là——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+stopbgm,0.5
+endwait
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:001,odn,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,300,-220,0.8,0.5,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:001,odn,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playbgm,adv/sound/bgm/bgm_012.mp3,0
+endwait
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:007,hii,300,-220,0.8,0,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Ờm……</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:001,odn,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Gì thế？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hii,300,-220,0.8,0,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Sao anh lại lui về phía sau vậy…… nếu anh còn lùi thêm nữa、 thì người chặn hậu là em cũng bị chậm mất</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:002,odn,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Hừ！ chẳng phải vì mạng mình quý hơn nên mới thế sao！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,300,-220,0.8,0,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>E ơ……？</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:006,odn,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Thử xông lên phía trước xem、 một con sâu bọ rác rưởi như ta chắc chắn sẽ bị hạ gục dễ dàng trước trận boss và bị loại thôi！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:005,odn,-300,-220,0.8,0,,,,
+msg,0,<size=32>Rồi thế đúng không？ Lấy cái chết của đồng đội làm mồi để trưởng thành ấy！？ Vì thế ta mới ghét mấy kẻ 'vai chính' như các ngươi！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:007,hii,300,-220,0.8,0,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>«Hự…… b-bình tĩnh lại đi……»</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:001,odn,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>«Phù…… hừ…… à、 ta bình tĩnh rồi。Ổn thôi。Ừ…… đúng rồi…… ta muốn nói chuyện riêng với ngươi»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,300,-220,0.8,0,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>«T-tại sao？»</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:004,odn,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=16>«…………Vai vế»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hii,300,-220,0.8,0,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>«Hả、 gì cơ？ Ta nghe không rõ？»</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:005,odn,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+shake,0.2,5,20,20,,,,,,,,,
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=50>«Tại vì vai vế trùng nhau đấy！！»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,300,-220,0.8,0,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>«…………Hả？»</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:006,odn,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>«Vai vế、 bị trùng nhau……！！ 'Bokukko' trong một đội có một người là đủ rồi mà！！»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:007,hii,300,-220,0.8,0,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>«B-bokukko？»</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:004,odn,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>«Dù ngươi dùng 'boku' Hán tự còn ta dùng 'boku' katakana để phân biệt、 thì hai 'bokukko' vẫn là thừa đấy……！»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:005,odn,-300,-220,0.8,0,,,,
+msg,0,<size=32>«Vì sẽ bị nhàm chán chứ gì！？ Với nhiều người liên quan！！»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hii,300,-220,0.8,0,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>«Ơ、 này……»</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:006,odn,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>«Về điểm đó、 ngay từ lần đầu gặp ngươi、 ta đã muốn thảo luận…… muốn trao đổi……！»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,300,-220,0.8,0,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>«O-odin-san……？»</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:004,odn,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>«Cái quan trọng là vai vế của ngươi và ta khác biệt hoàn toàn。Ví như mặt trời so với rác rưởi、 kim cương so với bọ hung ấy»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:006,odn,-300,-220,0.8,0,,,,
+msg,0,<size=32>«Nếu được ta muốn ở nhà chơi board game。Muốn chơi mãi。Muốn chơi một mình、 lý tưởng nhất là chẳng muốn gặp ai！»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>«Muốn vừa suy nghĩ về cuộc đời vừa chơi game mãi。Và không muốn đi làm！ Tuyệt đối！ Không muốn đi làm！！»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:005,odn,-300,-220,0.8,0,,,,
+msg,0,<size=32>«Còn ngươi là thể loại ưa hoạt động ngoài trời muốn ra ngoài từng giây！ Chắc hẳn thích BBQ lắm phải không！？ Đúng！ Chắc chắn là thích rồi！»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:005,hii,300,-220,0.8,0,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>«——Cái！？ Đừng có tự tiện như thể biết tôi mà！！»</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:006,odn,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>«Không、 nhất định thích BBQ！ Chắc là ăn thịt dính cát vui vẻ với đồng đội nhỉ？»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hii,300,-220,0.8,0,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>«D-dữ quá、 odin-san……！»</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:005,odn,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>«Đừng có hiểu lầm！»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:005,hii,300,-220,0.8,0,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>«Waa！？»</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:006,odn,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>«Ta！ Có bị！ Ngươi！ Ghét！ Cũng！ Chẳng sao hết！！»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>«Sắp giao chiến rồi！ Có thể chết！ Ghét chết！ Không muốn chết！！»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:005,odn,-300,-220,0.8,0,,,,
+msg,0,<size=32>«Giờ muốn đổ hết lỗi cho mẹ！ Loki xấu xa！ Ragnarok tất cả đều xấu！ Dù chẳng liên quan nhưng ngoài ta ra ai cũng xấu！»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>«Thế mà không trốn được！ Nhưng trước khi chết phải làm rõ！ Vai vế！ Cái gọi là vị thế！！»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:006,odn,-300,-220,0.8,0,,,,
+msg,0,<size=32>«Nghe đây！ Ngươi là viên kim cương gần nhất với Anh Hùng của Minashigo lấp lánh như mặt trời！ Đoạn vừa nãy của ngươi cũng xuất sắc！！»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>«Trách nhiệm của kẻ mạnh、 từ đó nảy sinh quyết tâm——đẹp đấy chứ！！»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:005,odn,-300,-220,0.8,0,,,,
+shake,0.2,3,20,20,,,,,,,,,
+msg,0,<size=50>«Đáng khen！！»</size>,,,,,,,,,
+endwait
+
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:004,odn,-300,-220,0.8,0,,,,
+msg,0,<size=32>«Còn ta、 bị thần chiến Ragnarok từng hàng phục đâm sau lưng một cách đẹp mặt、 rồi suốt trận chiến quan trọng bị phong ấn！！»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:005,odn,-300,-220,0.8,0,,,,
+msg,0,<size=32>«Cỗ máy sản xuất 'cứt' thất nghiệp！ Không、 giờ đây là 'cứt' luôn rồi！ Chắc thằng ngốc như ngươi thích chuyện 'cứt' lắm nhỉ！？»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,300,-220,0.8,0,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>«…………Hả？»</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:004,odn,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>«Cười đi……»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:005,odn,-300,-220,0.8,0,,,,
+msg,0,<size=32>«Cười vào mặt thằng 'cứt' là ta đi！！»</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:007,hii,300,-220,0.8,0,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Ồ、 Odin-san…… không cần phải đi xa đến vậy đâu……</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:006,odn,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Ta mạnh dạn nói…… ta là đồ cặn bã！ Là cặn bã kiêm luôn ‘cứt khô’！ Đáng lẽ phải có phụ cấp chức vụ mới đúng！ Tiền thưởng không chỉ là bị gọi là ‘cứt’ đâu！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hii,300,-220,0.8,0,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Th、 thôi nào、 tôi không hiểu lắm anh đang nói gì……</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:005,odn,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Dù sao thì！ Hãy hiểu cho sự khác biệt này！ Được chứ！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:005,odn,-300,-220,0.8,0,,,,
+msg,0,<size=32>Dù cùng là ‘bokkko’ mà background khác xa vậy、 mục tiêu cũng khác、 em là mặt trời còn ta là cục cứt cháy xém！ Hiểu chưa！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hii,300,-220,0.8,0,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>V、 vâng…… tôi hiểu rồi……？</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:006,odn,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+shake,0.1,3,10,10,odn
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Haa、 Haa…… khụ khụ…… ho ho…… Aa……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:004,odn,-300,-220,0.8,0,,,,
+msg,0,<size=32>………… cuối cùng、 có một điều ta muốn nói rõ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hii,300,-220,0.8,0,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>……C、 cái gì？</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:001,odn,-300,-220,0.8,0,,,,
+anm,tint,hii,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Ta hối lỗi vì đã hơi quá lời。Đúng là không tốt khi vội kết luận…… xin lỗi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_c,body:002,odn,-300,-220,0.8,0,,,,
+msg,0,<size=32>……Thì ra em ghét BBQ à？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:005,hii,300,-220,0.8,0,,,
+anm,tint,odn,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hii,300,-220,0.8,0,,,
+msg,0,<size=32>………………</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+bg,color_0_0_0,1,255
+endwait
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>…………Xin lỗi、 em rất thích ạ。</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+name,
+msg,0,<size=32>………………</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,
+
+playbgm,adv/sound/bgm/bgm_014.mp3,0
+endwait
+
+msg,0,
+bg,adv/image/bg/bg5001301.jpg,1,255
+endwait
+
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:001,odn,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Chậc…… cuối cùng cũng tiến lên được rồi sao。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:004,odn,0,-220,0.8,0,,,,
+msg,0,<size=32>Thằng nào cũng vậy…… chỉ làm cản đường…… chết tiệt。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Chết tiệt…… khốn kiếp…… rõ ràng không muốn chết、 sao ta không thể vứt bỏ cái lòng tự trọng rẻ mạt này đi chứ……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:006,odn,0,-220,0.8,0,,,,
+msg,0,<size=32>Ta là……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0
+shake,0.2,5,20,20,,,,,,,,,
+playse,adv/sound/se/quake_1.mp3,
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,daf1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/600401/atlas/stand_b,body:008,daf,0,0,0,0,,,,
+imgconf,daf,daf1,50,-630,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>？？？</size>,,,,,,,,,
+msg,0,<size=32>——Fufu~♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:004,odn,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Đúng như ta đoán……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:005,odn,0,-220,0.8,0,,,,
+msg,0,<size=32>Rõ là nhân vật lớn mà lại lén lút…… coi thường ta à？ Này、 này…… cái cách cười của ngươi、 làm ta phát cáu đây！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/399902/atlas/stand_b,body,earth,0,-220,0.8,0.5,,,,
+endwait
+
+wait,1.0
+
+endwait
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/399903/atlas/stand_b,body,sky,0,-220,0.8,0.5,,,,
+endwait
+
+wait,0.5
+
+name,<size=32>魔民</size>,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:006,odn,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Odin</size>,,,,,,,,,,
+msg,0,<size=32>Phía trước là tương lai tiếp diễn…… Kẻ chống lại điềm gở rợp bóng、 là người bảo hộ thế giới Asgard vượt qua hoàng hôn——định mệnh của ta！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,odn1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/100201/atlas/stand_b,body:004,odn,0,0,0,0,,,,
+imgconf,odn,odn1,30,-860,,,0,2.0,2.0,0.5
+endwait
+
+msg,0,<size=32>Hãy thể hiện uy quyền của ta——Thần súng bão tố Gungnir</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+sprite,adv/image/ef/black.jpg,black,0,0,1,0,
+sprite,adv/image/ef/shot_3.jpg,slash,1280,720,0,0,
+playse,adv/sound/se/shot_1.mp3,
+endwait,
+
+anm,move,slash,0_0,0.1,1
+anm,scale,slash,1.2_1.2,0.1,0
+endwait,
+
+wait,1.0
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

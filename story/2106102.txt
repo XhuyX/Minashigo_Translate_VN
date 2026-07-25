@@ -1,0 +1,976 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+stopbgm,,,,,,,,,,,
+fadeinblack,0,,,,,,,,,,
+bg,adv/image/bg/bg5003801.jpg,0,255
+endwait,,,,,,,,,,,
+fadeoutblack,1.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_001.mp3,0,
+endwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:008,joka,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Kính chào、 ứng cử viên dũng giả của Sansan Garden</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Ơ… này？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Cô ấy là Joka – thần binh của Banco Kaibyaku Tenchi、 một nữ thần tương tự như Đấng Sáng Tạo được sinh ra từ thần thoại khai thiên lập địa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:005,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Người này… thần binh…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:000,hiko,0,-220,0.8,0,,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Chẳng lẽ、 cái gọi là huấn luyện…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Giải cứu Ma vương Titano Machia、 và can thiệp vào Chisuinomandara。Nhờ đó、 cô ấy đã được giải thoát khỏi lãnh vực Senkaitaisen。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:002,rei,0,-220,0.8,0,,,,
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Và hôm nay… theo nguyện vọng của cô ấy、 chúng ta sẽ nhờ Hiko nấu ăn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>………… hả？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hiko,0,-220,0.8,0,,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Ừm、 huấn luyện… không… hả？ Tôi thực sự không hiểu rõ tình hình lắm…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:002,rei,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Joka có sở thích truyền bá văn hóa cho người khác。Cứ thoải mái mà tham gia vào。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:000,joka,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Tôi cũng từng nghĩ đến việc dạy nhạc cụ、 nhưng tay nghề nấu nướng của tôi、 nhìn vậy mà cũng khá đấy chứ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:002,joka,0,-220,0.8,0,,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Hôm nay、 tôi muốn cùng làm một món đặc sản của dị giới tôi、 có ích cho chuyến hành trình。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Vâng、 vâng…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Vậy thì、 chúng ta hãy rửa tay。Cơ bản của nấu ăn là từ sự sạch sẽ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+name,
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:008,joka,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Vậy thì、 hãy nhào bột đó đi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Ừm… này…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hiko,0,-220,0.8,0,,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Như thế này… phải không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:000,joka,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Đúng rồi、 giỏi lắm。Hãy nhào với tình yêu thương、 nhào nhào、 nhào nhào…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:007,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>………… bánh trôi？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:008,joka,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>– Được rồi、 hoàn thành。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:002,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Tuyệt vời！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:000,hiko,0,-220,0.8,0,,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Là loại bánh chưa từng thấy nhỉ… cái này là？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:000,rei,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Đó là thứ được gọi là ‘bánh kê’。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Ủa… chị biết đặc sản của dị giới Joka-san sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:000,joka,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Phần nấu nướng thực ra là đồ của dị giới Reishiki-san đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Ể… vậy thì、 món của quê hương Joka-san là…？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:001,joka,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>… Là thứ rắc lên cuối cùng đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+//座標確認_ジョカ_06_口元CT
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,joka2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:006,joka1,0,0,0,0,,,,
+imgconf,joka1,joka2,50,-800,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Linh dược có tác dụng kích thích và tăng cường cơ bắp…</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+//座標確認_ジョカ_04_目元CT
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:004,joka1,0,0,0,0,,,,
+imgconf,joka1,joka2,50,-1000,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Thuốc tỉnh thức。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Thu、 thuốc tỉnh… thức？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:001,joka,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Nếu ăn một cái này、 sức cơ toàn thân sẽ tăng lên。Không chỉ ngăn chặn cảm giác đau、 mà còn chuyển hóa nỗi đau thành sức mạnh。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Hơn nữa、 bốn giác quan còn lại sẽ được mài giũa sắc bén、 chiến trường sẽ nằm trong tầm tay。Có thể tránh được mọi đòn tấn công。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:002,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Nghĩa là loại thuốc như quỷ thần！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:002,hiko,-300,-220,0.8,0.5,,,,
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:004,joka,300,-220,0.8,0.5,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Vâng… một tên lính quèn có thể đạt được sức mạnh đủ để được gọi là anh hùng、 và nếu là minashigo、 thì dù chỉ trong khoảnh khắc、 cũng có thể tung ra một đòn ‘dũng giả’。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:000,hiko,-300,-220,0.8,0,,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Với cái này… tôi、 trở thành dũng giả…！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:004,rei,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Hiko！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+//座標確認_ジョカ_04_目元CT
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,joka2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:004,joka1,0,0,0,0,,,,
+imgconf,joka1,joka2,50,-1000,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Xin hãy nghe cho hết câu chuyện。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+playse,adv/sound/se/swing_1.mp3,
+endwait,,,,,
+
+wait,0.3
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:005,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Oái！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:005,hiko,-300,-220,0.8,0.5,,,,
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:006,joka,300,-220,0.8,0.5,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>– Nếu linh dược này không có ‘cái giá’、 thì dị giới của tôi đã không thất bại。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hiko,-300,-220,0.8,0,,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Cái giá…？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:004,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Kẻ không có tư cách tồn tại với tư cách ‘dũng giả’。Chuyện phi lý như vậy không thể nào thành hiện thực được。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Gánh nặng lên cơ thể sẽ đạt đến mức dẫn đến ‘tiêu diệt’、 các phân tử sẽ tan rã và trở thành bụi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:001,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Dù cho cơ thể đó có chịu được sự tiêu diệt、 thì ý thức đã siêu việt như một khái niệm cũng sẽ mất đi suy nghĩ và ngôn ngữ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hiko,-300,-220,0.8,0,,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>… Nghĩa là sẽ hỏng hết sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:006,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Vâng、 đúng vậy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:003,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Đây là thứ dùng khi chiến binh bị dồn vào đường cùng、 để tự tận。Nhằm kéo theo càng nhiều kẻ địch cùng chết càng tốt……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:006,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Nó có tác dụng kích thích gây ra cơn cuồng bạo như sư tử bị thương、 đặt lên tim gánh nặng như bị nướng trên lửa、 không để lại một khoảnh khắc nào của tuổi thọ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:001,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Dù là Minashigo đã quyết tâm ở chốn tử địa、 cũng sẽ đốt cháy hết mọi nhân quả và duyên khởi trong khoảng 180 giây thôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:004,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Đó chính là 'Thuốc Thức Tỉnh Anh Hùng'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hiko,-300,-220,0.8,0,,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Sao lại……thứ này……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:006,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>——Đây là cuộc chiến đặt cược linh hồn。Ở tiền tuyến、 một thất bại của một người sẽ dồn lên vô hạn trách nhiệm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:003,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Tai họa trắng——bản chất của 'Da Fune' thật đáng sợ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:004,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Chúng tôi ở các đa vũ trụ、 mỗi lần quyết tâm đánh bại tai họa là lại thất bại。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+//座標確認_ジョカ_04_口元CT
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,joka2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:004,joka1,0,0,0,0,,,,
+imgconf,joka1,joka2,50,-800,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Cứ thất bại mãi'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hiko,-300,-220,0.8,0.5,,,,
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:006,joka,300,-220,0.8,0.5,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Chúng tôi ở vũ trụ khác đã tốn bao nhiêu công sức、 chất chồng bao nhiêu nỗ lực、 rồi 'đốt cháy' thứ này nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Trong những thất bại chồng chất、 có lẽ ngay cả linh dược này cũng chẳng còn ý nghĩa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hiko,-300,-220,0.8,0,,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Chúng ta……cứ thất bại mãi……phải vậy không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:001,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Ừ……Ở bên kia Chisuinomandara、 cô sẽ thấy vô số xác chết của chính mình đã thất bại。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:003,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Ở nơi đó、 mọi khả năng đã thất bại trước tai họa trắng đều phơi bày những xác chết thảm hại。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:006,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Có lẽ……cả xác của tôi ở chiều không gian đã có được tư cách 'Dũng giả'……và của Reishiki-san cũng ở đó……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:004,joka,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Chúng ta đang chồng chất những thất bại vô thức。Ngay cả 'chúng ta' ưu tú hơn cũng đã thất bại rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Vậy thì、 chúng ta có thể tẩm độc vào xác chết、 gài thuốc nổ。Và hắn chắc chắn sẽ……biến cả cái xác đó thành đồ chơi mà chơi đùa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:006,joka,0,-220,0.8,0,,,,
+//【ジョカ】//06
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Đây cũng là linh dược để không bị kẻ địch lấy đầu。Dùng Kibidango……sau khi chết sẽ tan thành bụi thành cát。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+//座標確認_ジョカ_04_目元CT
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,joka2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:004,joka1,0,0,0,0,,,,
+imgconf,joka1,joka2,50,-1000,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Dù cô có chết、 tai họa trắng cũng không thể lợi dụng được cả thi thể đó……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:004,joka,300,-220,0.8,0.5,,,
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hiko,-300,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>……Bắt tôi làm thứ này、 là vì nghĩ tôi sẽ thua……phải không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:001,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Nếu cô không thể đạt tới Dũng giả。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:004,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Sẽ cho tất cả Minashigo ở Sansan Garden uống thuốc thức tỉnh này、 biến tất cả thành quân tử sĩ và lâm trận quyết chiến với tai họa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:007,hiko,-300,-220,0.8,0,,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>————ッ</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:008,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>——Tôi đã đề xuất điều đó với Reishiki-sama。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:008,hiko,-300,-220,0.8,0,,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>A、 cô……cô nói cái gì vậy……！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Chuyện đó chẳng phải giống với việc của Ma vương sao！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:001,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Nhưng chiến đấu với tai họa là chuyện đến mức đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+//座標確認_ジョカ_06_目元CT
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,joka2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:006,joka1,0,0,0,0,,,,
+imgconf,joka1,joka2,50,-1000,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Giá trị của một Dũng giả được sinh ra còn hơn cả 'chuyện đó'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,hiko2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:009,hiko1,0,0,0,0,,,,
+imgconf,hiko1,hiko2,20,-780,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Vậy thì tôi sẽ——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+playse,adv/sound/se/landing_1.mp3,
+endwait,,,,,
+
+wait,0.3
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,rei2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:008,rei1,0,0,0,0,,,,
+imgconf,rei1,rei2,80,-800,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>——Hãy bình tĩnh、 Hiko。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:008,rei,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Đề xuất của Joka đã bị tôi và Tướng quân ngăn lại。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:009,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Đương nhiên rồi、 chuyện đó！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>……Lời khuyên của Joka là để thử thách quyết tâm của chúng ta。Đối với nguy cơ diệt vong của nhân loại、 đó là một đề xuất thực tế。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:006,rei,0,-220,0.8,0,,,,
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Hiko……dị giới nơi Joka tồn tại cũng đã bị hủy diệt đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>A……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:005,joka,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>——Tôi đã đề xuất một lựa chọn tàn nhẫn vì chiến thắng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:008,joka,0,-220,0.8,0,,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Nếu họ thề sẽ dốc hết sức lực、 tôi sẽ cho họ thử thách đúng nghĩa。Nền giáo dục tôi tiến hành là thứ của 'thần thánh' nhìn người từ trên trời。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+//座標確認_ジョカ_04_口元CT
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,joka2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:004,joka1,0,0,0,0,,,,
+imgconf,joka1,joka2,50,-800,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Nhưng nếu muốn liều mạng hoàn thành điều gì đó ở Nirvana này、 thì có quá nhiều thứ không thể đạt được chỉ bằng hơi ấm gia đình……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:004,joka,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Các cô sẽ đi đến 'tiền tuyến' như thế đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:004,joka,300,-220,0.8,0.5,,,
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:010,hiko,-300,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Dù vậy……người quyết định trở thành Dũng giả chỉ có chúng tôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:000,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>……Black Knight-sama cũng đã khuyên tôi điều tương tự。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:002,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Trên cơ sở đó、 tôi đã được phép cùng Hiko-sama chế tạo linh dược này……——và</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:008,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>đã được cho phép giao phó nó cho cô。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hiko,-300,-220,0.8,0,,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>——……ッ！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:001,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Sự tồn tại của linh dược này không được tiết lộ cho ai。Ở Sansan Garden có vô số anh hùng sẵn sàng dâng mạng sống。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hiko,-300,-220,0.8,0,,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>……Vâng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:000,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Giao thứ này cho cô là để cô có quyết tâm cao hơn một bậc trong số các ứng cử viên Dũng giả。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>……Từ nay về sau、 Hiko sẽ có lúc phải liều mạng、 dốc hết sức lực。Tôi tin rằng lúc đó、 sự hủy diệt cụ thể này sẽ khiến cô dừng lại。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hiko,-300,-220,0.8,0.5,,,,
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:001,joka,300,-220,0.8,0.5,,,
+endwait,,,,,
+
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Đây là…… phương tiện để hình thành quyết tâm của bạn、 đồng thời cũng là thứ đã tạo nên 'tương lai tồi tệ nhất' không thể chấp nhận</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:004,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Bạn chuẩn bị không phải để tự mình sử dụng Kibi Dango、 mà là để mang theo quyết tâm vậy</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hiko,-300,-220,0.8,0,,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Nếu tôi thua…… mọi người sẽ、 cái Kibi Dango này……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hiko,-300,-220,0.8,0,,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Là để mang đi để không cho họ dùng…… ý bạn là vậy sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:006,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Chắc với bạn còn nặng nề…… nhưng chiến trường phía trước là tử địa đòi hỏi quyết tâm đó</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hiko,-300,-220,0.8,0,,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Vâng……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/100601/atlas/stand_b,body:004,joka,300,-220,0.8,0,,,
+name,<size=32>Joka</size>,,,,,,,,,,
+msg,0,<size=32>Tôi một cái、 bạn một cái…… Reishiki-sama cũng một cái。Hãy để những người phụ nữ đặt cược mạng sống vì tương lai mang thứ này ra chiến trường</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,joka,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hiko,-300,-220,0.8,0,,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/100101/atlas/stand_b,body:001,rei,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Reishiki</size>,,,,,,,,,,
+msg,0,<size=32>Hãy nhận lấy đi…… Hiko</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>………………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+bg,color_0_0_0,1,255
+endwait,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>——Vâng</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+bg,adv/image/bg/bg0000102.jpg,1.0,255
+endwait,,,,,
+
+playse,adv/sound/se/step_1.mp3,
+endwait,,,,,
+
+wait,0.5
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,999go2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:001,999go1,0,0,0,0,,,,
+imgconf,999go1,999go2,0,-730,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>？？？</size>,,,,,,,,,
+msg,0,<size=32>——Dũng sĩ、 thuốc thức tỉnh</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+name,<size=32>？？？</size>,,,,,,,,,
+msg,0,<size=32>Thứ đó…… không thể để cho kẻ ngốc mang được đâu……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+fadeinblack,0.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+spriteoff,all,0.5,,,,,,,,,
+endwait,,,,,,,,,,,
+bgoff,1.0,,,,,,,,,,
+endwait,,,,,,,,,,,

@@ -1,0 +1,1110 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+stopbgm,,,,,,,,,,,
+fadeinblack,0,,,,,,,,,,
+bg,adv/image/bg/bg0600302.jpg,0,255
+endwait,,,,,,,,,,,
+fadeoutblack,1.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_008.mp3,0,
+endwait,,,,,,,,,,,
+
+//座標確認_センカイタイセン_300701stand_b08_口元CT
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,sen2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/300701/atlas/stand_b,body:008,sen1,0,0,0,0,,,,
+imgconf,sen1,sen2,-20,-720,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>センカイタイセン</size>,,,,,,,,,
+msg,0,<size=32>– Cuối cùng thì 'kẻ thấu hiểu nỗi đau' cũng đến rồi nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/300701/atlas/stand_b,body:006,sen,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>センカイタイセン</size>,,,,,,,,,
+msg,0,<size=32>Cho tới giờ vui lắm nhỉ、 Ouga？ Dài mà lại ngắn。。。quên cả thời gian。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/313501/atlas/stand_b,body:008,oni,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>オーガ</size>,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/300701/atlas/stand_b,body:002,sen,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>センカイタイセン</size>,,,,,,,,,
+msg,0,<size=32>Đã săn lùng 'kẻ mất tư cách anh hùng' ở mọi vũ trụ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/313501/atlas/stand_b,body:001,oni,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>オーガ</size>,,,,,,,,,
+msg,0,<size=32>Tôi chỉ cần 'hợp đồng' được hoàn thành là đủ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/300701/atlas/stand_b,body:000,sen,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>センカイタイセン</size>,,,,,,,,,
+msg,0,<size=32>Thôi đừng nói những lời cô đơn như vậy。Này、 có câu 'kẻ thù hôm qua là bạn hôm nay' mà。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300701/atlas/stand_b,body:002,sen,0,-220,0.8,0,,,,
+name,<size=32>センカイタイセン</size>,,,,,,,,,
+msg,0,<size=32>Giết nhau、 hòa giải、 cùng nhau vượt qua ranh giới chết chóc、 đây chính là viết là 'bạn chiến đấu' đọc là 'pan yao' ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/313501/atlas/stand_b,body:000,oni,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>オーガ</size>,,,,,,,,,
+msg,0,<size=32>Tao không nhớ đã làm bạn với mày。Cái cách nói chuyện như hề ấy tao chán lắm rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/300701/atlas/stand_b,body:006,sen,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>センカイタイセン</size>,,,,,,,,,
+msg,0,<size=32>Cô đơn、 cô đơn quá đi mất。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/313501/atlas/stand_b,body:010,oni,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>オーガ</size>,,,,,,,,,
+msg,0,<size=32>Tôi vì hợp đồng mà đi săn Hiko Godbirth。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+//座標確認_センカイタイセン_300701stand_b01_口元CT
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,sen2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/300701/atlas/stand_b,body:001,sen1,0,0,0,0,,,,
+imgconf,sen1,sen2,-20,-720,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>センカイタイセン</size>,,,,,,,,,
+msg,0,<size=32>Hửm。。。là cái hợp đồng Ouga ký với ngài Tai Họa để trở thành chiến thần à。。。Đau。。。đau quá nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/313501/atlas/stand_b,body:000,oni,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>オーガ</size>,,,,,,,,,
+msg,0,<size=32>Senkaitaisen、 còn mày thì sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/300701/atlas/stand_b,body:001,sen,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>センカイタイセン</size>,,,,,,,,,
+msg,0,<size=32>Tìm chứ。。。'kẻ thấu hiểu nỗi đau' của 'bọn ta'。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300701/atlas/stand_b,body:004,sen,0,-220,0.8,0,,,,
+name,<size=32>センカイタイセン</size>,,,,,,,,,
+msg,0,<size=32>Lại nữa、 hình dạng của Akatsuki Getkou đã thay đổi。Bằng chứng lũ Minashigo đã tới。。。nhưng mà có vẻ hơi lạ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300701/atlas/stand_b,body:006,sen,0,-220,0.8,0,,,,
+name,<size=32>センカイタイセン</size>,,,,,,,,,
+msg,0,<size=32>Là 'người thương' của bọn ta – kẻ thấu hiểu nỗi đau、 là nguyên nhân。Người thương chính là chủ nhân đã chiếu cảnh này lên、 không sai được。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>センカイタイセン</size>,,,,,,,,,
+msg,0,<size=32>Cho tới giờ、 vẫn luôn、 luôn chờ đợi。Từ từ、 từ từ、 vừa cảm nhận nó vừa tận hưởng nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300701/atlas/stand_b,body:008,sen,0,-220,0.8,0,,,,
+name,<size=32>センカイタイセン</size>,,,,,,,,,
+msg,0,<size=32>Cứ phá hủy tất cả những thứ làm phiền lòng、 không cần nể nang gì bọn ta。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+//座標確認_センカイタイセン_300701stand_b08_口元CT
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,sen2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/300701/atlas/stand_b,body:008,sen1,0,0,0,0,,,,
+imgconf,sen1,sen2,-20,-720,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>センカイタイセン</size>,,,,,,,,,
+msg,0,<size=32>Hãy tận hưởng đi – 'Hiko</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+//座標確認_オニガシマ_01_目元CT
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,oni2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/313501/atlas/stand_b,body:001,oni1,0,0,0,0,,,,
+imgconf,oni1,oni2,0,-950,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>オーガ</size>,,,,,,,,,
+msg,0,<size=32>Đừng gọi tôi bằng cái tên đó。。。！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/300701/atlas/stand_b,body:002,sen,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>センカイタイセン</size>,,,,,,,,,
+msg,0,<size=32>Cục cục。。。cười khà khà。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+//座標確認_センカイタイセン_300701stand_b03_口元CT
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,sen2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/300701/atlas/stand_b,body:003,sen1,0,0,0,0,,,,
+imgconf,sen1,sen2,-20,-720,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>センカイタイセン</size>,,,,,,,,,
+msg,0,<size=32>Ha。。。ha。。。ha。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+//同上
+spriteatlas,adv/image/character/300701/atlas/stand_b,body:007,sen1,0,0,0,0,,,,
+imgconf,sen1,sen2,-20,-720,,,0,2.0,2.0,0
+endwait,,,,,
+
+name,<size=32>センカイタイセン</size>,,,,,,,,,
+msg,0,<size=32>Xin lỗi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/300701/atlas/stand_b,body:006,sen,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>センカイタイセン</size>,,,,,,,,,
+msg,0,<size=32>Tôi xin lỗi。。。Tôi hối cải。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+name,<size=32>センカイタイセン</size>,,,,,,,,,
+msg,0,<size=32>Vậy nên、 đừng ghét bọn ta。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>………………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+stopbgm,0,
+endwait,,,,,
+
+name,
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,0.6,,,,,,,,,,
+endwait,,,,,
+
+bg,adv/image/bg/bg0600103.jpg,0,255
+endwait,,,,,
+
+playse,adv/sound/se/gate_1.mp3,
+endwait,,,,,
+
+fadeoutblack,0.6,,,,,,,,,,
+endwait,,,,,
+
+playbgm,adv/sound/bgm/bgm_018.mp3,0
+endwait,,,,,
+
+name,
+msg,0,<size=32>– Tôi đã thấy một giấc mơ màu đỏ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>Vào cái đêm mà thằng ngốc bị trao thứ không nên có。Là lúc Số 999 nghĩ về bạn bè mà ngủ thiếp đi đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,999go2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:008,999go1,0,0,0,0,,,,
+imgconf,999go1,999go2,0,-930,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Cái tôi bất ổn đang rơi về phía vô ngã。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+name,
+msg,0,<size=32>Từ giữa cơn thức tỉnh、 đến hồi ức của giấc ngủ。Art-man nhỏ bé của Số 999 nhìn vào vô ngã của bạn bè。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>Đó là chức năng được trang bị trong 'Minashigo no Yuusha Series'。Kết quả của việc Guru mục tiêu trở thành anh hùng mà không qua trung gian Chisuino Man Dara。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>Số 999 đã nhận được xà phòng đào。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>Người đã thích。。。theo mùi hương đó、 Số 999 nhắm về bình minh mà bước đi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,999go2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:008,999go1,0,0,0,0,,,,
+imgconf,999go1,999go2,0,-730,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Hiko là thằng ngốc nên。。。phải đi giúp mới được。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+name,
+msg,0,
+fadeinblack,0.6,,,,,,,,,,
+endwait,,,,,
+
+bg,adv/image/bg/bg0600105.jpg,0,255
+endwait,,,,,
+
+playse,adv/sound/se/gate_2.mp3,
+endwait,,,,,
+
+fadeoutblack,0.6,,,,,,,,,,
+endwait,,,,,
+
+name,
+msg,0,<size=32>………………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,<size=32>……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,0.6,,,,,,,,,,
+endwait,,,,,
+
+bg,adv/image/bg/bg0600302.jpg,0,255
+endwait,,,,,
+
+fadeoutblack,0.6,,,,,,,,,,
+endwait,,,,,
+
+playbgm,adv/sound/bgm/bgm_001.mp3,0
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Đây là Akatsuki Getkou của tôi。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:003,999go,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>。。。Nơi ngốc nghếch nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>。。。Hả？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hiko,300,-220,0.8,0.5,,,
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:006,999go,-300,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Giống như trộn lộn xộn tâm hồn của Alice、 Hiko、 Jeanne bọn ngốc lại với nhau rồi tạo hình。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,999go,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>。。。A、 hả？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:008,999go,-300,-220,0.8,0,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Cái mặt ngốc nghếch。。。ngốc。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,999go,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:005,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Sao Số 999-chan lại ở đây？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:001,999go,-300,-220,0.8,0,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Số 999 thông minh hơn Hiko。Chuyện Hiko không làm được、 Số 999 có thể làm được đấy？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,999go2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:000,999go1,0,0,0,0,,,,
+imgconf,999go1,999go2,0,-730,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Vậy nên。。。–</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:005,hiko,300,-220,0.8,0.5,,,
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:008,999go,-300,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Số 999 sẽ đi cùng cho cậu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,999go,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Có được không nhỉ。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:009,999go,-300,-220,0.8,0,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>。。。Sao không vui thế？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,999go,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>À。。。không、 vui lắm。Hơn nữa、 còn thấy yên tâm nữa</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:007,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Nhưng mà。。。dù là thử thách của tôi、 liệu có được nhờ cô giúp không nhỉ</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:008,999go,-300,-220,0.8,0,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Người chịu thử thách là Hiko mà。Số 999 chỉ đứng nhìn thôi。。。dù có hơi gian lận một chút</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,999go,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Hmm。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:007,999go,-300,-220,0.8,0,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>……Hiko là đồ ngốc、 cứ để Số 999 lo là được rồi mà？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:006,999go,-300,-220,0.8,0,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Hãy tin。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,999go,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Số 999-chan……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:002,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Ừ。。。tôi tin cậu！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:010,999go,-300,-220,0.8,0,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Mà nói。。。nơi trông vui vẻ này là gì nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:001,999go,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Công viên giải trí。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:001,999go,-300,-220,0.8,0.5,,,,
+anm,tint,999go,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:004,hiko,300,-220,0.8,0.5,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Cậu biết à？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:009,999go,-300,-220,0.8,0,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Sách tranh ở bệnh viện、 vì sở thích của Guru mà có đủ thứ từ thế giới lạ。Đây là một trong số đó。。。hình ảnh của 'Xứ sở thần tiên'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:006,999go,-300,-220,0.8,0,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Đó là một đất nước để trẻ em vui chơi – một tạo vật giống như Utopia。Một công viên lớn。。。hay là Công viên chủ đề trao cho trẻ em giấc mơ mà người lớn từng thấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,999go,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:000,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Công viên à。。。không lẽ là chỗ nghỉ chân của Akatsuki Gekkou？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:009,999go,-300,-220,0.8,0,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Làm gì có thứ đó chứ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Đây là thế giới tâm tượng nằm sau Chisu Inomandara。Bên trong 'Mạn-đà-la Tử giới' tràn ngập áp lực chết vượt quá 'tâm chấn'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:008,999go,-300,-220,0.8,0,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Là nơi chỉ có Minasigo mạnh như Số 999 mới đặt chân vào được đấy？ Làm gì có chỗ nghỉ chân ở chỗ như thế。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,999go,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>V-Vậy à。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:000,999go,-300,-220,0.8,0,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Đây là kết quả của việc vô ngã vẽ ra như ảo ảnh dựa trên thông tin của tự ngã。Thế giới tâm tượng là vô hình và không có cảnh tượng cố định đâu？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,999go,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Ờ。。。ừ。。。– hả？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:001,999go,-300,-220,0.8,0,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Và nó thay đổi hình dạng theo tâm trạng。。。hiện thực hóa khoảnh khắc đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,999go,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:007,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Hể……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:009,999go,-300,-220,0.8,0,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>…………</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,999go,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:004,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Xin lỗi nhé。。。tôi không hiểu lắm。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:006,999go,-300,-220,0.8,0,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Thở dài……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:009,999go,-300,-220,0.8,0,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Nói tóm lại。。。cảnh tượng này chỉ trông như hình thái do tâm của kẻ ngốc sinh ra。Tâm của Alice và Jeanne cũng ảnh hưởng。。。nên mới thành hình thế này đấy？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,999go,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:001,hiko,300,-220,0.8,0,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Nơi do tâm chúng ta sinh ra……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,hiko2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:006,hiko1,0,0,0,0,,,,
+imgconf,hiko1,hiko2,20,-980,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Nhưng。。。sao nhỉ。Vừa có cảm giác như thế、 vừa có cảm giác không phải。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:001,999go,-300,-220,0.8,0.5,,,,
+anm,tint,999go,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200301/atlas/stand_b,body:003,hiko,300,-220,0.8,0.5,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Cậu nói là Công viên chủ đề trao cho trẻ em giấc mơ của người lớn nhỉ。Một nơi hòa bình hạnh phúc như vậy mà lại ở trong tâm tôi……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,hiko,150_150_150,0.0001,0
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:006,999go,-300,-220,0.8,0,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>……Tôi nghĩ không phải vậy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:001,999go,-300,-220,0.8,0,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Trẻ em sinh ra là để nghe lời người lớn đấy？ Vậy nên、 đây là nơi 'áp đặt mong muốn của người lớn lên trẻ em' –</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,999go2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/210301/atlas/stand_b,body:006,999go1,0,0,0,0,,,,
+imgconf,999go1,999go2,0,-730,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>– Vậy nên mới có kẻ địch。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+slideinblack,0.1,left,
+endwait,
+sprite,adv/image/ef/slash1_1.jpg,sla1,0,0,1,0,
+sprite,adv/image/ef/slash1_1.jpg,sla2,0,0,1.3,0.5,
+playse,adv/sound/se/swing_1.mp3,
+slideoutblack,0.2,left,
+endwait,
+slideinblack,0.1,left,
+endwait,
+spriteoff,all,0,
+fadeoutblack,0.2,
+endwait,,,,,,,,,,,
+
+wait,0.3
+
+sprite,adv/image/ef/shot_1.jpg,shot1,0,0,1,0.1,
+sprite,adv/image/ef/shot_1.jpg,shot2,0,0,1,0.1,
+playse,adv/sound/se/hit_1.mp3,
+endwait,
+anm,scale,shot2,6_6,0.8,0
+anm,fade,shot2,0,0.8,0
+anm,fade,shot1,0,1,0
+endwait,
+spriteoff,shot1,0
+spriteoff,shot2,0
+endwait
+
+spriteatlas,adv/image/character/210301/atlas/stand_a,body:004,999go,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>– ！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_a,body:004,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Ai đó！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+//座標確認_オニガシマ_08口元CT
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,oni2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/313501/atlas/stand_b,body:008,oni1,0,0,0,0,,,,
+imgconf,oni1,oni2,0,-750,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>オーガ</size>,,,,,,,,,
+msg,0,<size=32>– Đáng lẽ ta đã giết được rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/313501/atlas/stand_c,body:008,oni,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>オーガ</size>,,,,,,,,,
+msg,0,<size=32>Ngươi làm tốt hơn Hiko ở các Universe khác。Nhưng。。。nếu không được Số 999 cứu thì ngươi đã kết thúc rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/313501/atlas/stand_c,body:004,oni,0,-220,0.8,0,,,,
+name,<size=32>オーガ</size>,,,,,,,,,
+msg,0,<size=32>Chỉ đến thế thôi sao。。。'Minasigo của Black Knight'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/210301/atlas/stand_a,body:005,999go,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+//【９９９号】//05
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>…………！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,999go2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/210301/atlas/stand_a,body:003,999go1,0,0,0,0,,,,
+imgconf,999go1,999go2,0,-930,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>– Hiko？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/313501/atlas/stand_c,body:001,oni,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>オーガ</size>,,,,,,,,,
+msg,0,<size=32>Im miệng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+slideinblack,0.1,left,
+endwait,
+sprite,adv/image/ef/slash1_1.jpg,sla1,0,0,1,0,
+sprite,adv/image/ef/slash1_1.jpg,sla2,0,0,1.3,0.5,
+playse,adv/sound/se/swing_1.mp3,
+slideoutblack,0.2,left,
+endwait,
+slideinblack,0.1,left,
+endwait,
+spriteoff,all,0,
+fadeoutblack,0.2,
+endwait,,,,,,,,,,,
+
+wait,0.3
+
+sprite,adv/image/ef/shot_1.jpg,shot1,0,0,1,0.1,
+sprite,adv/image/ef/shot_1.jpg,shot2,0,0,1,0.1,
+playse,adv/sound/se/hit_1.mp3,
+endwait,
+anm,scale,shot2,6_6,0.8,0
+anm,fade,shot2,0,0.8,0
+anm,fade,shot1,0,1,0
+endwait,
+spriteoff,shot1,0
+spriteoff,shot2,0
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,999go2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/210301/atlas/stand_a,body:003,999go1,0,0,0,0,,,,
+imgconf,999go1,999go2,0,-730,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+shake,0.3,2,10,0,
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Kh。。。u。。。！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+playse,adv/sound/se/down_1.mp3,
+shake,0.3,2,10,0,
+endwait,,,,,
+
+wait,0.1
+
+playse,adv/sound/se/bomb_1.mp3,
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_a,body:005,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Số 999-chan！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+playse,adv/sound/se/slash_1.mp3,
+endwait,,,,,
+
+wait,0.3
+
+spriteatlas,adv/image/character/313501/atlas/stand_c,body:006,oni,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>オーガ</size>,,,,,,,,,
+msg,0,<size=32>……Định lãng phí cái mạng được cứu sống sao。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/313501/atlas/stand_c,body:001,oni,0,-220,0.8,0,,,,
+name,<size=32>オーガ</size>,,,,,,,,,
+msg,0,<size=32>Quả nhiên、 ở bất kỳ khả năng nào ngươi cũng ngu xuẩn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_a,body:003,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Cậu là。。。Minasigo à。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_a,body:006,hiko,0,-220,0.8,0,,,,
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Hay là –</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,hiko2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_a,body:001,hiko1,0,0,0,0,,,,
+imgconf,hiko1,hiko2,20,-780,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Khả năng của tôi'？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+//座標確認_オニガシマ_01目元CT
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,oni2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/313501/atlas/stand_b,body:001,oni1,0,0,0,0,,,,
+imgconf,oni1,oni2,0,-950,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>オーガ</size>,,,,,,,,,
+msg,0,<size=32>–！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+slideinblack,0.1,left,
+endwait,
+sprite,adv/image/ef/slash1_1.jpg,sla1,0,0,1,0,
+sprite,adv/image/ef/slash1_1.jpg,sla2,0,0,1.3,0.5,
+playse,adv/sound/se/swing_1.mp3,
+slideoutblack,0.2,left,
+endwait,
+slideinblack,0.1,left,
+endwait,
+spriteoff,all,0,
+fadeoutblack,0.2,
+endwait,,,,,,,,,,,
+
+wait,0.3
+
+sprite,adv/image/ef/shot_1.jpg,shot1,0,0,1,0.1,
+sprite,adv/image/ef/shot_1.jpg,shot2,0,0,1,0.1,
+playse,adv/sound/se/hit_1.mp3,
+endwait,
+anm,scale,shot2,6_6,0.8,0
+anm,fade,shot2,0,0.8,0
+anm,fade,shot1,0,1,0
+endwait,
+spriteoff,shot1,0
+spriteoff,shot2,0
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,999go2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/210301/atlas/stand_a,body:006,999go1,0,0,0,0,,,,
+imgconf,999go1,999go2,0,-730,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+shake,0.3,2,10,0,
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>–。。。phù。。。phù。。。ư、 kh……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_a,body:005,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Số 999-chan！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/210301/atlas/stand_a,body:004,999go,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Hiko、 chạy đi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_a,body:003,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Không、 không được…… Tôi sẽ trở thành dũng sĩ Minashigo！ Vì thế、 tôi phải đối mặt với khả năng của mình ở đây——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/210301/atlas/stand_a,body:003,999go,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Đúng là đồ ngốc。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/210301/atlas/stand_a,body:010,999go,0,-220,0.8,0,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Nó không còn là Hiko nữa…… là 'Chiến Thần' đấy？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/200301/atlas/stand_a,body:001,hiko,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>Hả……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+spriteatlas,adv/image/character/210301/atlas/stand_a,body:009,999go,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Nó…… mạnh hơn Số 999 nhiều。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/210301/atlas/stand_a,body:004,999go,0,-220,0.8,0,,,,
+name,<size=32>Số 999</size>,,,,,,,,,,
+msg,0,<size=32>Vậy nên hãy chạy đi…… Giải thích sau！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,hiko2,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/200301/atlas/stand_a,body:003,hiko1,0,0,0,0,,,,
+imgconf,hiko1,hiko2,20,-980,,,0,2.0,2.0,0.5
+endwait,,,,,
+
+name,<size=32>Hiko</size>,,,,,,,,,,
+msg,0,<size=32>À……——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0.2
+endwait,,,,,
+
+playse,adv/sound/se/landing_1.mp3,
+endwait,,,,,
+
+wait,0.2
+
+playse,adv/sound/se/step_1.mp3,
+endwait,,,,,
+
+spriteatlas,adv/image/character/313501/atlas/stand_c,body:004,oni,0,-220,0.8,0.5,,,,
+endwait,,,,,
+
+name,<size=32>オーガ</size>,,,,,,,,,
+msg,0,<size=32>——Vô ích thôi、 Số 999。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+bg,color_0_0_0,1,255
+endwait,
+
+name,<size=32>オーガ</size>,,,,,,,,,
+msg,0,<size=32>Tôi cũng đã từng giết cậu rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+fadeinblack,0.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+spriteoff,all,0.5,,,,,,,,,
+endwait,,,,,,,,,,,
+bgoff,1.0,,,,,,,,,,
+endwait,,,,,,,,,,,

@@ -1,0 +1,477 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+stopbgm,,,,,,,,,,,
+fadeinblack,0,,,,,,,,,,
+bg,adv/image/bg/bg0000703.jpg,0,,,,,,,,
+endwait,,,,,,,,,,,
+fadeoutblack,1.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_014.mp3,0,
+endwait,,,,,,,,,,,
+name, 
+playvoice,1,adv/sound/voice/adu207505_01_01.mp3
+msg,1,<size=32>Khi còn nhỏ、 ta theo cha mẹ、 khi lấy chồng、 ta theo chồng、 khi chồng chết、 ta theo con。Đó là 'giáo lý tam tòng' mà thế giới nơi ta sinh ra tôn sùng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu207505_01_02.mp3
+msg,1,<size=32>Ta cho rằng đó là giáo lý cũ rích、 thối nát của một thế giới mục ruỗng、 nhưng dù sao thì châm ngôn đó cũng đã khắc sâu trong ta。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu207505_01_03.mp3
+msg,1,<size=32>Chính vì vậy、 nếu đó là nguyện vọng của Black Knight、 ta không thể không lắng nghe。。。nhưng đời người cũng có giới hạn chứ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/207505/atlas/stand_b,body:008,tou,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Toutaku</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu207505_01_04.mp3
+msg,1,<size=32>Chết đi、 đồ khốn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/207505/atlas/stand_b,body:001,tou,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu207505_01_05.mp3
+msg,1,<size=32>Dù sao thì chúng ta cũng từng là vợ chồng、 ta có thể tạm chấp nhận việc ngươi muốn thân thể ta。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/207505/atlas/stand_b,body:004,tou,0,-220,0.8,0,,,,
+playvoice,1,adv/sound/voice/adu207505_01_06.mp3
+msg,1,<size=32>Ta cũng nghe nói nghĩa vụ của vợ là đáp ứng nhu cầu của chồng。Nhưng này。。。cái gì mà 'muốn ta dùng đùi chà xát cho ngươi'？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,tou1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/207505/atlas/stand_c,body:004,tou2,0,0,0,0,,,,
+imgconf,tou2,tou1,20,-1100,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu207505_01_07.mp3
+msg,1,<size=32>Là sao？ Đùi ta có thịt lắm hả？ Ngươi nghĩ sẽ thoải mái lắm nếu bị cặp đùi này kẹp lấy sao、 hả？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/207505/atlas/stand_b,body:001,tou,0,-220,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu207505_01_08.mp3
+msg,1,<size=32>Dù vợ có phải nghe lời chồng đi nữa thì cũng có giới hạn。Nói gì thì nói、 giáo lý của kiếp trước ở Niết Bàn chẳng có tác dụng gì cả。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+spriteoff,all,0.5
+endwait,,,,,,,,,,,
+bg,color_0_0_0,1,255
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Toutaku</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu207505_01_09.mp3
+msg,1,<size=32>Dù ngươi có cầu xin thế nào đi nữa、 ta tuyệt đối sẽ không làm。Hiểu rồi thì cút đi ngủ đi、 đồ thần chết biến thái！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+stopbgm,0.5,,,,,,,,,,
+endwait
+name,
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+endwait
+sprite,adv/image/character/207505/image/101.jpg,still1,0,0,1,0.5
+endwait,
+playbgm,/adv/sound/bgm/bgm_020.mp3,0,
+endwait,,,,,,,,,,,
+name,<size=32>Toutaku</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu207505_01_10.mp3
+msg,1,<size=32>Hừm。。。Này、 ta đã làm theo ý ngươi rồi đấy。Ngươi vui chứ？ Hài lòng chưa、 hả？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_01_11.mp3
+msg,1,<size=32>Ngươi。。。Đừng có cười nhếch mép như thế。。。！ Ta cũng đâu muốn làm thế này！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_01_12.mp3
+msg,1,<size=32>Dù ta có từ chối thế nào đi nữa、 ngươi cứ làm phiền mãi、 nên ta đành phải làm。。。！ Đừng nghĩ ta là loại đàn bà dễ dãi chỉ vì chuyện này、 nghe chưa！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+playvoice,1,adv/sound/voice/adu207505_01_13.mp3
+msg,1,<size=32>Ta gào lên như vậy、 nhưng Black Knight vẫn không hề tỏ ra khó chịu。Thậm chí còn vui vẻ、 cái dương vật đang bị kẹp giữa đùi ta cứ giật giật。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu207505_01_14.mp3
+msg,1,<size=32>Những chuyện như vậy thật đáng ghét、 nhưng trong thâm tâm ta lại có một phần nào đó đang vui mừng。。。Có lẽ ta nghe lời hắn là vì điều đó。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+playvoice,1,adv/sound/voice/adu207505_01_15.mp3
+msg,1,<size=32>。。。Nhưng ta sẽ không bao giờ nói ra điều đó với hắn đâu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/103.jpg,still3,0,0,1,0.5
+endwait,
+spriteoff,still1,0
+endwait,
+name,<size=32>Toutaku</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu207505_01_16.mp3
+msg,1,<size=32>Ưm、 phù。。。ha、 ừm。。。phù、 ừm。。。ừm、 ừm。。。Như vậy。。。là được rồi。。。ưm。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/102.jpg,still2,0,0,1,0.5
+endwait,
+spriteoff,still3,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_17.mp3
+msg,1,<size=32>À、 vậy sao。。。ưm、 phù。。。được rồi、 sao。。。Ta thì chẳng hiểu gì cả。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/104.jpg,still4,0,0,1,0.5
+endwait,
+spriteoff,still2,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_18.mp3
+msg,1,<size=32>。。。Này。。。Đừng có cái bộ mặt cười nham nhở đó nữa。Đừng có định xoa đầu ta nữa。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/101.jpg,still1,0,0,1,0.5
+endwait,
+spriteoff,still4,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_19.mp3
+msg,1,<size=32>Ngươi cứ như vậy。。。ha、 phù。。。chỉ cần khen ta một chút là ta sẽ nghe lời ngươi sao。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/103.jpg,still3,0,0,1,0.5
+endwait,
+spriteoff,still1,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_20.mp3
+msg,1,<size=32>Cuối cùng thì、 lần này ta cũng chiều theo yêu cầu của ngươi。。。ưm、 ha。。。ngươi lại đắc ý rồi đấy。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/101.jpg,still1,0,0,1,0.5
+endwait,
+spriteoff,still3,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_21.mp3
+msg,1,<size=32>Ta không thích những chuyện như vậy。。。phù、 ừm。。。Đáng lẽ ta phải không thích。。。vậy mà tại sao ta luôn luôn。。。—</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/108.jpg,still8,0,0,1,0.5
+endwait,
+spriteoff,still1,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_22.mp3
+msg,1,<size=32>。。。Này。。。Ơ、 sao lại có thứ gì đó chảy ra từ đầu dương vật của ngươi vậy？ Ngươi。。。đã cảm thấy thoải mái đến vậy rồi sao、 hả？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/105.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still8,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_23.mp3
+msg,1,<size=32>Vậy sao。。。Ngươi thích đùi ta đến vậy sao。。。Chỉ cần chà xát một chút thôi mà。。。ưm。。。Ngươi đúng là đồ ngốc。。。♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/108.jpg,still8,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_24.mp3
+msg,1,<size=32>Hả、 hả。。。？ Ngươi đang nói gì vậy。。。！ Ta đâu có vui vẻ gì。。。hoàn toàn không có。。。！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/105.jpg,still5,0,0,1,0.5
+endwait,
+spriteoff,still8,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_25.mp3
+msg,1,<size=32>Ngươi nói bừa đi。。。ha。。。phù。。。Đừng có đắc ý như vậy、 đồ。。。đồ này。。。！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/108.jpg,still8,0,0,1,0.5
+endwait,
+spriteoff,still5,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_26.mp3
+msg,1,<size=32>Ta、 ta không hề。。。ưm、 phù。。。vui vẻ gì。。。！ T、 tất cả。。。đều là do ngươi。。。hiểu lầm。。。ha。。。ừm、 ừm。。。！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/106.jpg,still6,0,0,1,0.5
+endwait,
+spriteoff,still8,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_27.mp3
+msg,1,<size=32>(Chết tiệt。。。！ Hơi thở của mình tự nhiên nóng lên rồi。。。！ Như vậy thì rõ ràng là mình đang hưng phấn rồi còn gì。。。！)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/109.jpg,still9,0,0,1,0.5
+endwait,
+spriteoff,still6,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_28.mp3
+msg,1,<size=32>(Nhưng mà cũng không thể trách được。。。Dương vật của tên này。。。giờ đang tỏa ra mùi hương tinh dịch cực kỳ đậm đặc。。。)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/106.jpg,still6,0,0,1,0.5
+endwait,
+spriteoff,still9,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_29.mp3
+msg,1,<size=32>(Ngửi thấy mùi này là ta。。。lập tức trở nên kỳ lạ。。。Dù biết là không được。。。nhưng cơ thể mình cứ。。。)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/109.jpg,still9,0,0,1,0.5
+endwait,
+spriteoff,still6,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_30.mp3
+msg,1,<size=32>(Hơn nữa、 nguy rồi。。。ưm、 ha。。。Thật sự、 sắp bị。。。Cảm giác thích thú cứ dâng lên mãi。。。)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/106.jpg,still6,0,0,1,0.5
+endwait,
+spriteoff,still9,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_31.mp3
+msg,1,<size=32>(Kiềm chế lại đi。。。ưm。。。Kiềm chế。。。phải kiềm chế lại。。。Bởi vì、 Black Knight。。。Kuro-kun。。。ta、 thích、 thích lắm。。。)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/door_2.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+sprite,adv/image/character/207505/image/110.jpg,still10,0,0,1,0.5
+endwait,
+spriteoff,still6,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_32.mp3
+msg,1,<size=32>—Á ♡ Kuro-kun ♡ Dương vật của anh có vẻ vui lắm nhỉ ♡ Em cảm nhận được tình yêu của anh dành cho đùi em đó ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/107.jpg,still7,0,0,1,0.5
+endwait,
+spriteoff,still10,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_33.mp3
+msg,1,<size=32>Đùi em mũm mĩm thế này là tốt rồi ♡ Nếu không thì đã không làm anh vui đến vậy đâu ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/110.jpg,still10,0,0,1,0.5
+endwait,
+spriteoff,still7,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_34.mp3
+msg,1,<size=32>Vì vậy nên ♡ Em sẽ làm nhiều hơn nữa ♡ Ha、 ừm ♡ Em sẽ cố gắng chà xát đùi thật nhiều ♡ Ưm、 phù ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/107.jpg,still7,0,0,1,0.5
+endwait,
+spriteoff,still10,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_35.mp3
+msg,1,<size=32>Cứ thế này、 chà xát ♡ Á ♡ Lại còn cọ cọ nữa ♡ Hãy tận hưởng thật nhiều ♡ Ư、 phù ♡ Ha、 ưm ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/110.jpg,still10,0,0,1,0.5
+endwait,
+spriteoff,still7,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_36.mp3
+msg,1,<size=32>Em muốn anh cảm nhận thật nhiều bằng âm hộ của em ♡ Dành cho Kuro-kun yêu dấu của em ♡ Ưm ♡ Thật nhiều ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/107.jpg,still7,0,0,1,0.5
+endwait,
+spriteoff,still10,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_37.mp3
+msg,1,<size=32>Á、 ừm ♡ K、 Kuro-kun、 của anh đang nóng hơn nữa kìa ♡ Hơn nữa、 nó còn to đến mức sắp nổ tung nữa ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/109.jpg,still9,0,0,1,0.5
+endwait,
+spriteoff,still7,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_38.mp3
+msg,1,<size=32>Sắp ra rồi ♡ Á ♡ Sắp ra rồi phải không、 Kuro-kun ♡ Em cảm nhận được mầm non của em đang dâng lên trong đùi mình đây ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/106.jpg,still6,0,0,1,0.5
+endwait,
+spriteoff,still9,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_39.mp3
+msg,1,<size=32>Được rồi、 cứ xuất ra đi ♡ Ha、 ưm ♡ Cứ xối xả vào trong đùi mũm mĩm của em đi ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/109.jpg,still9,0,0,1,0.5
+endwait,
+spriteoff,still6,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_40.mp3
+msg,1,<size=32>Em là vợ của Kuro-kun mà ♡ Á ♡ Ưm、 phù ♡ Em sẽ đón nhận tất cả ♡ Ưm ♡ Phù ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/106.jpg,still6,0,0,1,0.5
+endwait,
+spriteoff,still9,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_41.mp3
+msg,1,<size=32>Vì vậy、 đừng ngần ngại ♡ Ưm、 phù ♡ Hãy tận hưởng thật nhiều trong đùi của vợ nhé ♡ Á、 ừm ♡ Á、 á。。。— Á ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+flash,255,255,255,4,0.3,1.0
+endwait
+playse,/adv/sound/se/heart_1.mp3
+endwait
+sprite,adv/image/character/207505/image/111.jpg,still11,0,0,1,0.5
+endwait,
+spriteoff,still6,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_42.mp3
+msg,1,<size=32>Phù、 áaaa ♡ Á ♡ Á、 áaaaa…… ♡♡♡ Ra đi ♡ Á ♡ Đang ra rồi đó、 Kuro-kun ♡ Á ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playse,/adv/sound/se/heart_1.mp3
+endwait
+wait,0.5
+endwait,,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu207505_01_43.mp3
+msg,1,<size=32>(Dương vật của Kuro-kun thật nghịch ngợm ♡ Nó đang vùng vẫy hết sức trong đùi em ♡)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_01_44.mp3
+msg,1,<size=32>(Nếu không ôm chặt lấy thì nó sẽ chạy mất ♡ Cứ thế này。。。siết chặt ♡ Siết chặt ♡)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+sprite,adv/image/character/207505/image/112.jpg,still12,0,0,1,0.5
+endwait,
+spriteoff,still11,0
+endwait,
+playvoice,1,adv/sound/voice/adu207505_01_45.mp3
+msg,1,<size=32>Ưm、 kùùù…… ♡ Phù…… ♡ Ha…… ♡ Anh đã xuất ra nhiều thật đấy…… Kuro-kun…… ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_01_46.mp3
+msg,1,<size=32>。。。Thật là。。。Kuro-kun này、 đâu cần phải cảm ơn đâu mà ♡ Nhưng Kuro-kun luôn lễ phép với vợ như vậy、 em rất thích ♡</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_01_47.mp3
+msg,1,<size=32>V、 vậy nên、 Kuro-kun。。。nếu được thì。。。Em chỉ có một yêu cầu nhỏ thôi。。。Anh có thể nghe em được không。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+playvoice,1,adv/sound/voice/adu207505_01_48.mp3
+msg,1,<size=32>Kuro-kun、 lúc em đang phục vụ anh bằng đùi của mình thì。。。ừm。。。chỗ đó của em ướt đẫm rồi。。。nên là、 anh biết mà、 đúng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+bg,color_0_0_0,0,255
+endwait,,,,,,,,,,,
+spriteoff,all,1
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Toutaku</size>,,,,,,,,,,
+playvoice,1,adv/sound/voice/adu207505_01_49.mp3
+msg,1,<size=32>Nếu anh muốn、 lần tới。。。em muốn anh cho 'của quý' của anh vào trong em。。。Được không、 Kuro-kun。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name, 
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+
+
+fadeinblack,0.5
+endwait
+name, 
+endwmsg, 
+spriteoff,all,0.5
+endwait
+bgoff,1.0
+stopbgm
+endwait

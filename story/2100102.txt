@@ -1,0 +1,364 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+msg,0,
+fadeinblack,0.0
+bg,adv/image/bg/bg0000901.jpg,0,255
+endwait
+
+fadeoutblack,1.5
+endwait
+
+playbgm,adv/sound/bgm/bgm_012.mp3,0
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:010,mid,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0.5,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>？？？</size>,,,,,,,,,
+msg,0,<size=32>——Vậy thì、 từ đây trở đi thiên tài này sẽ làm vệ sĩ cho cô！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,mid,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>……Hả？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>…………Hả？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,arice,150_150_150,0.0001,0
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:007,mid,-300,-220,0.8,0,,,,
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Mắt chị đáng sợ quá đấy……Alice……？ Định uy hiếp Midway này sao……hơn nữa、 tận hai lần luôn！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,mid,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:005,arice,300,-220,0.8,0,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Cô、 sao lại ở trong thị trấn……！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:002,jan,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Không sao đâu！ Midway giờ là bạn của tôi rồi！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:001,mid,-300,-220,0.8,0.5,,,,
+anm,tint,mid,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Bạn……thật à？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,arice,150_150_150,0.0001,0
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:001,mid,-300,-220,0.8,0,,,,
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Câu trả lời là Có、 Alice ạ。Chủ tịch hiện tại của Midway được cài đặt là Ngài Black Knight。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0,,,,
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Chiến thần là tồn tại bị kẻ đã hàng phục mình 'nắm giữ' và đặt dưới quyền kiểm soát……Tôi không còn là Ma vương nữa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,mid,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Hừm……Cô bây giờ thì không chỉ Ma vương đâu、 có gọi là Chiến thần cũng trông như đùa ấy……Sao lại thế được chứ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,arice,150_150_150,0.0001,0
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:000,mid,-300,-220,0.8,0,,,,
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Hình thái ẩn náu dân sự……còn gọi là Chế Độ Tiết Kiệm đó。Với hình thái này、 Midway có thể giảm đáng kể mức tiêu hao năng lượng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,mid,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Ý cô là không đủ sức lực？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,arice,150_150_150,0.0001,0
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0,,,,
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Ừm……Đã hỏng nhiều bộ phận để loại bỏ ảnh hưởng của tai họa、 lại còn bị tổn thương phần đầu trong trận chiến với Reishiki、 nên cần bổ sung một lượng lớn sắt。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,mid,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:005,arice,300,-220,0.8,0,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Cũng phải nhỉ、 cô bị đập cho tơi tả mà……bằng thanh kiếm của Reishiki……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,arice,150_150_150,0.0001,0
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:007,mid,-300,-220,0.8,0,,,,
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>……Tôi cũng không muốn nhớ lại lắm đâu。Bộ não thiên tài đã ghi nhớ chính xác hành vi man rợ ấy rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Mẹ Reishiki mà nổi giận thì ghê lắm đấy……sẽ bị đánh đít đấy nhé？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:004,mid,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0.5,,,,
+anm,tint,mid,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>……Nghĩ lại thì、 lần trước có đứa bị sưng vếu mông lên đỏ ửng nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,arice,150_150_150,0.0001,0
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:001,mid,-300,-220,0.8,0,,,,
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Bị đem so sánh giữa vỡ đầu và đánh đít thì hơi……không、 nếu là nỗi đau khiến Minashigo cường tráng cũng phải khóc thì mức sát thương có tương đương nhau không……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,mid,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Minashigo mà người ta bảo mạnh cả trong Sansan Garden、 với dao nhỏ thì thậm chí còn chẳng xước da nhỉ……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,arice,150_150_150,0.0001,0
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0,,,,
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Reishiki là Người Bảo vệ Thế giới……trong dị giới nơi Midway được sinh ra、 cô ấy được gọi là binh lính như thần thánh – Thần binh mà。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:003,mid,-300,-220,0.8,0,,,,
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Đúng vậy、 gọi là Thần đánh đít cũng không ngoa đâu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,mid,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>……Hay là tôi đừng nói mấy lời xấu xa với ông già trước mặt ả nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,mid,0
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:006,jan,-300,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Làm vậy thì hơn đấy……Mẹ Reishiki、 nếu ba mà buồn mặt、 thì bà ấy sẽ giận gấp ba lần thường……nên mông sẽ sưng to hơn cả mặt luôn đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,jan,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:006,arice,300,-220,0.8,0,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Ừm……câu chuyện này kết thúc ở đây thôi。Cứ thế này là càng ngày càng thấy Reishiki đáng sợ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,arice,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:002,jan,-300,-220,0.8,0,,,,
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Nếu không làm điều gì Sai trái、 thì mẹ Reishiki hiền lắm đấy chứ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,jan,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Vì tôi vẫn chưa biết thế nào là điều Sai trái đấy thôi……Thế còn？ Cái chiến hạm tí hon kia vừa nói là vệ sĩ、 có định đi cùng không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+playbgm,adv/sound/bgm/bgm_018.mp3,0
+endwait
+
+mask,bg1,0,0,1280,200,0,,,,
+sprite,adv/image/ef/black.jpg,bg,0,0,0,0
+imgconf,bg,bg1,0,0,,,0,1,1,0.5
+mask,mid1,0,0,1280,200,0,,,,
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:001,mid,0,0,0,0,,,,
+imgconf,mid,mid1,0,-1000,,,0,2.0,2.0,0.5
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Là Có、 Alice ạ——đây là một phần sự chuộc tội của Midway。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:003,mid3,0,0,0,0,,,
+imgconf,mid,mid1,0,-1000,,,0,2.0,2.0,0
+msg,0,<size=32>Tôi không thể chống lại sự tẩy não nên đã bị chiếm đoạt、 chĩa khẩu pháo này vào những con người vô lực。Không thể thống lĩnh thuộc hạ、 để cho phép bạo hành dân thường xảy ra——</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300101/atlas/stand_b,body:006,mid3,0,0,0,0,,,
+imgconf,mid,mid1,0,-1000,,,0,2.0,2.0,0
+msg,0,<size=32>Alice……Tôi phải đền bù cho cô。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:000,mid,-300,-220,0.8,0.5,,,,
+anm,tint,mid,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:001,arice,300,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Hừm……Tôi định nhận những gì có thể nhận、 nhưng đền bù là gì？ Cô……đã không định giết tôi và số 411。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+playbgm,adv/sound/bgm/bgm_012.mp3,0
+endwait
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:000,arice,300,-220,0.8,0,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>À……nghĩ lại thì、 tôi chưa nói 'cảm ơn' với cô nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,arice,150_150_150,0.0001,0
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:003,mid,-300,-220,0.8,0,,,,
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Alice……không cần cảm ơn đâu。Tôi là Chiến thần Midway。Dù mất đi niềm kiêu hãnh、 tôi vẫn là Chiến thần đã phụng sự Người Bảo vệ Thế giới。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:002,mid,-300,-220,0.8,0,,,,
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Bị lên án là đương nhiên……Dù vậy、 nếu cô thể hiện sự tha thứ、 thì xin hãy để thiên tài này bảo vệ cô……Đây là thành ý của tôi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,mid,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Hừ……Lỡ có bị sai vặt thì cũng đừng có kêu ca đấy nhé ♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,mid,0
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:002,jan,-300,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>…………Hì hì。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,jan,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:005,arice,300,-220,0.8,0,,,,
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>À、 xin lỗi Jeanne！ Để bận tâm với cái đồ Ngốc Kìa！ Để cậu chờ lâu à？ Tôi sẽ bắt nó quỳ xuống ngay đây nên chờ tí nhé！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,arice,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:000,jan,-300,-220,0.8,0,,,,
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Không sao、 ổn mà。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:005,mid,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Alice？ Tôi chấp nhận cách đối xử với mình、 nhưng việc chọn từ 'ngốc' cho tên của thiên tài này là không tự nhiên đâu nhỉ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:000,jan,-300,-220,0.8,0.5,,,,
+anm,tint,jan,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Nào、 có thời gian đâu mà để ý cái kẻ này！ Được đi làm việc với Jeanne、 nên phải hăng hái lên mới được！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+anm,tint,arice,150_150_150,0.0001,0
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:007,jan,-300,-220,0.8,0,,,,
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Tràn đầy hứng khởi đây ♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:002,jan,-300,-220,0.8,0,,,,
+anm,jump,jan,-300_-220_20_2,0.5,0
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Vậy thì、 lên đườ-ờng ♪</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:003,mid,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>……Hễ dính dáng đến Jeanne là Alice chẳng còn để tâm gì khác nữa nhỉ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:004,mid,0,-220,0.8,0,,,,
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Không lẽ nào từ giờ tôi cũng sẽ bị đối xử thế này mãi sao──？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

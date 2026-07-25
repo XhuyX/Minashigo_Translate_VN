@@ -1,0 +1,449 @@
+﻿// machine translate -- gemini:gemini-2.5-flash-lite
+name,
+msg,0,
+fadeinblack,0.0
+bg,color_0_0_0,0,255
+endwait
+
+wait,1.0,
+endwait
+
+playbgm,adv/sound/bgm/bgm_014.mp3,0
+endwait
+
+sprite,adv/image/character/300201/atlas/stand_d.png,rag,-300,450,1.0,0,,,
+endwait
+
+fadeoutblack,1.5
+anm,move,rag,100_-450,20.0,0
+wait,1.5
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>Xin báo cáo、 Ragnarok-sama。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.5
+endwait
+
+bg,adv/image/bg/bg0100201.jpg,1,255
+endwait
+
+sprite,adv/image/character/300201/atlas/stand_d.png,rag,-100,-150,0.8,0.5,,,
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Ta cho phép báo cáo。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:001,rag,400,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:004,val,-300,-220,0.8,0.5,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>Đã xác nhận thế giới hộ vệ xuất kích từ cảng quốc Zeta。Có vẻ Ma vương Midway đi cùng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Reishiki và Ma vương Midway là những tồn tại sinh ra từ cùng một dị giới。。。Có khả năng họ đã bị khuất phục và 'nắm giữ' hạt nhân của chiến thần。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:001,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Hừm。。。Còn đám khốn nạn bẩn thỉu kia thì sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:000,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>Đàn ma dân đang giảm dần số lượng qua các cuộc chạm trán lẻ tẻ。Kể từ khi tiến vào Thảo nguyên Bốc cháy、 người đưa tin đã không trở về。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:006,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Midway đó cũng có đầu óc chiến thuật và chiến lược。Không ngu ngốc đến mức để ta nhìn thấu。。。sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:004,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>Chúng ta nên làm gì đây？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:001,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>。。。Jeanne Deadking Mason có ở đó không？ Người phụ nữ tóc trắng。。。Cô ta hẳn còn nhớ mặt người vương hậu đã bị xử tử chứ？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:006,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>Kể từ thời điểm liên lạc với ma dân ở Thảo nguyên Bốc cháy bị mất、 một ma lực giống như 'Thánh nữ' đã được cảm nhận――nhưng mà</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:000,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Gì vậy？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:000,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>Ma lực còn sót lại ở trạng thái bất ổn -- và dường như bị vẩn đục。Vì vậy、 vẫn chưa thể khẳng định đó là Thánh nữ。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:003,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Bất ổn là do tâm trí、 sao。。。Tệ thật。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:003,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>Ragnarok-sama。。。Có điều gì khiến ngài bận tâm sao。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:001,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>--。。。Ngươi không cần phải lo lắng。Hãy bố trí ma dân ở những địa điểm hành quân dự kiến。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:006,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Ngài có đang quá sức không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:006,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>。。。。。。。。。。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:001,rag,400,-220,0.8,0,,,,
+msg,0,<size=32>--Là Anh Hùng Của Những Kẻ Vô Danh、 Sigrún。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:003,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>Anh Hùng。。。？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:000,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Mục đích của chúng ta、 các Ma vương、 đều quy về Anh Hùng Của Những Kẻ Vô Danh。Dâng Anh Hùng Của Những Kẻ Vô Danh cho Tai Họa。。。đó là điều kiện chiến thắng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Sau 'Thánh chiến' mà tám vị thế giới hộ vệ đã thách thức Tai Họa、 tung tích của Tai Họa đã mất tích。。。Tuy nhiên、 mệnh lệnh vẫn còn hiệu lực。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:001,rag,400,-220,0.8,0,,,,
+msg,0,<size=32>Lý do chúng ta có mặt ở nơi này là vì sự tồn tại của Thánh nữ。Nếu để thứ đó hư hỏng、 có thể sẽ làm Tai Họa tức giận。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Chiến thắng' Anh Hùng Của Những Kẻ Vô Danh chính là nguyện vọng của Tai Họa。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:000,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>Chẳng phải sẽ tốt hơn nếu nhổ bỏ trước khi nó trưởng thành sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:006,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Đại Ma Vương Tai Họa -- Ngươi quên rằng đó là một tồn tại có thể thổi bay tầng dưới của Asgard chỉ vì một tâm trạng thất thường sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:005,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>--！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:001,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Chiến trường gánh vác sự hủy diệt của một thế giới -- Chiến thần Ragnarok。Một kẻ 'phá hoại' đến mức ta cũng không thể hiểu được。。。Ta không biết điều gì khiến hắn khó chịu。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:006,rag,400,-220,0.8,0,,,,
+msg,0,<size=32>。。。Nếu để mất các ngươi、 thì việc ta sa đọa thành Ma vương chẳng còn ý nghĩa gì nữa sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:006,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>Ragnarok-sama。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:001,rag,400,-220,0.8,0,,,,
+anm,tint,val,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>Các ngươi hãy tập trung chỉ huy ma dân đi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/304011/atlas/stand_a,body:002,val,-300,-220,0.8,0,,,,
+anm,tint,rag,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Sigrún</size>,,,,,,,,,,
+msg,0,<size=32>Vâng。。。Theo ý muốn của ngài、 Ragnarok-sama。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,all,0.2
+endwait
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:001,rag,100,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Ragnarok</size>,,,,,,,,,,
+msg,0,<size=32>。。。。。。。。。。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:006,rag,100,-220,0.8,0,,,,
+msg,0,<size=32>。。。。。。。。。。。。Chết tiệt。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>Yêu cầu một 'bông hoa' được nuôi dưỡng trong đống phân của sự tuyệt vọng、 và bảo đừng để nó 'hư hỏng' -- thật là vô lý。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:004,rag,100,-220,0.8,0,,,,
+msg,0,<size=32>Tương lai của Asgard。。。Ngày mai của Izabel、 ta sẽ không để mất chúng。。。！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/300201/atlas/stand_b,body:002,rag,100,-220,0.8,0,,,,
+msg,0,<size=32>Ta sẽ nhổ bỏ ngươi、 'Jeanne Deadking Mason'。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+stopbgm,0.5
+spriteoff,all,0.5
+bg,color_0_0_0,1,255
+endwait
+
+msg,0,<size=32>。。。。。。。。。。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>。。。。。。。。。。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+msg,0,<size=32>。。。。。。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+bg,adv/image/bg/bg0100102.jpg,1,255
+playbgm,adv/sound/bgm/bgm_001.mp3,
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>--。。。。。。。。。。。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:003,arice,300,-220,0.8,0.5,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>--Jeanne？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:007,jan,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>À。。。Vâng、 em khỏe ạ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Jeanne khỏe là ngày tuyệt vời nhất。Đáng để lấy làm ngày kỷ niệm và dựng tượng đồng ở thành phố này đấy。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:004,mid,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>Alice、 câu chuyện đang lạc đề rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:000,jan,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:004,arice,300,-220,0.8,0.5,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Trước Jeanne đáng yêu thì chuyện gì cũng có thể chấp nhận được。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:006,arice,300,-220,0.8,0,,,,
+msg,0,<size=32>Mà này、 trông cậu hơi ngẩn ngơ、 có sao không？ Nếu bị cảm thì có uống máu hay nước bọt của tớ không？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/600101/atlas/stand_a,body:009,mid,0,-220,0.8,0.5,,,,
+endwait
+
+name,<size=32>Midway</size>,,,,,,,,,,
+msg,0,<size=32>。。。Sao cậu lại đi đến kết luận đó vậy？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:000,jan,-300,-220,0.8,0.5,,,,
+spriteatlas,adv/image/character/200201/atlas/stand_b,body:002,arice,300,-220,0.8,0.5,,,,
+anm,tint,jan,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Alice</size>,,,,,,,,,,
+msg,0,<size=32>Vì tớ đã uống thuốc ở bệnh viện。Nhờ vậy mà tớ chưa bao giờ bị ốm cả。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:002,jan,-300,-220,0.8,0,,,,
+anm,tint,arice,150_150_150,0.0001,0
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>Ừm、 không cần đâu。。。Em ổn ạ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteoff,all,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:001,jan,0,-220,0.8,0.5,,,,
+endwait
+
+playse,adv/sound/se/noise_2.mp3,
+sprite,adv/image/ef/noise_2.jpg,noise,0,0,1.2,1,
+endwait
+
+anm,fade,noise,100,0.2,0
+endwait
+
+anm,fade,noise,255,0.2,0
+endwait
+
+anm,fade,noise,100,0.2,0
+endwait
+
+anm,fade,noise,255,0.2,0
+endwait
+
+anm,fade,noise,100,0.2,0
+endwait
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:006,jan,0,-220,0.8,0,,,,
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>(Lại là giọng nói trong đầu mình。。。)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+spriteatlas,adv/image/character/200101/atlas/stand_c,body:003,jan,0,-220,0.8,0,,,,
+endwait
+
+msg,0,<size=32>(Nó càng ngày càng mạnh。。。Lời nguyện ước của Da-chan đã hết hiệu lực rồi sao。。。Aaa、 lại nữa。。。--)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+spriteoff,jan,0.2
+spriteoff,noise,0.5
+bg,color_0_0_0,1,255
+endwait
+
+name,<size=32>Jeanne</size>,,,,,,,,,,
+msg,0,<size=32>(--。。。Đừng gọi tên đó nữa。)</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+name,
+msg,0,
+fadeinblack,1.5
+endwait
+
+name,
+endwmsg,
+spriteoff,all,0
+bgoff,1
+stopbgm
+endwait

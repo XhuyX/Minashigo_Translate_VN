@@ -1,0 +1,383 @@
+﻿// machine translate -- deepseek:deepseek-v4-flash
+name,
+stopbgm,,,,,,,,,,,
+fadeinblack,0,,,,,,,,,,
+bg,adv/image/bg/bg0500201.jpg,0,,,,,,,,
+endwait,,,,,,,,,,,
+fadeoutblack,1.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+playbgm,/adv/sound/bgm/bgm_014.mp3,0,
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,tita1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:005,tita2,0,0,0,0,,,,
+imgconf,tita2,tita1,-30,-583,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>À……A――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Cổ họng run rẩy、 phát ra âm thanh。Bầu trời bao la hút lấy những âm thanh mà Tee-tan phát ra。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Màu sắc của bầu trời、 hướng gió、 thế giới cứ thay đổi chóng mặt。Nhưng Tee-tan thì chẳng thay đổi chút nào……cho đến tận bây giờ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:001,tita,0,-220.0,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>――'Không muốn chết'、 sao</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+anm,tint,tita,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,
+msg,0,<size=32>Những lời thét lên của món đồ chơi trong tưởng tượng、 trong thế giới này nơi cả âm thanh cũng bị hút cạn、 lại là thứ duy nhất vang vọng。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:000,tita,0,-220.0,0.8,0,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>Thứ mà Shinpei gọi là 'trở thành</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,tita,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,tita1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:006,tita2,0,0,0,0,,,,
+imgconf,tita2,tita1,-30,-583,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+msg,0,<size=32>Kẻ mồ côi、 dũng sĩ</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Những lời nhà vua ngu xuẩn thốt ra、 trong nội tâm trống rỗng của Tee-tan、 bỗng nhiên náo động。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+bg,color_0_0_0,1,255
+endwait
+bg,adv/image/bg/bg5000305.jpg,1,255
+endwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Chiến trường ấy phát sinh từ cuộc tranh giành chủ quyền của các vị thần。Đó là 'chiến trường diệt chủng thần tộc'、 biến đổi hoàn toàn một vũ trụ。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Vua ngu Kuro no Su chặt đứt dương vật của cha rồi đày ải、 đồng thời ăn thịt những cô con gái bị tiên tri sẽ đe dọa địa vị của hắn。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Thần binh Zeus sinh ra là đứa con út của Kuro no Su、 ẩn nấp、 giải cứu những người khổng lồ bị áp bức và có được sức mạnh。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Rồi thiêu rụi hỗn loạn lan tràn khắp vũ trụ bằng tia sấm sét。Olympus Cosmos đã sinh ra từ thần thoại ấy――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+bg,color_0_0_0,1,255
+endwait
+bg,adv/image/bg/bg0500201.jpg,1,255
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:006,tita,0,-220.0,0.8,0.5,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>Sao lại……đến tận bây giờ mới nhớ ra chứ</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:006,tita,0,-220.0,0.8,0,,,,
+msg,0,<size=32>Vào lúc sắp chết、 sao lại――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+anm,tint,tita,150_150_150,0.0001,0
+endwait,,,,,,,,,,,
+name,
+msg,0,<size=32>Trong trái tim trắng ngần nứt nẻ như cát、 lẽ ra không thể còn tình cảm nào sót lại。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Mối hận với tai họa、 ta đã để lại từ quá khứ xa xôi rồi。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Nó đã phong hóa và biến mất。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Thế mà。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:001,tita,0,-220.0,0.8,0,,,,
+endwait,,,,,,,,,,,
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>Ngươi đi đâu thế……'Trái tim của Tee-tan' ơi</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:006,tita,0,-220.0,0.8,0,,,,
+msg,0,<size=32>Nếu ngươi là trái tim mà không trả lời được、 thì thân xác Tee-tan cũng chẳng biết đường đâu。Chẳng lẽ……ngay cả trái tim của Tee-tan cũng không hiểu sao……？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:006,tita,0,-220.0,0.8,0,,,,
+msg,0,<size=32>Đi nhặt xác chết của Kuro no Su đấy à？ Hay là đi giết Shinpei để kết thúc đây？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:003,tita,0,-220.0,0.8,0,,,,
+msg,0,<size=32>…………Không phải sao？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,tita,0.5
+endwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Cảnh vật trôi qua。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>Thấy cánh cửa mở toang。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+flash,255,255,255,3,0.5,1.0
+bg,adv/image/bg/bg0500401.jpg,2,255
+endwait,,,,,,,,,,,
+name,
+msg,0,<size=32>Bầu trời nứt nẻ、 rơi ngược vào khoảng không。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>………………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>…………。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,<size=32>……。</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+name,
+msg,0,
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,tita1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:004,tita2,0,0,0,0,,,,
+imgconf,tita2,tita1,-30,-783,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>――Cái thứ Mandala đáng ghét</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,tita1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/300601/atlas/stand_a,body:004,tita2,0,0,0,0,,,,
+imgconf,tita2,tita1,-280,-1500,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Kuro</size>,,,,,,,,,,
+msg,0,<size=32>Không muốn chết</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+msg,0,<size=32>Đáng ghét……Ha、 đồ Amaterasu chết tiệt……！ Nếu nó chết thì……nó chết thì……――Ta đây、 không muốn chết！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:002,tita,0,-220.0,0.8,0.5,,,,
+endwait,,,,,
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>Đã sống nhục nhã suốt thời gian qua sao……Kuro no Su</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:004,tita,0,-220.0,0.8,0,,,,
+msg,0,<size=32>……Quẫy đạp dữ dội nhỉ</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,tita,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,tita1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/300601/atlas/stand_a,body:004,tita2,0,0,0,0,,,,
+imgconf,tita2,tita1,-280,-1500,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Kuro</size>,,,,,,,,,,
+msg,0,<size=32>Ngươi……ngươi điên rồi！！ Sao có thể chấp nhận làm vật tế cho dũng sĩ được chứ！！</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+msg,0,<size=32>Ta đã đạt được bá quyền vũ trụ、 mong muốn vinh hoa hơn nữa thì có gì sai！！？</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:002,tita,0,-220.0,0.8,0.5,,,,
+endwait,,,,
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>……Chẳng sai cả</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:002,tita,0,-220.0,0.8,0,,,,
+msg,0,<size=32>Cái lòng tham ấy、 giờ đây ta còn có chút kính trọng đấy</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,tita,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,tita1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/300601/atlas/stand_a,body:002,tita2,0,0,0,0,,,,
+imgconf,tita2,tita1,-280,-1500,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Kuro</size>,,,,,,,,,,
+msg,0,<size=32>……Hả？ Này、 ngươi、 có vẻ gì đó……</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:002,tita,0,-220.0,0.8,0.5,,,,
+endwait,,,,,,,,
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>Đi theo ta、 Kuro no Su</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,tita,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,480,720,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,tita1,0,0,480,720,0.5,,,,
+spriteatlas,adv/image/character/300601/atlas/stand_a,body:002,tita2,0,0,0,0,,,,
+imgconf,tita2,tita1,-280,-1500,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Kuro</size>,,,,,,,,,,
+msg,0,<size=32>Chẳng lẽ、 cuối cùng……――</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+spriteoff,all,0.2
+endwait,,,,,,,,,,,
+
+
+mask,black1,0,0,1280,200,0.5,,,,
+sprite,adv/image/ef/black.jpg,black,0,0,0,0,,,,
+imgconf,black,black1,0,0,,,0,1,1,0.5
+mask,tita1,0,0,1280,200,0.5,,,,
+spriteatlas,adv/image/character/300601/atlas/stand_b,body:004,tita2,0,0,0,0,,,,
+imgconf,tita2,tita1,-30,-583,,,0,2,2,0.5
+endwait,,,,,,,,,,,
+
+
+name,<size=32>Machia</size>,,,,,,,,,,
+msg,0,<size=32>Quyết chiến đấy</size>,,,,,,,,,
+clickwait,,,,,,,,,,,
+
+
+fadeinblack,0.5,,,,,,,,,,
+endwait,,,,,,,,,,,
+name,,,,,,,,,,,
+msg,0,,,,,,,,,,,
+spriteoff,all,0.5,,,,,,,,,
+endwait,,,,,,,,,,,
+bgoff,1.0,,,,,,,,,,
+endwait,,,,,,,,,,,
